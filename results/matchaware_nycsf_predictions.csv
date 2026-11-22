@@ -1,0 +1,75 @@
+tree_id,city,species_label,true,correct_baseline_aerial,correct_baseline_street,correct_baseline_concat,correct_baseline_dropout,correct_soft_gate,correct_hard_gate,correct_cross_attn,gate_soft_gate,gate_hard_gate,gate_cross_attn,heuristic_c
+NYC-0022811,NYC,acer rubrum,acer rubrum,0,0,1,0,0,0,0,0.0005404485,1.0,1.0,0.46838966
+NYC-0206869,NYC,ginkgo biloba,ginkgo biloba,1,0,1,1,0,1,0,0.00028273647,1.0,1.4165541e-25,0.5086238
+NYC-0048777,NYC,ginkgo biloba,ginkgo biloba,0,0,0,0,0,0,0,0.00038244444,1.0,7.4386694e-06,0.482934
+NYC-0599304,NYC,gleditsia triacanthos,gleditsia triacanthos,0,0,0,0,0,0,0,0.0010324833,1.0,1.0,0.6337996
+NYC-0531458,NYC,magnolia grandiflora,magnolia grandiflora,0,0,0,1,0,0,0,5.594973e-06,1.0,0.9999932,0.44287392
+NYC-0304093,NYC,magnolia grandiflora,magnolia grandiflora,0,0,0,0,0,0,0,0.023208462,1.0,1.2652065e-07,0.5909495
+NYC-0638185,NYC,magnolia grandiflora,magnolia grandiflora,0,0,0,0,0,0,0,0.00028868267,1.0,1.5077254e-05,0.4389735
+NYC-0061925,NYC,platanus x acerifolia,platanus x acerifolia,0,0,0,0,0,0,0,0.2405003,1.0,1.0,0.5836796
+NYC-0269316,NYC,pyrus calleryana,pyrus calleryana,0,0,0,0,1,0,0,0.0004565874,1.0,4.2995651e-10,0.45186257
+NYC-0339905,NYC,zelkova serrata,zelkova serrata,0,0,0,0,0,0,0,0.26602283,1.0,1.0,0.5593241
+NYC-0229126,NYC,zelkova serrata,zelkova serrata,0,0,0,0,0,0,0,0.044823572,1.0,0.9716844,0.6002438
+NYC-0103817,NYC,zelkova serrata,zelkova serrata,0,0,0,0,1,1,0,0.004800816,1.0,0.9999689,0.60216415
+NYC-0554777,NYC,zelkova serrata,zelkova serrata,0,0,0,0,0,0,0,8.268492e-05,1.0,2.2018692e-30,0.46988612
+NYC-0108966,NYC,zelkova serrata,zelkova serrata,1,0,1,0,1,1,0,2.718917e-06,1.0,0.6354549,0.43826848
+SF-0082772,SF,acer rubrum,acer rubrum,1,0,0,0,0,0,0,3.3214637e-05,1.0,3e-45,0.42088118
+SF-0073870,SF,acer rubrum,acer rubrum,0,0,0,0,0,1,0,0.0027167136,1.0,8.4583285e-10,0.48131743
+SF-0029794,SF,acer rubrum,acer rubrum,0,0,0,0,0,0,0,0.00025592028,1.0,1.6327886e-27,0.5741907
+SF-0003105,SF,acer rubrum,acer rubrum,0,0,0,0,0,0,0,5.4229636e-06,1.0,1.0,0.4615597
+SF-0065006,SF,acer rubrum,acer rubrum,0,0,0,0,0,0,0,8.107658e-05,1.0,1.0,0.4330064
+SF-0041492,SF,ginkgo biloba,ginkgo biloba,1,0,0,0,0,1,0,0.0007306492,1.0,0.0001986146,0.5379282
+SF-0118455,SF,ginkgo biloba,ginkgo biloba,0,0,0,0,0,0,0,0.0666308,1.0,0.8594667,0.5102827
+SF-0057664,SF,ginkgo biloba,ginkgo biloba,0,0,0,0,0,0,0,8.0396145e-05,1.0,1.0,0.51083404
+SF-0087347,SF,ginkgo biloba,ginkgo biloba,1,0,0,0,0,0,0,2.7391383e-05,1.0,1.0,0.5444523
+SF-0049282,SF,ginkgo biloba,ginkgo biloba,0,0,0,0,0,0,0,0.00033292026,1.0,0.31334978,0.45652527
+SF-0105907,SF,ginkgo biloba,ginkgo biloba,0,0,0,0,0,0,0,1.44452e-05,1.0,9.546861e-07,0.42760244
+SF-0121100,SF,gleditsia triacanthos,gleditsia triacanthos,0,0,0,0,0,0,0,0.15115668,1.0,1.0,0.55387014
+SF-0125893,SF,gleditsia triacanthos,gleditsia triacanthos,0,0,0,0,0,0,0,0.17450355,1.0,0.104592845,0.5131266
+SF-0076254,SF,gleditsia triacanthos,gleditsia triacanthos,0,0,0,0,0,0,1,1.1227468e-07,1.0,1.0,0.4847447
+SF-0116776,SF,gleditsia triacanthos,gleditsia triacanthos,0,0,0,1,0,0,1,0.0002669366,1.0,1.0,0.45808208
+SF-0100377,SF,gleditsia triacanthos,gleditsia triacanthos,0,0,0,0,0,0,0,0.32613936,1.0,1.0,0.526024
+SF-0035013,SF,gleditsia triacanthos,gleditsia triacanthos,0,0,0,1,0,0,1,5.8543884e-07,1.0,1.0,0.45601037
+SF-0086709,SF,gleditsia triacanthos,gleditsia triacanthos,0,0,0,0,0,0,0,0.0023812968,1.0,1.6956431e-09,0.51778775
+SF-0041535,SF,gleditsia triacanthos,gleditsia triacanthos,0,0,0,0,0,0,0,0.00084846304,1.0,8.399027e-09,0.5426046
+SF-0028637,SF,gleditsia triacanthos,gleditsia triacanthos,0,0,0,0,0,0,0,0.05415686,1.0,1.0,0.49345765
+SF-0039478,SF,gleditsia triacanthos,gleditsia triacanthos,0,0,0,0,0,0,0,0.038117718,1.0,1.0,0.5852747
+SF-0011076,SF,gleditsia triacanthos,gleditsia triacanthos,0,0,0,0,0,0,0,0.010882882,1.0,0.9996871,0.4966765
+SF-0069298,SF,lagerstroemia indica,lagerstroemia indica,0,1,1,1,0,1,0,0.008597809,1.0,1.0,0.55584925
+SF-0042626,SF,lagerstroemia indica,lagerstroemia indica,0,0,0,0,0,0,0,0.23375517,1.0,1.0,0.6470319
+SF-0060532,SF,lagerstroemia indica,lagerstroemia indica,1,1,1,1,1,1,0,2.3180647e-07,1.0,1.1184991e-12,0.41710612
+SF-0031038,SF,lagerstroemia indica,lagerstroemia indica,0,1,1,1,1,0,0,0.00020696147,1.0,5.228056e-26,0.55038595
+SF-0109497,SF,lagerstroemia indica,lagerstroemia indica,0,0,0,0,0,0,0,9.429445e-06,1.0,0.99967134,0.4652126
+SF-0104524,SF,lagerstroemia indica,lagerstroemia indica,0,0,0,0,0,0,0,2.0990461e-05,1.0,1.1172807e-36,0.44042224
+SF-0108873,SF,lagerstroemia indica,lagerstroemia indica,0,1,0,0,0,1,0,0.028670982,1.0,1.0,0.5258504
+SF-0001059,SF,lagerstroemia indica,lagerstroemia indica,0,0,0,0,0,0,0,0.00012632452,1.0,0.114077486,0.64590305
+SF-0083567,SF,lagerstroemia indica,lagerstroemia indica,0,1,0,0,0,0,0,0.033564787,1.0,1.0,0.6231504
+SF-0101586,SF,lagerstroemia indica,lagerstroemia indica,0,0,0,0,0,0,0,2.029467e-05,1.0,1.0,0.47154328
+SF-0008370,SF,lagerstroemia indica,lagerstroemia indica,0,0,0,0,0,0,0,1.0613299e-05,1.0,1.0,0.45496997
+SF-0034777,SF,liquidambar styraciflua,liquidambar styraciflua,0,0,0,0,0,0,0,0.0027609237,1.0,0.99999666,0.55060244
+SF-0084603,SF,liquidambar styraciflua,liquidambar styraciflua,1,1,1,1,0,0,0,0.018504476,1.0,1.0,0.6103879
+SF-0109147,SF,liquidambar styraciflua,liquidambar styraciflua,0,0,0,0,0,0,0,0.001421912,1.0,1.0,0.5318535
+SF-0002793,SF,liquidambar styraciflua,liquidambar styraciflua,0,0,0,0,0,0,0,0.19150388,1.0,1.0,0.5139946
+SF-0003404,SF,magnolia grandiflora,magnolia grandiflora,1,0,1,1,0,0,0,2.0018602e-05,1.0,1.0,0.571093
+SF-0104515,SF,magnolia grandiflora,magnolia grandiflora,0,0,0,0,0,0,0,0.26345074,1.0,1.0,0.6363434
+SF-0051586,SF,magnolia grandiflora,magnolia grandiflora,0,0,0,0,0,0,0,4.5895834e-07,1.0,0.99999964,0.46168226
+SF-0009416,SF,magnolia grandiflora,magnolia grandiflora,1,0,1,1,0,0,0,1.2388012e-05,1.0,0.9999988,0.5537579
+SF-0098074,SF,magnolia grandiflora,magnolia grandiflora,0,0,0,0,0,0,0,0.17119041,1.0,1.0,0.60011786
+SF-0121845,SF,magnolia grandiflora,magnolia grandiflora,0,0,0,0,0,0,0,0.15571298,1.0,1.0,0.5901832
+SF-0124482,SF,magnolia grandiflora,magnolia grandiflora,0,0,1,1,1,0,0,0.0052463864,1.0,0.06697786,0.5485658
+SF-0065571,SF,platanus x acerifolia,platanus x acerifolia,1,0,0,0,1,0,0,0.034793068,1.0,1.0,0.539354
+SF-0014084,SF,platanus x acerifolia,platanus x acerifolia,0,0,0,0,0,0,0,0.0003543997,1.0,1.0,0.51127577
+SF-0001819,SF,platanus x acerifolia,platanus x acerifolia,1,0,1,0,0,0,0,0.19037618,1.0,1.0,0.596732
+SF-0052107,SF,platanus x acerifolia,platanus x acerifolia,0,0,0,0,0,0,0,1.2846641e-06,1.0,1.0,0.4916036
+SF-0069385,SF,platanus x acerifolia,platanus x acerifolia,0,0,0,0,0,0,0,2.7598733e-05,1.0,1.0,0.5425193
+SF-0042328,SF,pyrus calleryana,pyrus calleryana,0,0,0,0,0,0,0,5.6588084e-05,1.0,1.0,0.47365028
+SF-0113030,SF,pyrus calleryana,pyrus calleryana,1,1,1,0,0,0,0,0.00040006763,1.0,1.0,0.43978304
+SF-0023825,SF,pyrus calleryana,pyrus calleryana,0,0,0,0,0,0,0,0.16115293,1.0,1.0,0.5355958
+SF-0079556,SF,pyrus calleryana,pyrus calleryana,0,0,0,0,0,0,0,5.3776417e-05,1.0,8.900271e-21,0.4693958
+SF-0002381,SF,pyrus calleryana,pyrus calleryana,0,0,0,0,0,0,0,0.0046813115,1.0,1.0,0.5224231
+SF-0090383,SF,ulmus parvifolia,ulmus parvifolia,0,1,1,0,0,0,0,0.0027665512,1.0,0.99794835,0.54683346
+SF-0003261,SF,ulmus parvifolia,ulmus parvifolia,0,0,0,0,0,0,0,0.00418084,1.0,1.0,0.47846723
+SF-0038080,SF,ulmus parvifolia,ulmus parvifolia,0,0,0,0,0,0,0,0.31609133,1.0,1.0,0.5572234
+SF-0027873,SF,zelkova serrata,zelkova serrata,0,0,0,0,0,0,0,0.00013709151,1.0,1.0,0.44538656
+SF-0019934,SF,zelkova serrata,zelkova serrata,0,0,0,0,0,0,0,0.00027600155,1.0,0.00012203987,0.6359754
+SF-0107719,SF,zelkova serrata,zelkova serrata,0,0,0,0,0,0,0,0.033086818,1.0,0.99999976,0.637821

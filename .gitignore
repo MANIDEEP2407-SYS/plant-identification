@@ -1,0 +1,24 @@
+# Secrets
+.env
+
+# Large raw/intermediate data (1.9 GB, 43k files) - rebuild with scripts/01_build_dataset.py
+/data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Conference documents: Springer-supplied templates and the paper under
+# exclusive-license submission. Kept local, not republished.
+Fw__IRIS_2027_*/
+IRIS2027_submission/
+GeoTree_Paper.docx

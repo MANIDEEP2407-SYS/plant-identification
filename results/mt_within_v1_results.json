@@ -1,0 +1,1670 @@
+{
+  "labels": [
+    "acer rubrum",
+    "ginkgo biloba",
+    "gleditsia triacanthos",
+    "lagerstroemia indica",
+    "liquidambar styraciflua",
+    "magnolia grandiflora",
+    "platanus x acerifolia",
+    "pyrus calleryana",
+    "ulmus parvifolia",
+    "zelkova serrata"
+  ],
+  "n_train": 262,
+  "n_test": 69,
+  "max_T": 6,
+  "has_sl_timeseries": false,
+  "has_oh_timeseries": false,
+  "results": [
+    {
+      "model": "C0_aerial_single",
+      "condition": "full",
+      "n": 69,
+      "top1": 0.18840579710144928,
+      "top1_ci": [
+        0.10144927352666855,
+        0.28985506296157837
+      ],
+      "macro_f1": 0.19657731157731156,
+      "macro_f1_ci": [
+        0.09624473750591278,
+        0.2776448130607605
+      ],
+      "per_class": {
+        "acer rubrum": {
+          "precision": 0.3333333333333333,
+          "recall": 0.16666666666666666,
+          "f1": 0.2222222222222222,
+          "support": 6
+        },
+        "ginkgo biloba": {
+          "precision": 0.25,
+          "recall": 0.25,
+          "f1": 0.25,
+          "support": 8
+        },
+        "gleditsia triacanthos": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 11
+        },
+        "lagerstroemia indica": {
+          "precision": 0.25,
+          "recall": 0.2,
+          "f1": 0.2222222222222222,
+          "support": 10
+        },
+        "liquidambar styraciflua": {
+          "precision": 0.09090909090909091,
+          "recall": 0.25,
+          "f1": 0.13333333333333333,
+          "support": 4
+        },
+        "magnolia grandiflora": {
+          "precision": 0.4,
+          "recall": 0.2,
+          "f1": 0.26666666666666666,
+          "support": 10
+        },
+        "platanus x acerifolia": {
+          "precision": 0.25,
+          "recall": 0.4,
+          "f1": 0.3076923076923077,
+          "support": 5
+        },
+        "pyrus calleryana": {
+          "precision": 0.4,
+          "recall": 0.3333333333333333,
+          "f1": 0.36363636363636365,
+          "support": 6
+        },
+        "ulmus parvifolia": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "zelkova serrata": {
+          "precision": 0.25,
+          "recall": 0.16666666666666666,
+          "f1": 0.2,
+          "support": 6
+        }
+      },
+      "confusion": [
+        [
+          1,
+          1,
+          1,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          1,
+          1,
+          0,
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          3,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          2,
+          2,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          2,
+          0,
+          0,
+          1
+        ]
+      ],
+      "selective": {
+        "cov_1.00": 0.18840579710144928,
+        "cov_0.80": 0.18181818181818182,
+        "cov_0.60": 0.1951219512195122,
+        "cov_0.40": 0.21428571428571427
+      }
+    },
+    {
+      "model": "C0_street_single",
+      "condition": "full",
+      "n": 69,
+      "top1": 0.07246376811594203,
+      "top1_ci": [
+        0.014492753893136978,
+        0.1304347813129425
+      ],
+      "macro_f1": 0.06446078431372548,
+      "macro_f1_ci": [
+        0.014285714365541935,
+        0.11246730387210846
+      ],
+      "per_class": {
+        "acer rubrum": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        },
+        "ginkgo biloba": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8
+        },
+        "gleditsia triacanthos": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 11
+        },
+        "lagerstroemia indica": {
+          "precision": 0.42857142857142855,
+          "recall": 0.3,
+          "f1": 0.35294117647058826,
+          "support": 10
+        },
+        "liquidambar styraciflua": {
+          "precision": 0.125,
+          "recall": 0.25,
+          "f1": 0.16666666666666666,
+          "support": 4
+        },
+        "magnolia grandiflora": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 10
+        },
+        "platanus x acerifolia": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 5
+        },
+        "pyrus calleryana": {
+          "precision": 0.1,
+          "recall": 0.16666666666666666,
+          "f1": 0.125,
+          "support": 6
+        },
+        "ulmus parvifolia": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "zelkova serrata": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        }
+      },
+      "confusion": [
+        [
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          0,
+          1,
+          3,
+          1,
+          0,
+          1,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          2,
+          0,
+          1,
+          1,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1,
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      ],
+      "selective": {
+        "cov_1.00": 0.07246376811594203,
+        "cov_0.80": 0.09090909090909091,
+        "cov_0.60": 0.12195121951219512,
+        "cov_0.40": 0.17857142857142858
+      }
+    },
+    {
+      "model": "C1_fusion_dropout",
+      "condition": "full",
+      "n": 69,
+      "top1": 0.07246376811594203,
+      "top1_ci": [
+        0.014492753893136978,
+        0.1304347813129425
+      ],
+      "macro_f1": 0.07203425229741019,
+      "macro_f1_ci": [
+        0.013333333656191826,
+        0.12495845556259155
+      ],
+      "per_class": {
+        "acer rubrum": {
+          "precision": 0.3333333333333333,
+          "recall": 0.16666666666666666,
+          "f1": 0.2222222222222222,
+          "support": 6
+        },
+        "ginkgo biloba": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 8
+        },
+        "gleditsia triacanthos": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 11
+        },
+        "lagerstroemia indica": {
+          "precision": 0.3333333333333333,
+          "recall": 0.2,
+          "f1": 0.25,
+          "support": 10
+        },
+        "liquidambar styraciflua": {
+          "precision": 0.1,
+          "recall": 0.25,
+          "f1": 0.14285714285714285,
+          "support": 4
+        },
+        "magnolia grandiflora": {
+          "precision": 0.1111111111111111,
+          "recall": 0.1,
+          "f1": 0.10526315789473684,
+          "support": 10
+        },
+        "platanus x acerifolia": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 5
+        },
+        "pyrus calleryana": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        },
+        "ulmus parvifolia": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "zelkova serrata": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        }
+      },
+      "confusion": [
+        [
+          1,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          6,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          3,
+          1,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          1,
+          0,
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "selective": {
+        "cov_1.00": 0.07246376811594203,
+        "cov_0.80": 0.09090909090909091,
+        "cov_0.60": 0.12195121951219512,
+        "cov_0.40": 0.14285714285714285
+      }
+    },
+    {
+      "model": "C2_naip_temporal",
+      "condition": "full",
+      "n": 69,
+      "top1": 0.14492753623188406,
+      "top1_ci": [
+        0.07246376574039459,
+        0.23188406229019165
+      ],
+      "macro_f1": 0.15275443510737627,
+      "macro_f1_ci": [
+        0.06483566015958786,
+        0.2283555120229721
+      ],
+      "per_class": {
+        "acer rubrum": {
+          "precision": 0.25,
+          "recall": 0.16666666666666666,
+          "f1": 0.2,
+          "support": 6
+        },
+        "ginkgo biloba": {
+          "precision": 0.14285714285714285,
+          "recall": 0.125,
+          "f1": 0.13333333333333333,
+          "support": 8
+        },
+        "gleditsia triacanthos": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 11
+        },
+        "lagerstroemia indica": {
+          "precision": 0.5,
+          "recall": 0.2,
+          "f1": 0.2857142857142857,
+          "support": 10
+        },
+        "liquidambar styraciflua": {
+          "precision": 0.07692307692307693,
+          "recall": 0.25,
+          "f1": 0.11764705882352941,
+          "support": 4
+        },
+        "magnolia grandiflora": {
+          "precision": 0.2857142857142857,
+          "recall": 0.2,
+          "f1": 0.23529411764705882,
+          "support": 10
+        },
+        "platanus x acerifolia": {
+          "precision": 0.2857142857142857,
+          "recall": 0.4,
+          "f1": 0.3333333333333333,
+          "support": 5
+        },
+        "pyrus calleryana": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        },
+        "ulmus parvifolia": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "zelkova serrata": {
+          "precision": 0.3333333333333333,
+          "recall": 0.16666666666666666,
+          "f1": 0.2222222222222222,
+          "support": 6
+        }
+      },
+      "confusion": [
+        [
+          1,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          4,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          3,
+          2,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "selective": {
+        "cov_1.00": 0.14492753623188406,
+        "cov_0.80": 0.16363636363636364,
+        "cov_0.60": 0.1951219512195122,
+        "cov_0.40": 0.2857142857142857
+      }
+    },
+    {
+      "model": "C2_street_temporal",
+      "condition": "full",
+      "n": 69,
+      "top1": 0.10144927536231885,
+      "top1_ci": [
+        0.043478261679410934,
+        0.17391304671764374
+      ],
+      "macro_f1": 0.07545454545454545,
+      "macro_f1_ci": [
+        0.026187889277935028,
+        0.1187584400177002
+      ],
+      "per_class": {
+        "acer rubrum": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        },
+        "ginkgo biloba": {
+          "precision": 0.14285714285714285,
+          "recall": 0.125,
+          "f1": 0.13333333333333333,
+          "support": 8
+        },
+        "gleditsia triacanthos": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 11
+        },
+        "lagerstroemia indica": {
+          "precision": 0.3333333333333333,
+          "recall": 0.4,
+          "f1": 0.36363636363636365,
+          "support": 10
+        },
+        "liquidambar styraciflua": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 4
+        },
+        "magnolia grandiflora": {
+          "precision": 0.08333333333333333,
+          "recall": 0.1,
+          "f1": 0.09090909090909091,
+          "support": 10
+        },
+        "platanus x acerifolia": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 5
+        },
+        "pyrus calleryana": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        },
+        "ulmus parvifolia": {
+          "precision": 0.1111111111111111,
+          "recall": 0.3333333333333333,
+          "f1": 0.16666666666666666,
+          "support": 3
+        },
+        "zelkova serrata": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        }
+      },
+      "confusion": [
+        [
+          0,
+          1,
+          2,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          0,
+          3,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0,
+          0,
+          4,
+          0,
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          4,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          2,
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "selective": {
+        "cov_1.00": 0.10144927536231885,
+        "cov_0.80": 0.07272727272727272,
+        "cov_0.60": 0.0975609756097561,
+        "cov_0.40": 0.10714285714285714
+      }
+    },
+    {
+      "model": "B_mean",
+      "condition": "full",
+      "n": 69,
+      "top1": 0.15942028985507245,
+      "top1_ci": [
+        0.07246376574039459,
+        0.24637681245803833
+      ],
+      "macro_f1": 0.147687847068652,
+      "macro_f1_ci": [
+        0.0648338571190834,
+        0.21880032122135162
+      ],
+      "per_class": {
+        "acer rubrum": {
+          "precision": 0.5,
+          "recall": 0.16666666666666666,
+          "f1": 0.25,
+          "support": 6
+        },
+        "ginkgo biloba": {
+          "precision": 0.09090909090909091,
+          "recall": 0.125,
+          "f1": 0.10526315789473684,
+          "support": 8
+        },
+        "gleditsia triacanthos": {
+          "precision": 0.15384615384615385,
+          "recall": 0.18181818181818182,
+          "f1": 0.16666666666666666,
+          "support": 11
+        },
+        "lagerstroemia indica": {
+          "precision": 0.5,
+          "recall": 0.4,
+          "f1": 0.4444444444444444,
+          "support": 10
+        },
+        "liquidambar styraciflua": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 4
+        },
+        "magnolia grandiflora": {
+          "precision": 0.14285714285714285,
+          "recall": 0.1,
+          "f1": 0.11764705882352941,
+          "support": 10
+        },
+        "platanus x acerifolia": {
+          "precision": 0.3333333333333333,
+          "recall": 0.2,
+          "f1": 0.25,
+          "support": 5
+        },
+        "pyrus calleryana": {
+          "precision": 0.125,
+          "recall": 0.16666666666666666,
+          "f1": 0.14285714285714285,
+          "support": 6
+        },
+        "ulmus parvifolia": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "zelkova serrata": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        }
+      },
+      "confusion": [
+        [
+          1,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          3,
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          4,
+          2,
+          1,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          3,
+          0,
+          0,
+          1,
+          0,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      ],
+      "selective": {
+        "cov_1.00": 0.15942028985507245,
+        "cov_0.80": 0.16363636363636364,
+        "cov_0.60": 0.14634146341463414,
+        "cov_0.40": 0.14285714285714285
+      }
+    },
+    {
+      "model": "B_attn",
+      "condition": "full",
+      "n": 69,
+      "top1": 0.13043478260869565,
+      "top1_ci": [
+        0.05797101557254791,
+        0.21739129722118378
+      ],
+      "macro_f1": 0.12675324675324676,
+      "macro_f1_ci": [
+        0.04727576673030853,
+        0.19940590858459473
+      ],
+      "per_class": {
+        "acer rubrum": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        },
+        "ginkgo biloba": {
+          "precision": 0.07692307692307693,
+          "recall": 0.125,
+          "f1": 0.09523809523809523,
+          "support": 8
+        },
+        "gleditsia triacanthos": {
+          "precision": 0.1,
+          "recall": 0.09090909090909091,
+          "f1": 0.09523809523809523,
+          "support": 11
+        },
+        "lagerstroemia indica": {
+          "precision": 0.4,
+          "recall": 0.2,
+          "f1": 0.26666666666666666,
+          "support": 10
+        },
+        "liquidambar styraciflua": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 4
+        },
+        "magnolia grandiflora": {
+          "precision": 0.2,
+          "recall": 0.2,
+          "f1": 0.2,
+          "support": 10
+        },
+        "platanus x acerifolia": {
+          "precision": 0.5,
+          "recall": 0.2,
+          "f1": 0.2857142857142857,
+          "support": 5
+        },
+        "pyrus calleryana": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        },
+        "ulmus parvifolia": {
+          "precision": 0.09090909090909091,
+          "recall": 0.3333333333333333,
+          "f1": 0.14285714285714285,
+          "support": 3
+        },
+        "zelkova serrata": {
+          "precision": 0.2,
+          "recall": 0.16666666666666666,
+          "f1": 0.18181818181818182,
+          "support": 6
+        }
+      },
+      "confusion": [
+        [
+          0,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          4,
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          2,
+          2,
+          2,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          1,
+          2,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "selective": {
+        "cov_1.00": 0.13043478260869565,
+        "cov_0.80": 0.12727272727272726,
+        "cov_0.60": 0.12195121951219512,
+        "cov_0.40": 0.07142857142857142
+      }
+    },
+    {
+      "model": "B_txf",
+      "condition": "full",
+      "n": 69,
+      "top1": 0.14492753623188406,
+      "top1_ci": [
+        0.07246376574039459,
+        0.23188406229019165
+      ],
+      "macro_f1": 0.10560041407867496,
+      "macro_f1_ci": [
+        0.046666666865348816,
+        0.16087740659713745
+      ],
+      "per_class": {
+        "acer rubrum": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        },
+        "ginkgo biloba": {
+          "precision": 0.06666666666666667,
+          "recall": 0.125,
+          "f1": 0.08695652173913043,
+          "support": 8
+        },
+        "gleditsia triacanthos": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 11
+        },
+        "lagerstroemia indica": {
+          "precision": 0.35714285714285715,
+          "recall": 0.5,
+          "f1": 0.4166666666666667,
+          "support": 10
+        },
+        "liquidambar styraciflua": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 4
+        },
+        "magnolia grandiflora": {
+          "precision": 0.5,
+          "recall": 0.2,
+          "f1": 0.2857142857142857,
+          "support": 10
+        },
+        "platanus x acerifolia": {
+          "precision": 0.2,
+          "recall": 0.4,
+          "f1": 0.26666666666666666,
+          "support": 5
+        },
+        "pyrus calleryana": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        },
+        "ulmus parvifolia": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "zelkova serrata": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 6
+        }
+      },
+      "confusion": [
+        [
+          0,
+          3,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          2,
+          0,
+          1,
+          1,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          1,
+          0,
+          0,
+          2,
+          2,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          5,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      ],
+      "selective": {
+        "cov_1.00": 0.14492753623188406,
+        "cov_0.80": 0.14545454545454545,
+        "cov_0.60": 0.14634146341463414,
+        "cov_0.40": 0.14285714285714285
+      }
+    }
+  ],
+  "paired_bootstrap_pvalues_vs_C1": {
+    "C0_aerial_single": 0.016,
+    "C0_street_single": 1.0,
+    "C2_naip_temporal": 0.112,
+    "C2_street_temporal": 0.562,
+    "B_mean": 0.022,
+    "B_attn": 0.246,
+    "B_txf": 0.11
+  }
+}

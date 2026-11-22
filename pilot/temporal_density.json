@@ -1,0 +1,2119 @@
+{
+  "n_sample": 300,
+  "frac_ge_2_dates": 0.21333333333333335,
+  "frac_ge_4_dates": 0.07,
+  "histogram_distinct_dates": {
+    "0": 155,
+    "1": 81,
+    "2": 26,
+    "3": 17,
+    "4": 10,
+    "5": 7,
+    "6": 1,
+    "7": 1,
+    "8": 1,
+    "9": 1
+  },
+  "per_tree": [
+    {
+      "tree_id": "NYC-0536925",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0002963",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0450551",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0274770",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0085586",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0024064",
+      "city": "SF",
+      "n_candidates": 6,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0064045",
+      "city": "SF",
+      "n_candidates": 5,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0057514",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0557913",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0020407",
+      "city": "SF",
+      "n_candidates": 29,
+      "n_pose_pass": 10,
+      "n_distinct_dates": 8
+    },
+    {
+      "tree_id": "NYC-0554167",
+      "city": "NYC",
+      "n_candidates": 23,
+      "n_pose_pass": 9,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0046375",
+      "city": "SF",
+      "n_candidates": 20,
+      "n_pose_pass": 8,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0564061",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0245255",
+      "city": "NYC",
+      "n_candidates": 23,
+      "n_pose_pass": 9,
+      "n_distinct_dates": 3
+    },
+    {
+      "tree_id": "NYC-0117723",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0642903",
+      "city": "NYC",
+      "n_candidates": 31,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0093441",
+      "city": "SF",
+      "n_candidates": 21,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 3
+    },
+    {
+      "tree_id": "NYC-0316268",
+      "city": "NYC",
+      "n_candidates": 22,
+      "n_pose_pass": 6,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0000560",
+      "city": "SF",
+      "n_candidates": 42,
+      "n_pose_pass": 15,
+      "n_distinct_dates": 3
+    },
+    {
+      "tree_id": "NYC-0374116",
+      "city": "NYC",
+      "n_candidates": 4,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0043785",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0004292",
+      "city": "SF",
+      "n_candidates": 9,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0133492",
+      "city": "SF",
+      "n_candidates": 26,
+      "n_pose_pass": 7,
+      "n_distinct_dates": 5
+    },
+    {
+      "tree_id": "NYC-0649308",
+      "city": "NYC",
+      "n_candidates": 6,
+      "n_pose_pass": 4,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0069591",
+      "city": "SF",
+      "n_candidates": 19,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "SF-0052541",
+      "city": "SF",
+      "n_candidates": 3,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0236398",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0094340",
+      "city": "SF",
+      "n_candidates": 2,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0154078",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0633185",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0136678",
+      "city": "SF",
+      "n_candidates": 11,
+      "n_pose_pass": 5,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "NYC-0174425",
+      "city": "NYC",
+      "n_candidates": 40,
+      "n_pose_pass": 16,
+      "n_distinct_dates": 3
+    },
+    {
+      "tree_id": "SF-0104810",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0463538",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0269648",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0020728",
+      "city": "SF",
+      "n_candidates": 10,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0282289",
+      "city": "NYC",
+      "n_candidates": 13,
+      "n_pose_pass": 7,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0061642",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0337337",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0104515",
+      "city": "SF",
+      "n_candidates": 27,
+      "n_pose_pass": 5,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0126606",
+      "city": "SF",
+      "n_candidates": 13,
+      "n_pose_pass": 7,
+      "n_distinct_dates": 3
+    },
+    {
+      "tree_id": "SF-0084353",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0082182",
+      "city": "SF",
+      "n_candidates": 27,
+      "n_pose_pass": 9,
+      "n_distinct_dates": 3
+    },
+    {
+      "tree_id": "NYC-0089863",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0068624",
+      "city": "SF",
+      "n_candidates": 2,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0343104",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0068091",
+      "city": "SF",
+      "n_candidates": 2,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0121447",
+      "city": "SF",
+      "n_candidates": 6,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0031717",
+      "city": "SF",
+      "n_candidates": 21,
+      "n_pose_pass": 17,
+      "n_distinct_dates": 5
+    },
+    {
+      "tree_id": "NYC-0034424",
+      "city": "NYC",
+      "n_candidates": 10,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0014404",
+      "city": "SF",
+      "n_candidates": 8,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "NYC-0018933",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0096923",
+      "city": "SF",
+      "n_candidates": 12,
+      "n_pose_pass": 5,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0084205",
+      "city": "SF",
+      "n_candidates": 9,
+      "n_pose_pass": 4,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0148991",
+      "city": "NYC",
+      "n_candidates": 12,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0012181",
+      "city": "SF",
+      "n_candidates": 27,
+      "n_pose_pass": 6,
+      "n_distinct_dates": 3
+    },
+    {
+      "tree_id": "SF-0117422",
+      "city": "SF",
+      "n_candidates": 16,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "NYC-0307553",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0307797",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0015521",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0089760",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0010690",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0120128",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0066528",
+      "city": "SF",
+      "n_candidates": 41,
+      "n_pose_pass": 16,
+      "n_distinct_dates": 3
+    },
+    {
+      "tree_id": "NYC-0382265",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0124726",
+      "city": "SF",
+      "n_candidates": 3,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0060532",
+      "city": "SF",
+      "n_candidates": 21,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "NYC-0353434",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0037802",
+      "city": "SF",
+      "n_candidates": 3,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0137109",
+      "city": "SF",
+      "n_candidates": 13,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0165478",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0145094",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0134327",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0107719",
+      "city": "SF",
+      "n_candidates": 11,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0009552",
+      "city": "NYC",
+      "n_candidates": 19,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0205217",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0609747",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0537445",
+      "city": "NYC",
+      "n_candidates": 10,
+      "n_pose_pass": 4,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0104121",
+      "city": "SF",
+      "n_candidates": 5,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0078139",
+      "city": "SF",
+      "n_candidates": 13,
+      "n_pose_pass": 4,
+      "n_distinct_dates": 4
+    },
+    {
+      "tree_id": "SF-0075189",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0127628",
+      "city": "SF",
+      "n_candidates": 5,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0042994",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0083076",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0319431",
+      "city": "NYC",
+      "n_candidates": 11,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0149051",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0105168",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0034244",
+      "city": "SF",
+      "n_candidates": 22,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0353337",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0522572",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0435875",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0100050",
+      "city": "SF",
+      "n_candidates": 15,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 3
+    },
+    {
+      "tree_id": "SF-0070646",
+      "city": "SF",
+      "n_candidates": 5,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0024731",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0005989",
+      "city": "SF",
+      "n_candidates": 27,
+      "n_pose_pass": 4,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "SF-0130005",
+      "city": "SF",
+      "n_candidates": 10,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0126232",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0156939",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0137476",
+      "city": "SF",
+      "n_candidates": 5,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0570200",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0038080",
+      "city": "SF",
+      "n_candidates": 4,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0103468",
+      "city": "SF",
+      "n_candidates": 17,
+      "n_pose_pass": 8,
+      "n_distinct_dates": 3
+    },
+    {
+      "tree_id": "NYC-0474034",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0571878",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0003261",
+      "city": "SF",
+      "n_candidates": 30,
+      "n_pose_pass": 11,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0109407",
+      "city": "SF",
+      "n_candidates": 7,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0355618",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0321116",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0090655",
+      "city": "SF",
+      "n_candidates": 9,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "SF-0120571",
+      "city": "SF",
+      "n_candidates": 10,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0053388",
+      "city": "SF",
+      "n_candidates": 2,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0029612",
+      "city": "SF",
+      "n_candidates": 1,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0196324",
+      "city": "NYC",
+      "n_candidates": 13,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0206251",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0604315",
+      "city": "NYC",
+      "n_candidates": 18,
+      "n_pose_pass": 8,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "SF-0109164",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0233026",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0097078",
+      "city": "SF",
+      "n_candidates": 25,
+      "n_pose_pass": 9,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "NYC-0527735",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0024878",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0490417",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0316725",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0347175",
+      "city": "NYC",
+      "n_candidates": 10,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0121598",
+      "city": "SF",
+      "n_candidates": 15,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "NYC-0579940",
+      "city": "NYC",
+      "n_candidates": 17,
+      "n_pose_pass": 4,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0380117",
+      "city": "NYC",
+      "n_candidates": 36,
+      "n_pose_pass": 11,
+      "n_distinct_dates": 3
+    },
+    {
+      "tree_id": "NYC-0479327",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0050564",
+      "city": "SF",
+      "n_candidates": 3,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0018101",
+      "city": "SF",
+      "n_candidates": 8,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0114793",
+      "city": "SF",
+      "n_candidates": 34,
+      "n_pose_pass": 9,
+      "n_distinct_dates": 5
+    },
+    {
+      "tree_id": "NYC-0623068",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0020047",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0059102",
+      "city": "SF",
+      "n_candidates": 4,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0042660",
+      "city": "NYC",
+      "n_candidates": 22,
+      "n_pose_pass": 7,
+      "n_distinct_dates": 3
+    },
+    {
+      "tree_id": "SF-0029325",
+      "city": "SF",
+      "n_candidates": 47,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0020648",
+      "city": "SF",
+      "n_candidates": 5,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0590839",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0012988",
+      "city": "SF",
+      "n_candidates": 18,
+      "n_pose_pass": 11,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0001501",
+      "city": "SF",
+      "n_candidates": 13,
+      "n_pose_pass": 4,
+      "n_distinct_dates": 4
+    },
+    {
+      "tree_id": "NYC-0461010",
+      "city": "NYC",
+      "n_candidates": 11,
+      "n_pose_pass": 5,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0058968",
+      "city": "NYC",
+      "n_candidates": 5,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0034754",
+      "city": "NYC",
+      "n_candidates": 8,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0358346",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0048751",
+      "city": "SF",
+      "n_candidates": 23,
+      "n_pose_pass": 10,
+      "n_distinct_dates": 7
+    },
+    {
+      "tree_id": "SF-0022181",
+      "city": "SF",
+      "n_candidates": 4,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "SF-0107769",
+      "city": "SF",
+      "n_candidates": 31,
+      "n_pose_pass": 6,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0280452",
+      "city": "NYC",
+      "n_candidates": 8,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0012945",
+      "city": "SF",
+      "n_candidates": 28,
+      "n_pose_pass": 10,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "SF-0063881",
+      "city": "SF",
+      "n_candidates": 19,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0233403",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0126387",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0128184",
+      "city": "SF",
+      "n_candidates": 15,
+      "n_pose_pass": 6,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0128519",
+      "city": "SF",
+      "n_candidates": 8,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0102092",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0006724",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0117947",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0115552",
+      "city": "SF",
+      "n_candidates": 44,
+      "n_pose_pass": 16,
+      "n_distinct_dates": 4
+    },
+    {
+      "tree_id": "SF-0073819",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0089711",
+      "city": "SF",
+      "n_candidates": 33,
+      "n_pose_pass": 6,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "SF-0127700",
+      "city": "SF",
+      "n_candidates": 19,
+      "n_pose_pass": 8,
+      "n_distinct_dates": 4
+    },
+    {
+      "tree_id": "NYC-0395319",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0108369",
+      "city": "SF",
+      "n_candidates": 24,
+      "n_pose_pass": 15,
+      "n_distinct_dates": 6
+    },
+    {
+      "tree_id": "SF-0123944",
+      "city": "SF",
+      "n_candidates": 16,
+      "n_pose_pass": 6,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "NYC-0256628",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0092305",
+      "city": "NYC",
+      "n_candidates": 12,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0571728",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0033539",
+      "city": "SF",
+      "n_candidates": 5,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0280706",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0082443",
+      "city": "SF",
+      "n_candidates": 3,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0004504",
+      "city": "SF",
+      "n_candidates": 14,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0088896",
+      "city": "SF",
+      "n_candidates": 11,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "SF-0028863",
+      "city": "SF",
+      "n_candidates": 1,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0028924",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0450185",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0536175",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0453420",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0107541",
+      "city": "SF",
+      "n_candidates": 4,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0049492",
+      "city": "SF",
+      "n_candidates": 41,
+      "n_pose_pass": 9,
+      "n_distinct_dates": 5
+    },
+    {
+      "tree_id": "SF-0057329",
+      "city": "SF",
+      "n_candidates": 33,
+      "n_pose_pass": 7,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0093863",
+      "city": "SF",
+      "n_candidates": 18,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "NYC-0079529",
+      "city": "NYC",
+      "n_candidates": 22,
+      "n_pose_pass": 11,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "SF-0133191",
+      "city": "SF",
+      "n_candidates": 10,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0599128",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0003425",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0116776",
+      "city": "SF",
+      "n_candidates": 17,
+      "n_pose_pass": 4,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "SF-0049282",
+      "city": "SF",
+      "n_candidates": 5,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0184688",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0124752",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0126759",
+      "city": "SF",
+      "n_candidates": 47,
+      "n_pose_pass": 14,
+      "n_distinct_dates": 5
+    },
+    {
+      "tree_id": "SF-0100491",
+      "city": "SF",
+      "n_candidates": 27,
+      "n_pose_pass": 6,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0011184",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0634172",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0306277",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0074031",
+      "city": "SF",
+      "n_candidates": 7,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0629952",
+      "city": "NYC",
+      "n_candidates": 13,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0008021",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0022811",
+      "city": "NYC",
+      "n_candidates": 5,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0005954",
+      "city": "NYC",
+      "n_candidates": 4,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0566236",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0076254",
+      "city": "SF",
+      "n_candidates": 26,
+      "n_pose_pass": 8,
+      "n_distinct_dates": 4
+    },
+    {
+      "tree_id": "SF-0062660",
+      "city": "SF",
+      "n_candidates": 2,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0080576",
+      "city": "SF",
+      "n_candidates": 36,
+      "n_pose_pass": 13,
+      "n_distinct_dates": 3
+    },
+    {
+      "tree_id": "NYC-0565575",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0126037",
+      "city": "SF",
+      "n_candidates": 42,
+      "n_pose_pass": 13,
+      "n_distinct_dates": 4
+    },
+    {
+      "tree_id": "SF-0033035",
+      "city": "SF",
+      "n_candidates": 32,
+      "n_pose_pass": 6,
+      "n_distinct_dates": 4
+    },
+    {
+      "tree_id": "NYC-0421151",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0062906",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0043652",
+      "city": "SF",
+      "n_candidates": 24,
+      "n_pose_pass": 8,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0031577",
+      "city": "SF",
+      "n_candidates": 14,
+      "n_pose_pass": 10,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "NYC-0082935",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0012108",
+      "city": "SF",
+      "n_candidates": 11,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "NYC-0252282",
+      "city": "NYC",
+      "n_candidates": 1,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0041343",
+      "city": "SF",
+      "n_candidates": 43,
+      "n_pose_pass": 21,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0136873",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0096635",
+      "city": "SF",
+      "n_candidates": 22,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0023489",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0070516",
+      "city": "SF",
+      "n_candidates": 16,
+      "n_pose_pass": 9,
+      "n_distinct_dates": 5
+    },
+    {
+      "tree_id": "NYC-0079398",
+      "city": "NYC",
+      "n_candidates": 36,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0273169",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0520836",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0002669",
+      "city": "SF",
+      "n_candidates": 21,
+      "n_pose_pass": 9,
+      "n_distinct_dates": 3
+    },
+    {
+      "tree_id": "SF-0124627",
+      "city": "SF",
+      "n_candidates": 36,
+      "n_pose_pass": 17,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "SF-0024991",
+      "city": "SF",
+      "n_candidates": 3,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0017117",
+      "city": "SF",
+      "n_candidates": 33,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0115710",
+      "city": "SF",
+      "n_candidates": 35,
+      "n_pose_pass": 13,
+      "n_distinct_dates": 4
+    },
+    {
+      "tree_id": "NYC-0540541",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0022334",
+      "city": "SF",
+      "n_candidates": 18,
+      "n_pose_pass": 5,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0113030",
+      "city": "SF",
+      "n_candidates": 38,
+      "n_pose_pass": 6,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0097927",
+      "city": "SF",
+      "n_candidates": 10,
+      "n_pose_pass": 4,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0044820",
+      "city": "SF",
+      "n_candidates": 21,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0056674",
+      "city": "SF",
+      "n_candidates": 18,
+      "n_pose_pass": 10,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0066310",
+      "city": "SF",
+      "n_candidates": 21,
+      "n_pose_pass": 5,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0011902",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0042154",
+      "city": "SF",
+      "n_candidates": 1,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0065507",
+      "city": "SF",
+      "n_candidates": 1,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0537504",
+      "city": "NYC",
+      "n_candidates": 3,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0007579",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0605339",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0139302",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0002408",
+      "city": "SF",
+      "n_candidates": 6,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0315009",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0097668",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0356717",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0109228",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0086709",
+      "city": "SF",
+      "n_candidates": 8,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0046462",
+      "city": "SF",
+      "n_candidates": 1,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0112365",
+      "city": "NYC",
+      "n_candidates": 24,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0020935",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0107582",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0124663",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0049984",
+      "city": "SF",
+      "n_candidates": 4,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0077971",
+      "city": "NYC",
+      "n_candidates": 13,
+      "n_pose_pass": 5,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "SF-0073660",
+      "city": "SF",
+      "n_candidates": 4,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0005440",
+      "city": "SF",
+      "n_candidates": 6,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0547272",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0039522",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0396601",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0091359",
+      "city": "SF",
+      "n_candidates": 4,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0043563",
+      "city": "SF",
+      "n_candidates": 38,
+      "n_pose_pass": 10,
+      "n_distinct_dates": 4
+    },
+    {
+      "tree_id": "NYC-0611575",
+      "city": "NYC",
+      "n_candidates": 29,
+      "n_pose_pass": 10,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0095633",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0269535",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0036431",
+      "city": "SF",
+      "n_candidates": 11,
+      "n_pose_pass": 4,
+      "n_distinct_dates": 4
+    },
+    {
+      "tree_id": "NYC-0435326",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0517874",
+      "city": "NYC",
+      "n_candidates": 20,
+      "n_pose_pass": 7,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0071315",
+      "city": "SF",
+      "n_candidates": 18,
+      "n_pose_pass": 5,
+      "n_distinct_dates": 3
+    },
+    {
+      "tree_id": "NYC-0045564",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0490901",
+      "city": "NYC",
+      "n_candidates": 2,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0454870",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0202691",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0023945",
+      "city": "SF",
+      "n_candidates": 31,
+      "n_pose_pass": 16,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0496612",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0032588",
+      "city": "NYC",
+      "n_candidates": 12,
+      "n_pose_pass": 5,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "SF-0046519",
+      "city": "SF",
+      "n_candidates": 13,
+      "n_pose_pass": 1,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0256152",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0128885",
+      "city": "SF",
+      "n_candidates": 20,
+      "n_pose_pass": 5,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "NYC-0049907",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0012966",
+      "city": "SF",
+      "n_candidates": 18,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0133049",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0002585",
+      "city": "SF",
+      "n_candidates": 40,
+      "n_pose_pass": 20,
+      "n_distinct_dates": 9
+    },
+    {
+      "tree_id": "NYC-0110681",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0066652",
+      "city": "SF",
+      "n_candidates": 13,
+      "n_pose_pass": 5,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0001819",
+      "city": "SF",
+      "n_candidates": 31,
+      "n_pose_pass": 14,
+      "n_distinct_dates": 3
+    },
+    {
+      "tree_id": "NYC-0531444",
+      "city": "NYC",
+      "n_candidates": 17,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0595994",
+      "city": "NYC",
+      "n_candidates": 27,
+      "n_pose_pass": 8,
+      "n_distinct_dates": 3
+    },
+    {
+      "tree_id": "NYC-0226198",
+      "city": "NYC",
+      "n_candidates": 9,
+      "n_pose_pass": 4,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0092659",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0468065",
+      "city": "NYC",
+      "n_candidates": 10,
+      "n_pose_pass": 4,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0121987",
+      "city": "SF",
+      "n_candidates": 38,
+      "n_pose_pass": 3,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0415670",
+      "city": "NYC",
+      "n_candidates": 7,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "SF-0002381",
+      "city": "SF",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0480909",
+      "city": "NYC",
+      "n_candidates": 1,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0123743",
+      "city": "SF",
+      "n_candidates": 11,
+      "n_pose_pass": 4,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "SF-0031038",
+      "city": "SF",
+      "n_candidates": 19,
+      "n_pose_pass": 2,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0269265",
+      "city": "NYC",
+      "n_candidates": 22,
+      "n_pose_pass": 6,
+      "n_distinct_dates": 1
+    },
+    {
+      "tree_id": "NYC-0557801",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "NYC-0513005",
+      "city": "NYC",
+      "n_candidates": 39,
+      "n_pose_pass": 11,
+      "n_distinct_dates": 5
+    },
+    {
+      "tree_id": "NYC-0128374",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    },
+    {
+      "tree_id": "SF-0021660",
+      "city": "SF",
+      "n_candidates": 13,
+      "n_pose_pass": 5,
+      "n_distinct_dates": 2
+    },
+    {
+      "tree_id": "NYC-0039669",
+      "city": "NYC",
+      "n_candidates": 0,
+      "n_pose_pass": 0,
+      "n_distinct_dates": 0
+    }
+  ]
+}

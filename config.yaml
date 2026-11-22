@@ -1,0 +1,110 @@
+# GeoTree configuration
+
+paths:
+  data_dir: data
+  raw_dir: data/raw
+  processed_dir: data/processed
+  overhead_dir: data/raw/overhead
+  streetlevel_dir: data/raw/streetlevel
+  features_dir: data/processed/features
+  splits_dir: data/processed/splits
+  results_dir: results
+
+cities:
+  - name: NYC
+    inventory_url: "https://data.cityofnewyork.us/api/views/uvpi-gqnh/rows.csv?accessType=DOWNLOAD"
+    columns:
+      lat: latitude
+      lon: longitude
+      species_sci: spc_latin
+      species_common: spc_common
+    bbox: [-74.26, 40.49, -73.70, 40.92]
+  - name: SF
+    inventory_url: "https://data.sfgov.org/api/views/tkzw-k3nq/rows.csv?accessType=DOWNLOAD"
+    columns:
+      lat: latitude
+      lon: longitude
+      species_sci: species        # SF stores "Sci :: Common" in one field
+      species_common: species
+    species_split: " :: "
+    bbox: [-122.52, 37.70, -122.35, 37.84]
+  - name: DC
+    inventory_url: "https://opendata.arcgis.com/api/v3/datasets/f6c3c04113944f23a7993f2e603abaf2_23/downloads/data?format=csv&spatialRefId=4326"
+    columns:
+      lat: Y
+      lon: X
+      species_sci: SCI_NM
+      species_common: CMMN_NM
+    bbox: [-77.12, 38.79, -76.90, 39.00]
+
+# Target species (common urban trees visible from both views). Each entry
+# below is a list of synonyms that map to the same canonical label; the
+# first entry is the canonical name.
+target_species:
+  - ["platanus x acerifolia", "platanus x hispanica"]   # London planetree
+  - ["gleditsia triacanthos"]                             # Honeylocust
+  - ["pyrus calleryana"]                                  # Callery pear
+  - ["ginkgo biloba"]                                     # Ginkgo
+  - ["liquidambar styraciflua"]                           # American sweetgum
+  - ["ulmus parvifolia"]                                  # Chinese elm
+  - ["lagerstroemia indica"]                              # Crape myrtle
+  - ["magnolia grandiflora"]                              # Southern magnolia
+  - ["acer rubrum"]                                       # Red maple
+  - ["zelkova serrata"]                                   # Japanese zelkova
+
+# Per-species, per-city cap to control runtime
+max_trees_per_species_per_city: 500
+
+# Overhead imagery
+overhead:
+  crop_meters: 20.0        # square side in metres, centred on tree
+  crop_pixels: 224         # output size
+  stac_endpoint: "https://planetarycomputer.microsoft.com/api/stac/v1"
+  collection: "naip"
+
+# Street-level imagery
+# Loose fetch; strict post-filter applied below so the trained model only
+# sees high-quality pose-aligned pairs.
+streetlevel:
+  search_radius_m: 30
+  max_candidates_per_tree: 50
+  min_distance_m: 2.0
+  max_distance_m: 25.0
+  heading_tolerance_deg: 90
+  image_size: 1024
+  mapillary_api: "https://graph.mapillary.com/images"
+
+# Post-filter applied to the ALREADY-DOWNLOADED Mapillary metadata, so we can
+# retighten without re-fetching. Set to null to disable.
+streetlevel_strict:
+  min_distance_m: 3.0
+  max_distance_m: 15.0
+  heading_tolerance_deg: 60
+
+# Splits
+splits:
+  geohash_precision: 6     # ~1.2 km x 0.6 km blocks
+  train_frac: 0.70
+  val_frac: 0.10
+  test_frac: 0.20
+  random_seed: 1337
+
+# Features
+features:
+  backbone: dinov2_b      # resnet50 | dinov2_s | dinov2_b
+  pretrained: imagenet
+  batch_size: 32
+  device: auto
+
+# Classifier heads
+classifier:
+  type: logreg             # logreg | mlp
+  C: 1.0
+  max_iter: 2000
+  mlp_hidden: 512
+  dropout: 0.3
+
+# Evaluation
+evaluation:
+  bootstrap_resamples: 1000
+  confidence: 0.95

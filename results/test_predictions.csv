@@ -1,0 +1,113 @@
+tree_id,city,lat,lon,species_label,overhead_path,street_path,true,pred,pred_confidence,model,correct
+NYC-0022811,NYC,40.68847255,-73.96780549,acer rubrum,data\raw\overhead\NYC-0022811.png,data\raw\streetlevel\NYC-0022811.jpg,acer rubrum,acer rubrum,0.70202786,fusion_concat,True
+NYC-0052165,NYC,40.74691288,-73.89775381,ginkgo biloba,data\raw\overhead\NYC-0052165.png,data\raw\streetlevel\NYC-0052165.jpg,ginkgo biloba,ginkgo biloba,0.4132093,fusion_concat,True
+NYC-0099661,NYC,40.7759186,-73.95920263,ginkgo biloba,data\raw\overhead\NYC-0099661.png,data\raw\streetlevel\NYC-0099661.jpg,ginkgo biloba,ulmus parvifolia,0.71528316,fusion_concat,False
+NYC-0206869,NYC,40.68155609,-73.87768851,ginkgo biloba,data\raw\overhead\NYC-0206869.png,data\raw\streetlevel\NYC-0206869.jpg,ginkgo biloba,ginkgo biloba,0.8112492,fusion_concat,True
+NYC-0048777,NYC,40.76036856,-73.77230337,ginkgo biloba,data\raw\overhead\NYC-0048777.png,data\raw\streetlevel\NYC-0048777.jpg,ginkgo biloba,platanus x acerifolia,0.36627746,fusion_concat,False
+NYC-0042437,NYC,40.72640432,-73.72476524,gleditsia triacanthos,data\raw\overhead\NYC-0042437.png,data\raw\streetlevel\NYC-0042437.jpg,gleditsia triacanthos,pyrus calleryana,0.7965874,fusion_concat,False
+NYC-0599304,NYC,40.72128049,-73.86497543,gleditsia triacanthos,data\raw\overhead\NYC-0599304.png,data\raw\streetlevel\NYC-0599304.jpg,gleditsia triacanthos,acer rubrum,0.6161767,fusion_concat,False
+NYC-0075471,NYC,40.84003663,-73.93878622,gleditsia triacanthos,data\raw\overhead\NYC-0075471.png,data\raw\streetlevel\NYC-0075471.jpg,gleditsia triacanthos,magnolia grandiflora,0.5906225,fusion_concat,False
+NYC-0070859,NYC,40.80222755,-73.91703399,liquidambar styraciflua,data\raw\overhead\NYC-0070859.png,data\raw\streetlevel\NYC-0070859.jpg,liquidambar styraciflua,ginkgo biloba,0.8927338,fusion_concat,False
+NYC-0280452,NYC,40.83903591,-73.90387108,magnolia grandiflora,data\raw\overhead\NYC-0280452.png,data\raw\streetlevel\NYC-0280452.jpg,magnolia grandiflora,ginkgo biloba,0.52575666,fusion_concat,False
+NYC-0531458,NYC,40.74690626,-73.95627926,magnolia grandiflora,data\raw\overhead\NYC-0531458.png,data\raw\streetlevel\NYC-0531458.jpg,magnolia grandiflora,acer rubrum,0.7797671,fusion_concat,False
+NYC-0304093,NYC,40.75997654,-73.96884372,magnolia grandiflora,data\raw\overhead\NYC-0304093.png,data\raw\streetlevel\NYC-0304093.jpg,magnolia grandiflora,zelkova serrata,0.99811894,fusion_concat,False
+NYC-0638185,NYC,40.76477741,-73.93841622,magnolia grandiflora,data\raw\overhead\NYC-0638185.png,data\raw\streetlevel\NYC-0638185.jpg,magnolia grandiflora,magnolia grandiflora,0.41014588,fusion_concat,True
+NYC-0061925,NYC,40.65784133,-73.98147316,platanus x acerifolia,data\raw\overhead\NYC-0061925.png,data\raw\streetlevel\NYC-0061925.jpg,platanus x acerifolia,magnolia grandiflora,0.4472728,fusion_concat,False
+NYC-0216702,NYC,40.68006318,-73.87558122,platanus x acerifolia,data\raw\overhead\NYC-0216702.png,data\raw\streetlevel\NYC-0216702.jpg,platanus x acerifolia,platanus x acerifolia,0.6195793,fusion_concat,True
+NYC-0468065,NYC,40.6536421,-73.84055252,platanus x acerifolia,data\raw\overhead\NYC-0468065.png,data\raw\streetlevel\NYC-0468065.jpg,platanus x acerifolia,ginkgo biloba,0.9720613,fusion_concat,False
+NYC-0600173,NYC,40.6646962,-73.7339687,pyrus calleryana,data\raw\overhead\NYC-0600173.png,data\raw\streetlevel\NYC-0600173.jpg,pyrus calleryana,ginkgo biloba,0.84819263,fusion_concat,False
+NYC-0269316,NYC,40.68549513,-73.97496912,pyrus calleryana,data\raw\overhead\NYC-0269316.png,data\raw\streetlevel\NYC-0269316.jpg,pyrus calleryana,ginkgo biloba,0.95381993,fusion_concat,False
+NYC-0157944,NYC,40.86773694,-73.86308714,ulmus parvifolia,data\raw\overhead\NYC-0157944.png,data\raw\streetlevel\NYC-0157944.jpg,ulmus parvifolia,ulmus parvifolia,0.9704644,fusion_concat,True
+NYC-0013158,NYC,40.55439043,-74.13284334,ulmus parvifolia,data\raw\overhead\NYC-0013158.png,data\raw\streetlevel\NYC-0013158.jpg,ulmus parvifolia,platanus x acerifolia,0.6105858,fusion_concat,False
+NYC-0339905,NYC,40.68742408,-73.77565766,zelkova serrata,data\raw\overhead\NYC-0339905.png,data\raw\streetlevel\NYC-0339905.jpg,zelkova serrata,liquidambar styraciflua,0.43571305,fusion_concat,False
+NYC-0621674,NYC,40.77354401,-73.96613541,zelkova serrata,data\raw\overhead\NYC-0621674.png,data\raw\streetlevel\NYC-0621674.jpg,zelkova serrata,platanus x acerifolia,0.3728871,fusion_concat,False
+NYC-0229126,NYC,40.60178831,-74.06689994,zelkova serrata,data\raw\overhead\NYC-0229126.png,data\raw\streetlevel\NYC-0229126.jpg,zelkova serrata,ginkgo biloba,0.43447128,fusion_concat,False
+NYC-0554777,NYC,40.87922538,-73.90600736,zelkova serrata,data\raw\overhead\NYC-0554777.png,data\raw\streetlevel\NYC-0554777.jpg,zelkova serrata,ulmus parvifolia,0.497571,fusion_concat,False
+NYC-0108966,NYC,40.86419917,-73.88956026,zelkova serrata,data\raw\overhead\NYC-0108966.png,data\raw\streetlevel\NYC-0108966.jpg,zelkova serrata,zelkova serrata,0.37006915,fusion_concat,True
+SF-0036431,SF,37.763503,-122.410177,acer rubrum,data\raw\overhead\SF-0036431.png,data\raw\streetlevel\SF-0036431.jpg,acer rubrum,pyrus calleryana,0.64362615,fusion_concat,False
+SF-0012181,SF,37.779689,-122.424106,acer rubrum,data\raw\overhead\SF-0012181.png,data\raw\streetlevel\SF-0012181.jpg,acer rubrum,platanus x acerifolia,0.7351915,fusion_concat,False
+SF-0082772,SF,37.752102,-122.480931,acer rubrum,data\raw\overhead\SF-0082772.png,data\raw\streetlevel\SF-0082772.jpg,acer rubrum,pyrus calleryana,0.835664,fusion_concat,False
+SF-0020648,SF,37.797316,-122.411073,acer rubrum,data\raw\overhead\SF-0020648.png,data\raw\streetlevel\SF-0020648.jpg,acer rubrum,lagerstroemia indica,0.7248563,fusion_concat,False
+SF-0073870,SF,37.76202,-122.417522,acer rubrum,data\raw\overhead\SF-0073870.png,data\raw\streetlevel\SF-0073870.jpg,acer rubrum,gleditsia triacanthos,0.3963427,fusion_concat,False
+SF-0029794,SF,37.797316,-122.411073,acer rubrum,data\raw\overhead\SF-0029794.png,data\raw\streetlevel\SF-0029794.jpg,acer rubrum,pyrus calleryana,0.91477144,fusion_concat,False
+SF-0081595,SF,37.773461,-122.41109,acer rubrum,data\raw\overhead\SF-0081595.png,data\raw\streetlevel\SF-0081595.jpg,acer rubrum,ginkgo biloba,0.49871448,fusion_concat,False
+SF-0067171,SF,37.779673,-122.424226,acer rubrum,data\raw\overhead\SF-0067171.png,data\raw\streetlevel\SF-0067171.jpg,acer rubrum,acer rubrum,0.5475489,fusion_concat,True
+SF-0003105,SF,37.754602,-122.42782,acer rubrum,data\raw\overhead\SF-0003105.png,data\raw\streetlevel\SF-0003105.jpg,acer rubrum,ginkgo biloba,0.582008,fusion_concat,False
+SF-0065006,SF,37.751902,-122.464269,acer rubrum,data\raw\overhead\SF-0065006.png,data\raw\streetlevel\SF-0065006.jpg,acer rubrum,liquidambar styraciflua,0.62881976,fusion_concat,False
+SF-0084810,SF,37.755219,-122.42344,ginkgo biloba,data\raw\overhead\SF-0084810.png,data\raw\streetlevel\SF-0084810.jpg,ginkgo biloba,ginkgo biloba,0.90734226,fusion_concat,True
+SF-0041492,SF,37.761966,-122.396572,ginkgo biloba,data\raw\overhead\SF-0041492.png,data\raw\streetlevel\SF-0041492.jpg,ginkgo biloba,magnolia grandiflora,0.9866866,fusion_concat,False
+SF-0118455,SF,37.748869,-122.435237,ginkgo biloba,data\raw\overhead\SF-0118455.png,data\raw\streetlevel\SF-0118455.jpg,ginkgo biloba,ginkgo biloba,0.63455,fusion_concat,True
+SF-0065561,SF,37.78068,-122.416483,ginkgo biloba,data\raw\overhead\SF-0065561.png,data\raw\streetlevel\SF-0065561.jpg,ginkgo biloba,zelkova serrata,0.9367854,fusion_concat,False
+SF-0057664,SF,37.788021,-122.453811,ginkgo biloba,data\raw\overhead\SF-0057664.png,data\raw\streetlevel\SF-0057664.jpg,ginkgo biloba,lagerstroemia indica,0.28307354,fusion_concat,False
+SF-0087347,SF,37.767418,-122.436429,ginkgo biloba,data\raw\overhead\SF-0087347.png,data\raw\streetlevel\SF-0087347.jpg,ginkgo biloba,lagerstroemia indica,0.46988752,fusion_concat,False
+SF-0049282,SF,37.73244,-122.436841,ginkgo biloba,data\raw\overhead\SF-0049282.png,data\raw\streetlevel\SF-0049282.jpg,ginkgo biloba,magnolia grandiflora,0.78578347,fusion_concat,False
+SF-0105907,SF,37.784413,-122.477614,ginkgo biloba,data\raw\overhead\SF-0105907.png,data\raw\streetlevel\SF-0105907.jpg,ginkgo biloba,lagerstroemia indica,0.516547,fusion_concat,False
+SF-0023651,SF,37.757184,-122.411328,ginkgo biloba,data\raw\overhead\SF-0023651.png,data\raw\streetlevel\SF-0023651.jpg,ginkgo biloba,acer rubrum,0.59132624,fusion_concat,False
+SF-0121100,SF,37.766143,-122.39892,gleditsia triacanthos,data\raw\overhead\SF-0121100.png,data\raw\streetlevel\SF-0121100.jpg,gleditsia triacanthos,ulmus parvifolia,0.5659021,fusion_concat,False
+SF-0125893,SF,37.768727,-122.404793,gleditsia triacanthos,data\raw\overhead\SF-0125893.png,data\raw\streetlevel\SF-0125893.jpg,gleditsia triacanthos,ulmus parvifolia,0.4211606,fusion_concat,False
+SF-0076254,SF,37.768866,-122.404806,gleditsia triacanthos,data\raw\overhead\SF-0076254.png,data\raw\streetlevel\SF-0076254.jpg,gleditsia triacanthos,acer rubrum,0.5454736,fusion_concat,False
+SF-0116776,SF,37.765974,-122.398903,gleditsia triacanthos,data\raw\overhead\SF-0116776.png,data\raw\streetlevel\SF-0116776.jpg,gleditsia triacanthos,gleditsia triacanthos,0.64920694,fusion_concat,True
+SF-0100377,SF,37.769031,-122.404816,gleditsia triacanthos,data\raw\overhead\SF-0100377.png,data\raw\streetlevel\SF-0100377.jpg,gleditsia triacanthos,ulmus parvifolia,0.48093793,fusion_concat,False
+SF-0035013,SF,37.773057,-122.391319,gleditsia triacanthos,data\raw\overhead\SF-0035013.png,data\raw\streetlevel\SF-0035013.jpg,gleditsia triacanthos,ulmus parvifolia,0.7572648,fusion_concat,False
+SF-0086709,SF,37.768769,-122.404795,gleditsia triacanthos,data\raw\overhead\SF-0086709.png,data\raw\streetlevel\SF-0086709.jpg,gleditsia triacanthos,ulmus parvifolia,0.6305874,fusion_concat,False
+SF-0093791,SF,37.757524,-122.419865,gleditsia triacanthos,data\raw\overhead\SF-0093791.png,data\raw\streetlevel\SF-0093791.jpg,gleditsia triacanthos,acer rubrum,0.83889425,fusion_concat,False
+SF-0041535,SF,37.768923,-122.404812,gleditsia triacanthos,data\raw\overhead\SF-0041535.png,data\raw\streetlevel\SF-0041535.jpg,gleditsia triacanthos,ulmus parvifolia,0.8225804,fusion_concat,False
+SF-0104500,SF,37.768153,-122.43664,gleditsia triacanthos,data\raw\overhead\SF-0104500.png,data\raw\streetlevel\SF-0104500.jpg,gleditsia triacanthos,liquidambar styraciflua,0.7972376,fusion_concat,False
+SF-0039478,SF,37.766172,-122.398921,gleditsia triacanthos,data\raw\overhead\SF-0039478.png,data\raw\streetlevel\SF-0039478.jpg,gleditsia triacanthos,ulmus parvifolia,0.97814506,fusion_concat,False
+SF-0011076,SF,37.768975,-122.404813,gleditsia triacanthos,data\raw\overhead\SF-0011076.png,data\raw\streetlevel\SF-0011076.jpg,gleditsia triacanthos,ulmus parvifolia,0.8548217,fusion_concat,False
+SF-0069298,SF,37.721686,-122.460298,lagerstroemia indica,data\raw\overhead\SF-0069298.png,data\raw\streetlevel\SF-0069298.jpg,lagerstroemia indica,lagerstroemia indica,0.8744481,fusion_concat,True
+SF-0042626,SF,37.758617,-122.398939,lagerstroemia indica,data\raw\overhead\SF-0042626.png,data\raw\streetlevel\SF-0042626.jpg,lagerstroemia indica,liquidambar styraciflua,0.5566224,fusion_concat,False
+SF-0060532,SF,37.721784,-122.460402,lagerstroemia indica,data\raw\overhead\SF-0060532.png,data\raw\streetlevel\SF-0060532.jpg,lagerstroemia indica,lagerstroemia indica,0.93246657,fusion_concat,True
+SF-0031038,SF,37.721597,-122.460299,lagerstroemia indica,data\raw\overhead\SF-0031038.png,data\raw\streetlevel\SF-0031038.jpg,lagerstroemia indica,ginkgo biloba,0.5149676,fusion_concat,False
+SF-0109497,SF,37.718806,-122.450079,lagerstroemia indica,data\raw\overhead\SF-0109497.png,data\raw\streetlevel\SF-0109497.jpg,lagerstroemia indica,liquidambar styraciflua,0.5081064,fusion_concat,False
+SF-0077661,SF,37.761418,-122.422432,lagerstroemia indica,data\raw\overhead\SF-0077661.png,data\raw\streetlevel\SF-0077661.jpg,lagerstroemia indica,lagerstroemia indica,0.7289834,fusion_concat,True
+SF-0104524,SF,37.755685,-122.482036,lagerstroemia indica,data\raw\overhead\SF-0104524.png,data\raw\streetlevel\SF-0104524.jpg,lagerstroemia indica,gleditsia triacanthos,0.86781204,fusion_concat,False
+SF-0108873,SF,37.721716,-122.460298,lagerstroemia indica,data\raw\overhead\SF-0108873.png,data\raw\streetlevel\SF-0108873.jpg,lagerstroemia indica,ginkgo biloba,0.7085603,fusion_concat,False
+SF-0001059,SF,37.805112,-122.439489,lagerstroemia indica,data\raw\overhead\SF-0001059.png,data\raw\streetlevel\SF-0001059.jpg,lagerstroemia indica,magnolia grandiflora,0.42496037,fusion_concat,False
+SF-0047906,SF,37.761397,-122.422429,lagerstroemia indica,data\raw\overhead\SF-0047906.png,data\raw\streetlevel\SF-0047906.jpg,lagerstroemia indica,lagerstroemia indica,0.9097478,fusion_concat,True
+SF-0101586,SF,37.73005,-122.39643,lagerstroemia indica,data\raw\overhead\SF-0101586.png,data\raw\streetlevel\SF-0101586.jpg,lagerstroemia indica,magnolia grandiflora,0.5853006,fusion_concat,False
+SF-0008370,SF,37.728858,-122.389786,lagerstroemia indica,data\raw\overhead\SF-0008370.png,data\raw\streetlevel\SF-0008370.jpg,lagerstroemia indica,liquidambar styraciflua,0.51113296,fusion_concat,False
+SF-0068532,SF,37.795938,-122.414155,liquidambar styraciflua,data\raw\overhead\SF-0068532.png,data\raw\streetlevel\SF-0068532.jpg,liquidambar styraciflua,acer rubrum,0.4885079,fusion_concat,False
+SF-0079722,SF,37.762364,-122.43824,liquidambar styraciflua,data\raw\overhead\SF-0079722.png,data\raw\streetlevel\SF-0079722.jpg,liquidambar styraciflua,platanus x acerifolia,0.26448268,fusion_concat,False
+SF-0034777,SF,37.729416,-122.461309,liquidambar styraciflua,data\raw\overhead\SF-0034777.png,data\raw\streetlevel\SF-0034777.jpg,liquidambar styraciflua,lagerstroemia indica,0.76709634,fusion_concat,False
+SF-0084603,SF,37.775995,-122.425954,liquidambar styraciflua,data\raw\overhead\SF-0084603.png,data\raw\streetlevel\SF-0084603.jpg,liquidambar styraciflua,liquidambar styraciflua,0.88318115,fusion_concat,True
+SF-0109147,SF,37.750518,-122.464135,liquidambar styraciflua,data\raw\overhead\SF-0109147.png,data\raw\streetlevel\SF-0109147.jpg,liquidambar styraciflua,lagerstroemia indica,0.96039295,fusion_concat,False
+SF-0027312,SF,37.739072,-122.383505,liquidambar styraciflua,data\raw\overhead\SF-0027312.png,data\raw\streetlevel\SF-0027312.jpg,liquidambar styraciflua,pyrus calleryana,0.50766003,fusion_concat,False
+SF-0002793,SF,37.785103,-122.403607,liquidambar styraciflua,data\raw\overhead\SF-0002793.png,data\raw\streetlevel\SF-0002793.jpg,liquidambar styraciflua,platanus x acerifolia,0.5853137,fusion_concat,False
+SF-0003404,SF,37.805216,-122.435374,magnolia grandiflora,data\raw\overhead\SF-0003404.png,data\raw\streetlevel\SF-0003404.jpg,magnolia grandiflora,ulmus parvifolia,0.5189702,fusion_concat,False
+SF-0104515,SF,37.717425,-122.433015,magnolia grandiflora,data\raw\overhead\SF-0104515.png,data\raw\streetlevel\SF-0104515.jpg,magnolia grandiflora,gleditsia triacanthos,0.39635086,fusion_concat,False
+SF-0051586,SF,37.789969,-122.440528,magnolia grandiflora,data\raw\overhead\SF-0051586.png,data\raw\streetlevel\SF-0051586.jpg,magnolia grandiflora,ginkgo biloba,0.45169044,fusion_concat,False
+SF-0009416,SF,37.804405,-122.443648,magnolia grandiflora,data\raw\overhead\SF-0009416.png,data\raw\streetlevel\SF-0009416.jpg,magnolia grandiflora,pyrus calleryana,0.49959597,fusion_concat,False
+SF-0098074,SF,37.799125,-122.404538,magnolia grandiflora,data\raw\overhead\SF-0098074.png,data\raw\streetlevel\SF-0098074.jpg,magnolia grandiflora,ginkgo biloba,0.8587063,fusion_concat,False
+SF-0053388,SF,37.760206,-122.43201,magnolia grandiflora,data\raw\overhead\SF-0053388.png,data\raw\streetlevel\SF-0053388.jpg,magnolia grandiflora,platanus x acerifolia,0.5504385,fusion_concat,False
+SF-0121845,SF,37.78817,-122.443928,magnolia grandiflora,data\raw\overhead\SF-0121845.png,data\raw\streetlevel\SF-0121845.jpg,magnolia grandiflora,liquidambar styraciflua,0.709961,fusion_concat,False
+SF-0084323,SF,37.786513,-122.419952,magnolia grandiflora,data\raw\overhead\SF-0084323.png,data\raw\streetlevel\SF-0084323.jpg,magnolia grandiflora,zelkova serrata,0.78526837,fusion_concat,False
+SF-0124482,SF,37.760077,-122.433751,magnolia grandiflora,data\raw\overhead\SF-0124482.png,data\raw\streetlevel\SF-0124482.jpg,magnolia grandiflora,liquidambar styraciflua,0.5115942,fusion_concat,False
+SF-0065571,SF,37.77738,-122.427158,platanus x acerifolia,data\raw\overhead\SF-0065571.png,data\raw\streetlevel\SF-0065571.jpg,platanus x acerifolia,ulmus parvifolia,0.45942625,fusion_concat,False
+SF-0015906,SF,37.789053,-122.431999,platanus x acerifolia,data\raw\overhead\SF-0015906.png,data\raw\streetlevel\SF-0015906.jpg,platanus x acerifolia,zelkova serrata,0.59095937,fusion_concat,False
+SF-0034244,SF,37.78685,-122.421435,platanus x acerifolia,data\raw\overhead\SF-0034244.png,data\raw\streetlevel\SF-0034244.jpg,platanus x acerifolia,platanus x acerifolia,0.74264973,fusion_concat,True
+SF-0049984,SF,37.784446,-122.426209,platanus x acerifolia,data\raw\overhead\SF-0049984.png,data\raw\streetlevel\SF-0049984.jpg,platanus x acerifolia,platanus x acerifolia,0.5963189,fusion_concat,True
+SF-0094350,SF,37.808368,-122.408999,platanus x acerifolia,data\raw\overhead\SF-0094350.png,data\raw\streetlevel\SF-0094350.jpg,platanus x acerifolia,pyrus calleryana,0.42123193,fusion_concat,False
+SF-0014084,SF,37.790303,-122.452107,platanus x acerifolia,data\raw\overhead\SF-0014084.png,data\raw\streetlevel\SF-0014084.jpg,platanus x acerifolia,ginkgo biloba,0.50613993,fusion_concat,False
+SF-0001819,SF,37.789079,-122.455555,platanus x acerifolia,data\raw\overhead\SF-0001819.png,data\raw\streetlevel\SF-0001819.jpg,platanus x acerifolia,magnolia grandiflora,0.46159828,fusion_concat,False
+SF-0047652,SF,37.782704,-122.424241,platanus x acerifolia,data\raw\overhead\SF-0047652.png,data\raw\streetlevel\SF-0047652.jpg,platanus x acerifolia,platanus x acerifolia,0.8909943,fusion_concat,True
+SF-0069385,SF,37.723791,-122.388774,platanus x acerifolia,data\raw\overhead\SF-0069385.png,data\raw\streetlevel\SF-0069385.jpg,platanus x acerifolia,zelkova serrata,0.5361288,fusion_concat,False
+SF-0070646,SF,37.764531,-122.401478,pyrus calleryana,data\raw\overhead\SF-0070646.png,data\raw\streetlevel\SF-0070646.jpg,pyrus calleryana,pyrus calleryana,0.7793251,fusion_concat,True
+SF-0010070,SF,37.777804,-122.484671,pyrus calleryana,data\raw\overhead\SF-0010070.png,data\raw\streetlevel\SF-0010070.jpg,pyrus calleryana,ulmus parvifolia,0.91775334,fusion_concat,False
+SF-0042328,SF,37.773784,-122.392237,pyrus calleryana,data\raw\overhead\SF-0042328.png,data\raw\streetlevel\SF-0042328.jpg,pyrus calleryana,acer rubrum,0.43727976,fusion_concat,False
+SF-0113030,SF,37.788753,-122.400574,pyrus calleryana,data\raw\overhead\SF-0113030.png,data\raw\streetlevel\SF-0113030.jpg,pyrus calleryana,ulmus parvifolia,0.51765394,fusion_concat,False
+SF-0023825,SF,37.761996,-122.430881,pyrus calleryana,data\raw\overhead\SF-0023825.png,data\raw\streetlevel\SF-0023825.jpg,pyrus calleryana,liquidambar styraciflua,0.33399034,fusion_concat,False
+SF-0079556,SF,37.773919,-122.403289,pyrus calleryana,data\raw\overhead\SF-0079556.png,data\raw\streetlevel\SF-0079556.jpg,pyrus calleryana,acer rubrum,0.68015885,fusion_concat,False
+SF-0002381,SF,37.763746,-122.463159,pyrus calleryana,data\raw\overhead\SF-0002381.png,data\raw\streetlevel\SF-0002381.jpg,pyrus calleryana,liquidambar styraciflua,0.57443726,fusion_concat,False
+SF-0090383,SF,37.762052,-122.467027,ulmus parvifolia,data\raw\overhead\SF-0090383.png,data\raw\streetlevel\SF-0090383.jpg,ulmus parvifolia,ulmus parvifolia,0.2704582,fusion_concat,True
+SF-0003261,SF,37.738835,-122.463358,ulmus parvifolia,data\raw\overhead\SF-0003261.png,data\raw\streetlevel\SF-0003261.jpg,ulmus parvifolia,gleditsia triacanthos,0.4247891,fusion_concat,False
+SF-0111323,SF,37.778637,-122.468335,ulmus parvifolia,data\raw\overhead\SF-0111323.png,data\raw\streetlevel\SF-0111323.jpg,ulmus parvifolia,acer rubrum,0.6703572,fusion_concat,False
+SF-0081483,SF,37.78931,-122.458956,ulmus parvifolia,data\raw\overhead\SF-0081483.png,data\raw\streetlevel\SF-0081483.jpg,ulmus parvifolia,platanus x acerifolia,0.40829027,fusion_concat,False
+SF-0038080,SF,37.729703,-122.380651,ulmus parvifolia,data\raw\overhead\SF-0038080.png,data\raw\streetlevel\SF-0038080.jpg,ulmus parvifolia,magnolia grandiflora,0.86683273,fusion_concat,False
+SF-0019934,SF,37.790222,-122.431505,zelkova serrata,data\raw\overhead\SF-0019934.png,data\raw\streetlevel\SF-0019934.jpg,zelkova serrata,lagerstroemia indica,0.3770973,fusion_concat,False
+SF-0117521,SF,37.778851,-122.429604,zelkova serrata,data\raw\overhead\SF-0117521.png,data\raw\streetlevel\SF-0117521.jpg,zelkova serrata,pyrus calleryana,0.6210383,fusion_concat,False
+SF-0107719,SF,37.778921,-122.430186,zelkova serrata,data\raw\overhead\SF-0107719.png,data\raw\streetlevel\SF-0107719.jpg,zelkova serrata,ulmus parvifolia,0.77769876,fusion_concat,False
+SF-0108369,SF,37.77983,-122.430296,zelkova serrata,data\raw\overhead\SF-0108369.png,data\raw\streetlevel\SF-0108369.jpg,zelkova serrata,ulmus parvifolia,0.7908781,fusion_concat,False
+SF-0024626,SF,37.778851,-122.429604,zelkova serrata,data\raw\overhead\SF-0024626.png,data\raw\streetlevel\SF-0024626.jpg,zelkova serrata,magnolia grandiflora,0.5987169,fusion_concat,False
+SF-0042055,SF,37.781644,-122.43019,zelkova serrata,data\raw\overhead\SF-0042055.png,data\raw\streetlevel\SF-0042055.jpg,zelkova serrata,zelkova serrata,0.9300576,fusion_concat,True
+SF-0070784,SF,37.790392,-122.415511,zelkova serrata,data\raw\overhead\SF-0070784.png,data\raw\streetlevel\SF-0070784.jpg,zelkova serrata,platanus x acerifolia,0.58460766,fusion_concat,False

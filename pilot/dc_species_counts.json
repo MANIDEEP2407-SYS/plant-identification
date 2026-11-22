@@ -1,0 +1,14 @@
+{
+  "total_dc": 223105,
+  "target_rows": 35049,
+  "by_species": {
+    "acer rubrum": 11807,
+    "zelkova serrata": 5443,
+    "platanus x acerifolia": 5299,
+    "lagerstroemia indica": 4441,
+    "ulmus parvifolia": 3985,
+    "liquidambar styraciflua": 2080,
+    "ginkgo biloba": 1298,
+    "magnolia grandiflora": 696
+  }
+}

@@ -1,0 +1,81 @@
+species,season,model,correct
+acer rubrum,unknown,B_attn,0.18072289156626506
+acer rubrum,unknown,B_mean,0.18072289156626506
+acer rubrum,unknown,B_txf,0.18072289156626506
+acer rubrum,unknown,C0_aerial_single,0.14457831325301204
+acer rubrum,unknown,C0_street_single,0.12048192771084337
+acer rubrum,unknown,C1_fusion_dropout,0.13253012048192772
+acer rubrum,unknown,C2_naip_temporal,0.12048192771084337
+acer rubrum,unknown,C2_street_temporal,0.08433734939759036
+ginkgo biloba,unknown,B_attn,0.26666666666666666
+ginkgo biloba,unknown,B_mean,0.2222222222222222
+ginkgo biloba,unknown,B_txf,0.15555555555555556
+ginkgo biloba,unknown,C0_aerial_single,0.18888888888888888
+ginkgo biloba,unknown,C0_street_single,0.17777777777777778
+ginkgo biloba,unknown,C1_fusion_dropout,0.2
+ginkgo biloba,unknown,C2_naip_temporal,0.3111111111111111
+ginkgo biloba,unknown,C2_street_temporal,0.2
+gleditsia triacanthos,unknown,B_attn,0.17647058823529413
+gleditsia triacanthos,unknown,B_mean,0.17647058823529413
+gleditsia triacanthos,unknown,B_txf,0.11764705882352941
+gleditsia triacanthos,unknown,C0_aerial_single,0.13725490196078433
+gleditsia triacanthos,unknown,C0_street_single,0.17647058823529413
+gleditsia triacanthos,unknown,C1_fusion_dropout,0.09803921568627451
+gleditsia triacanthos,unknown,C2_naip_temporal,0.09803921568627451
+gleditsia triacanthos,unknown,C2_street_temporal,0.1568627450980392
+lagerstroemia indica,unknown,B_attn,0.14285714285714285
+lagerstroemia indica,unknown,B_mean,0.061224489795918366
+lagerstroemia indica,unknown,B_txf,0.16326530612244897
+lagerstroemia indica,unknown,C0_aerial_single,0.14285714285714285
+lagerstroemia indica,unknown,C0_street_single,0.12244897959183673
+lagerstroemia indica,unknown,C1_fusion_dropout,0.14285714285714285
+lagerstroemia indica,unknown,C2_naip_temporal,0.24489795918367346
+lagerstroemia indica,unknown,C2_street_temporal,0.2653061224489796
+liquidambar styraciflua,unknown,B_attn,0.15306122448979592
+liquidambar styraciflua,unknown,B_mean,0.16326530612244897
+liquidambar styraciflua,unknown,B_txf,0.20408163265306123
+liquidambar styraciflua,unknown,C0_aerial_single,0.09183673469387756
+liquidambar styraciflua,unknown,C0_street_single,0.15306122448979592
+liquidambar styraciflua,unknown,C1_fusion_dropout,0.07142857142857142
+liquidambar styraciflua,unknown,C2_naip_temporal,0.061224489795918366
+liquidambar styraciflua,unknown,C2_street_temporal,0.16326530612244897
+magnolia grandiflora,unknown,B_attn,0.11864406779661017
+magnolia grandiflora,unknown,B_mean,0.0847457627118644
+magnolia grandiflora,unknown,B_txf,0.15254237288135594
+magnolia grandiflora,unknown,C0_aerial_single,0.1016949152542373
+magnolia grandiflora,unknown,C0_street_single,0.15254237288135594
+magnolia grandiflora,unknown,C1_fusion_dropout,0.15254237288135594
+magnolia grandiflora,unknown,C2_naip_temporal,0.13559322033898305
+magnolia grandiflora,unknown,C2_street_temporal,0.23728813559322035
+platanus x acerifolia,unknown,B_attn,0.20224719101123595
+platanus x acerifolia,unknown,B_mean,0.19101123595505617
+platanus x acerifolia,unknown,B_txf,0.20224719101123595
+platanus x acerifolia,unknown,C0_aerial_single,0.19101123595505617
+platanus x acerifolia,unknown,C0_street_single,0.21348314606741572
+platanus x acerifolia,unknown,C1_fusion_dropout,0.1797752808988764
+platanus x acerifolia,unknown,C2_naip_temporal,0.29213483146067415
+platanus x acerifolia,unknown,C2_street_temporal,0.2808988764044944
+pyrus calleryana,unknown,B_attn,0.1566265060240964
+pyrus calleryana,unknown,B_mean,0.10843373493975904
+pyrus calleryana,unknown,B_txf,0.18072289156626506
+pyrus calleryana,unknown,C0_aerial_single,0.14457831325301204
+pyrus calleryana,unknown,C0_street_single,0.0963855421686747
+pyrus calleryana,unknown,C1_fusion_dropout,0.14457831325301204
+pyrus calleryana,unknown,C2_naip_temporal,0.07228915662650602
+pyrus calleryana,unknown,C2_street_temporal,0.1686746987951807
+ulmus parvifolia,unknown,B_attn,0.2523364485981308
+ulmus parvifolia,unknown,B_mean,0.2616822429906542
+ulmus parvifolia,unknown,B_txf,0.14953271028037382
+ulmus parvifolia,unknown,C0_aerial_single,0.16822429906542055
+ulmus parvifolia,unknown,C0_street_single,0.22429906542056074
+ulmus parvifolia,unknown,C1_fusion_dropout,0.2616822429906542
+ulmus parvifolia,unknown,C2_naip_temporal,0.037383177570093455
+ulmus parvifolia,unknown,C2_street_temporal,0.2336448598130841
+zelkova serrata,unknown,B_attn,0.23333333333333334
+zelkova serrata,unknown,B_mean,0.18888888888888888
+zelkova serrata,unknown,B_txf,0.14444444444444443
+zelkova serrata,unknown,C0_aerial_single,0.14444444444444443
+zelkova serrata,unknown,C0_street_single,0.13333333333333333
+zelkova serrata,unknown,C1_fusion_dropout,0.1111111111111111
+zelkova serrata,unknown,C2_naip_temporal,0.14444444444444443
+zelkova serrata,unknown,C2_street_temporal,0.14444444444444443

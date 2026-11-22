@@ -1,0 +1,1805 @@
+tree_id,city,species_label,correct_baseline_dropout,correct_A_soft_gate_single,correct_B_attn_multitemporal,correct_Combined_softgate_temporal,combined_gate
+DC-0058055,DC,acer rubrum,0,0,0,0,0.97498965
+DC-0032099,DC,acer rubrum,0,0,0,0,0.98695314
+DC-0107049,DC,acer rubrum,0,0,0,0,0.61514217
+DC-0061634,DC,acer rubrum,0,0,0,0,0.8732621
+DC-0067644,DC,acer rubrum,0,0,0,0,0.32383242
+DC-0002535,DC,acer rubrum,0,0,0,0,0.67343855
+DC-0124862,DC,acer rubrum,0,0,1,1,0.6921879
+DC-0040813,DC,acer rubrum,0,0,0,0,0.9996681
+DC-0052569,DC,acer rubrum,0,0,0,0,0.8579084
+DC-0042978,DC,acer rubrum,0,0,0,0,0.9905261
+DC-0011601,DC,acer rubrum,0,0,0,0,0.97353894
+DC-0107147,DC,acer rubrum,0,0,0,0,0.7279992
+DC-0056490,DC,acer rubrum,0,0,0,0,0.9995061
+DC-0092724,DC,acer rubrum,0,0,0,0,0.35458314
+DC-0052156,DC,acer rubrum,0,0,0,0,0.78246
+DC-0028750,DC,acer rubrum,0,0,0,0,0.5567913
+DC-0024230,DC,acer rubrum,0,0,0,0,0.9953377
+DC-0109712,DC,acer rubrum,1,0,0,0,0.20221512
+DC-0070543,DC,acer rubrum,0,0,0,0,0.9986588
+DC-0195865,DC,acer rubrum,0,0,0,0,0.10626549
+DC-0040792,DC,acer rubrum,0,0,0,0,0.65140396
+DC-0078844,DC,acer rubrum,0,0,0,0,0.1288598
+DC-0098415,DC,acer rubrum,1,1,1,1,0.16759662
+DC-0013493,DC,acer rubrum,0,0,0,0,0.5502858
+DC-0089186,DC,acer rubrum,1,0,0,0,0.69060177
+DC-0004720,DC,acer rubrum,0,1,0,1,0.41660097
+DC-0189831,DC,acer rubrum,0,0,0,0,0.9840142
+DC-0146819,DC,acer rubrum,0,0,0,0,0.8397253
+DC-0000952,DC,acer rubrum,0,0,0,0,0.06967694
+DC-0028927,DC,acer rubrum,0,0,0,0,0.3427158
+DC-0036080,DC,acer rubrum,0,0,0,0,0.974935
+DC-0001675,DC,acer rubrum,0,0,0,0,0.96843886
+DC-0041133,DC,acer rubrum,0,0,0,1,0.19973989
+DC-0107097,DC,acer rubrum,0,0,0,0,0.70681876
+DC-0102035,DC,acer rubrum,0,0,0,0,0.46406594
+DC-0149879,DC,acer rubrum,0,0,0,0,0.39096582
+DC-0169637,DC,acer rubrum,0,0,0,0,0.52939963
+DC-0075765,DC,acer rubrum,0,1,0,1,0.999501
+DC-0006748,DC,acer rubrum,0,0,0,0,0.14941637
+DC-0135847,DC,acer rubrum,0,0,0,0,0.78785855
+DC-0070478,DC,acer rubrum,0,1,0,1,0.99941444
+DC-0056207,DC,acer rubrum,0,0,0,0,0.9998363
+DC-0000582,DC,acer rubrum,1,1,1,1,0.11522998
+DC-0019517,DC,acer rubrum,0,1,0,0,0.97530615
+DC-0077198,DC,acer rubrum,0,0,0,0,0.35143593
+DC-0106683,DC,acer rubrum,0,0,0,0,0.96590626
+DC-0056236,DC,acer rubrum,0,1,0,0,0.99600863
+DC-0045069,DC,acer rubrum,0,0,0,0,0.3725922
+DC-0000876,DC,acer rubrum,1,1,1,0,0.48735252
+DC-0102179,DC,acer rubrum,1,0,0,0,0.9967037
+DC-0000897,DC,acer rubrum,0,1,0,0,0.9815616
+DC-0016252,DC,acer rubrum,0,0,0,0,0.37870738
+DC-0065153,DC,acer rubrum,0,0,0,0,0.35705867
+DC-0100009,DC,acer rubrum,1,0,1,1,0.90112734
+DC-0038708,DC,acer rubrum,0,0,0,0,0.9999864
+DC-0038772,DC,acer rubrum,1,0,0,0,0.8774699
+DC-0124033,DC,acer rubrum,0,0,0,0,0.5200793
+DC-0001227,DC,acer rubrum,0,0,0,0,0.7347538
+DC-0161597,DC,acer rubrum,0,1,0,0,0.5748807
+DC-0059351,DC,acer rubrum,1,0,0,0,0.9983292
+DC-0039186,DC,acer rubrum,0,1,0,0,0.34014773
+DC-0092719,DC,acer rubrum,0,1,1,1,0.52529126
+DC-0033463,DC,acer rubrum,0,0,0,0,0.7053051
+DC-0015048,DC,acer rubrum,1,1,0,0,0.67707324
+DC-0053822,DC,acer rubrum,0,0,0,0,0.66181034
+DC-0048301,DC,acer rubrum,0,0,0,0,0.98085415
+DC-0002714,DC,acer rubrum,0,0,0,0,0.9990964
+DC-0073375,DC,acer rubrum,0,0,0,0,0.5756947
+DC-0084008,DC,acer rubrum,0,0,0,0,0.19017555
+DC-0001623,DC,acer rubrum,1,1,1,1,0.5897446
+DC-0093077,DC,acer rubrum,0,0,0,0,0.16665994
+DC-0028947,DC,acer rubrum,1,1,0,1,0.5844214
+DC-0113192,DC,acer rubrum,0,0,0,0,0.99985385
+DC-0031166,DC,acer rubrum,0,0,0,0,0.9935975
+DC-0027702,DC,acer rubrum,0,0,0,0,0.9830153
+DC-0071389,DC,acer rubrum,1,1,1,1,0.9254868
+DC-0039943,DC,acer rubrum,0,0,0,0,0.57666427
+DC-0089746,DC,acer rubrum,0,0,0,0,0.95003676
+DC-0041217,DC,acer rubrum,0,0,0,0,0.52271384
+DC-0052604,DC,acer rubrum,0,1,0,0,0.57720596
+DC-0175717,DC,acer rubrum,0,0,0,0,0.9966838
+DC-0025085,DC,acer rubrum,0,0,0,0,0.45428908
+DC-0057297,DC,acer rubrum,0,1,0,0,0.5730604
+DC-0055501,DC,acer rubrum,0,0,0,0,0.37980613
+DC-0012708,DC,acer rubrum,0,0,0,0,0.911673
+DC-0007214,DC,acer rubrum,0,0,0,1,0.35791025
+DC-0118988,DC,acer rubrum,0,0,0,0,0.3800119
+DC-0040317,DC,acer rubrum,0,0,0,0,0.4496599
+DC-0174189,DC,acer rubrum,1,0,0,0,0.61518025
+DC-0002817,DC,acer rubrum,0,0,0,0,0.72612995
+DC-0092272,DC,acer rubrum,0,0,0,0,0.96286523
+DC-0020872,DC,acer rubrum,0,0,0,0,0.9996669
+DC-0038141,DC,acer rubrum,0,0,0,0,0.9795716
+DC-0082388,DC,acer rubrum,0,0,0,0,0.9437488
+DC-0179725,DC,acer rubrum,0,0,0,0,0.7432953
+DC-0106179,DC,acer rubrum,0,0,0,0,0.9920516
+DC-0097344,DC,acer rubrum,1,1,1,0,0.12864596
+DC-0064389,DC,acer rubrum,0,0,0,0,0.98774683
+DC-0017493,DC,acer rubrum,0,0,0,0,0.8391203
+DC-0147208,DC,acer rubrum,0,0,0,0,0.9996177
+DC-0152931,DC,acer rubrum,0,0,0,0,0.71535754
+DC-0126402,DC,acer rubrum,0,0,0,0,0.5332575
+DC-0085251,DC,acer rubrum,0,0,0,0,0.57283676
+DC-0158979,DC,acer rubrum,0,0,0,0,0.9887367
+DC-0024849,DC,acer rubrum,0,0,0,0,0.8562266
+DC-0040138,DC,acer rubrum,1,0,0,0,0.9937827
+DC-0039626,DC,acer rubrum,0,0,0,0,0.9087978
+DC-0008991,DC,acer rubrum,0,0,0,0,0.95651394
+DC-0091992,DC,acer rubrum,0,0,0,0,0.6820948
+DC-0018988,DC,acer rubrum,0,0,0,0,0.87901825
+DC-0037698,DC,acer rubrum,0,0,0,0,0.9999716
+DC-0107006,DC,acer rubrum,0,0,0,0,0.063799754
+DC-0083476,DC,acer rubrum,1,0,0,0,0.7316752
+DC-0041947,DC,acer rubrum,0,1,1,1,0.9970956
+DC-0024064,DC,acer rubrum,0,0,0,0,0.9796138
+DC-0070145,DC,acer rubrum,0,0,0,0,0.8316151
+DC-0065766,DC,acer rubrum,0,0,0,0,0.988906
+DC-0112487,DC,acer rubrum,1,0,0,0,0.9997539
+DC-0022793,DC,acer rubrum,0,0,0,0,0.95048153
+DC-0012287,DC,acer rubrum,0,0,1,0,0.9980901
+DC-0064856,DC,acer rubrum,0,0,0,0,0.33727655
+DC-0177970,DC,acer rubrum,1,0,0,0,0.9171835
+DC-0080905,DC,acer rubrum,1,1,0,0,0.99743146
+DC-0105804,DC,acer rubrum,0,0,0,0,0.23973274
+DC-0137627,DC,acer rubrum,0,0,0,0,0.549414
+DC-0009311,DC,acer rubrum,0,0,0,0,0.9998167
+DC-0051673,DC,acer rubrum,0,0,0,0,0.7375058
+DC-0118649,DC,acer rubrum,0,0,0,0,0.9786912
+DC-0082047,DC,acer rubrum,0,0,0,0,0.98648816
+DC-0028796,DC,acer rubrum,0,0,0,0,0.6809236
+DC-0088739,DC,acer rubrum,0,0,1,1,0.99384016
+DC-0083588,DC,acer rubrum,1,1,1,1,0.9999516
+DC-0157376,DC,acer rubrum,0,0,0,0,0.99736124
+DC-0020806,DC,acer rubrum,0,0,0,0,0.7008198
+DC-0000176,DC,acer rubrum,0,0,0,0,0.6054856
+DC-0017087,DC,acer rubrum,0,0,0,0,0.67390406
+DC-0081688,DC,acer rubrum,0,0,0,0,0.47283274
+DC-0074495,DC,acer rubrum,0,0,0,0,0.9990922
+DC-0038457,DC,acer rubrum,0,0,0,0,0.7062296
+DC-0026538,DC,acer rubrum,0,0,0,0,0.9427459
+DC-0056451,DC,acer rubrum,1,0,1,0,0.37254015
+DC-0021238,DC,acer rubrum,0,0,0,0,0.99989486
+DC-0051729,DC,acer rubrum,0,0,0,0,0.44760156
+DC-0047358,DC,acer rubrum,0,0,0,0,0.27943447
+DC-0053218,DC,acer rubrum,0,0,0,0,0.2882126
+DC-0092664,DC,acer rubrum,0,0,0,0,0.3356693
+DC-0089625,DC,acer rubrum,0,0,1,0,0.99972826
+DC-0024755,DC,acer rubrum,0,0,0,0,0.6541305
+DC-0101535,DC,acer rubrum,1,0,0,0,0.9993224
+DC-0070970,DC,acer rubrum,0,0,0,0,0.55732274
+DC-0126768,DC,acer rubrum,0,0,0,0,0.46515453
+DC-0127657,DC,acer rubrum,1,0,0,0,0.9889003
+DC-0183784,DC,acer rubrum,0,0,0,0,0.9980877
+DC-0005437,DC,acer rubrum,0,0,0,0,0.95291847
+DC-0085301,DC,acer rubrum,0,0,0,0,0.9988292
+DC-0013563,DC,acer rubrum,0,0,0,0,0.3507429
+DC-0135792,DC,acer rubrum,0,0,0,0,0.44251162
+DC-0088042,DC,acer rubrum,1,1,0,0,0.4943165
+DC-0076099,DC,acer rubrum,0,0,0,1,0.37469304
+DC-0029030,DC,acer rubrum,1,1,1,1,0.9761881
+DC-0115301,DC,acer rubrum,0,0,0,0,0.77919155
+DC-0000915,DC,acer rubrum,0,0,1,1,0.6176126
+DC-0104903,DC,acer rubrum,1,0,0,1,0.91281366
+DC-0016772,DC,acer rubrum,0,0,0,0,0.2825732
+DC-0064514,DC,acer rubrum,0,0,0,0,0.80859905
+DC-0109063,DC,acer rubrum,0,0,0,0,0.8306146
+DC-0015076,DC,acer rubrum,0,0,0,0,0.9975313
+DC-0020234,DC,acer rubrum,0,0,1,0,0.9511518
+DC-0038493,DC,acer rubrum,0,0,0,0,0.952546
+DC-0006857,DC,acer rubrum,1,1,0,0,0.46940205
+DC-0056531,DC,acer rubrum,1,0,0,0,0.99347585
+DC-0045293,DC,acer rubrum,0,0,0,0,0.52648675
+DC-0004964,DC,acer rubrum,0,0,0,0,0.6415759
+DC-0062737,DC,acer rubrum,0,0,0,0,0.81137556
+DC-0046799,DC,acer rubrum,0,0,0,0,0.99943167
+DC-0054914,DC,acer rubrum,0,0,0,0,0.5630403
+DC-0130126,DC,acer rubrum,0,0,0,0,0.86568946
+DC-0101856,DC,acer rubrum,0,0,0,0,0.778413
+DC-0003298,DC,acer rubrum,0,0,0,0,0.98395824
+DC-0036706,DC,acer rubrum,0,0,0,0,0.95899844
+DC-0181787,DC,acer rubrum,0,0,0,0,0.4709762
+DC-0131766,DC,acer rubrum,1,0,0,0,0.9664397
+DC-0092992,DC,acer rubrum,0,0,0,0,0.8301452
+DC-0083457,DC,acer rubrum,0,0,0,0,0.9930929
+DC-0080668,DC,acer rubrum,0,0,0,0,0.99919087
+DC-0007571,DC,acer rubrum,0,0,0,0,0.98398674
+DC-0110762,DC,acer rubrum,0,0,0,0,0.4406187
+DC-0048284,DC,acer rubrum,0,0,0,0,0.90774024
+DC-0031995,DC,acer rubrum,0,0,0,0,0.75783753
+DC-0005557,DC,acer rubrum,1,0,0,0,0.7789839
+DC-0122321,DC,acer rubrum,1,0,0,0,0.9854476
+DC-0055967,DC,acer rubrum,0,1,0,0,0.08761106
+DC-0132347,DC,acer rubrum,1,1,1,1,0.99844676
+DC-0134929,DC,acer rubrum,0,0,0,0,0.45976767
+DC-0157173,DC,acer rubrum,0,0,0,0,0.21834669
+DC-0030350,DC,acer rubrum,0,0,0,0,0.18923855
+DC-0065781,DC,acer rubrum,0,0,0,0,0.68051857
+DC-0131583,DC,acer rubrum,0,0,0,0,0.5379181
+DC-0078016,DC,acer rubrum,0,0,0,0,0.80996186
+DC-0059629,DC,acer rubrum,0,0,0,0,0.36773205
+DC-0036481,DC,acer rubrum,0,0,0,0,0.8025266
+DC-0075913,DC,acer rubrum,0,0,0,0,0.20855372
+DC-0074028,DC,acer rubrum,0,0,0,0,0.14026038
+DC-0109032,DC,acer rubrum,1,0,0,0,0.9847407
+DC-0145663,DC,ginkgo biloba,0,0,0,0,0.52875555
+DC-0022608,DC,ginkgo biloba,0,0,1,1,0.9936232
+DC-0053653,DC,ginkgo biloba,0,1,1,1,0.99662846
+DC-0132617,DC,ginkgo biloba,1,1,1,1,0.8851194
+DC-0045737,DC,ginkgo biloba,0,0,0,0,0.3411668
+DC-0096503,DC,ginkgo biloba,1,1,1,1,0.89113647
+DC-0159277,DC,ginkgo biloba,0,0,0,0,0.9988194
+DC-0082729,DC,ginkgo biloba,0,0,0,0,0.37709796
+DC-0007570,DC,ginkgo biloba,0,0,0,0,0.45721003
+DC-0160506,DC,ginkgo biloba,0,0,0,0,0.71344113
+DC-0088071,DC,ginkgo biloba,0,1,0,1,0.99841833
+DC-0049800,DC,ginkgo biloba,1,0,0,0,0.8723861
+DC-0104414,DC,ginkgo biloba,0,0,0,0,0.41242632
+DC-0063164,DC,ginkgo biloba,0,0,0,0,0.99814427
+DC-0006557,DC,ginkgo biloba,0,0,0,0,0.9999337
+DC-0079653,DC,ginkgo biloba,1,1,1,1,0.98856646
+DC-0184534,DC,ginkgo biloba,0,0,0,0,0.9788113
+DC-0103904,DC,ginkgo biloba,1,1,1,1,0.9205678
+DC-0091438,DC,ginkgo biloba,1,0,1,0,0.09033298
+DC-0109438,DC,ginkgo biloba,0,0,1,0,0.3177063
+DC-0049301,DC,ginkgo biloba,0,0,0,0,0.9663485
+DC-0014243,DC,ginkgo biloba,0,0,0,0,0.98234415
+DC-0000398,DC,ginkgo biloba,0,0,0,0,0.8583761
+DC-0035616,DC,ginkgo biloba,0,0,0,0,0.98547167
+DC-0018958,DC,ginkgo biloba,1,1,1,1,0.8080072
+DC-0138789,DC,ginkgo biloba,1,0,0,0,0.4952378
+DC-0104124,DC,ginkgo biloba,0,1,0,0,0.4757414
+DC-0125585,DC,ginkgo biloba,0,0,0,0,0.85664546
+DC-0027055,DC,ginkgo biloba,0,0,0,0,0.9998795
+DC-0117148,DC,ginkgo biloba,0,1,1,1,0.87282324
+DC-0120806,DC,ginkgo biloba,0,0,0,0,0.88188505
+DC-0107126,DC,ginkgo biloba,0,0,0,0,0.26385772
+DC-0159076,DC,ginkgo biloba,0,1,0,0,0.32891998
+DC-0126025,DC,ginkgo biloba,0,0,0,0,0.91341126
+DC-0075965,DC,ginkgo biloba,1,1,1,1,0.6611115
+DC-0149431,DC,ginkgo biloba,1,1,1,0,0.22821556
+DC-0086286,DC,ginkgo biloba,0,0,0,0,0.38571718
+DC-0121334,DC,ginkgo biloba,0,1,1,1,0.99030346
+DC-0076251,DC,ginkgo biloba,0,0,0,0,0.47147915
+DC-0010917,DC,ginkgo biloba,1,1,1,0,0.20414922
+DC-0103458,DC,ginkgo biloba,0,0,0,0,0.94540745
+DC-0017830,DC,ginkgo biloba,1,1,1,1,0.99883586
+DC-0062787,DC,ginkgo biloba,0,0,0,0,0.56434345
+DC-0052570,DC,ginkgo biloba,0,0,0,0,0.85469955
+DC-0069397,DC,ginkgo biloba,0,1,1,1,0.8367265
+DC-0152957,DC,ginkgo biloba,0,1,1,1,0.8677113
+DC-0014507,DC,ginkgo biloba,0,1,1,1,0.856929
+DC-0082776,DC,ginkgo biloba,0,0,0,0,0.22380409
+DC-0198315,DC,ginkgo biloba,1,0,0,0,0.36500838
+DC-0129666,DC,ginkgo biloba,1,0,0,0,0.6554486
+DC-0204122,DC,ginkgo biloba,0,0,0,0,0.9877412
+DC-0022058,DC,ginkgo biloba,0,0,0,0,0.9923004
+DC-0003767,DC,ginkgo biloba,0,0,0,0,0.7786184
+DC-0045772,DC,ginkgo biloba,1,1,0,1,0.9487752
+DC-0185021,DC,ginkgo biloba,1,1,1,1,0.6211693
+DC-0090065,DC,ginkgo biloba,0,0,0,0,0.99988055
+DC-0062079,DC,ginkgo biloba,1,0,1,1,0.99889755
+DC-0014471,DC,ginkgo biloba,0,0,0,0,0.5902922
+DC-0068934,DC,ginkgo biloba,0,0,0,0,0.61963457
+DC-0048439,DC,ginkgo biloba,0,1,0,0,0.5338785
+DC-0125806,DC,ginkgo biloba,0,0,1,0,0.5169885
+DC-0061940,DC,ginkgo biloba,1,0,0,0,0.99843174
+DC-0121155,DC,ginkgo biloba,0,0,0,1,0.9989649
+DC-0068027,DC,ginkgo biloba,0,0,0,0,0.8983522
+DC-0075500,DC,ginkgo biloba,0,0,0,0,0.222997
+DC-0109829,DC,ginkgo biloba,0,0,0,1,0.89859414
+DC-0049374,DC,ginkgo biloba,0,0,0,1,0.23293282
+DC-0136992,DC,ginkgo biloba,0,0,0,0,0.24062476
+DC-0090259,DC,ginkgo biloba,0,1,1,1,0.9472968
+DC-0051308,DC,ginkgo biloba,0,0,0,1,0.9992743
+DC-0098392,DC,ginkgo biloba,0,0,0,0,0.999087
+DC-0047140,DC,ginkgo biloba,0,0,0,0,0.99922895
+DC-0089734,DC,ginkgo biloba,0,0,0,0,0.8205238
+DC-0047511,DC,ginkgo biloba,0,1,1,1,0.9913049
+DC-0014468,DC,ginkgo biloba,0,0,1,0,0.3820698
+DC-0105240,DC,ginkgo biloba,0,1,1,1,0.43009076
+DC-0035062,DC,ginkgo biloba,1,1,1,1,0.7238473
+DC-0017090,DC,ginkgo biloba,1,1,1,0,0.6443016
+DC-0145775,DC,ginkgo biloba,0,0,0,0,0.3579064
+DC-0075780,DC,ginkgo biloba,0,0,0,0,0.9999685
+DC-0126180,DC,ginkgo biloba,1,0,0,1,0.9783879
+DC-0183734,DC,ginkgo biloba,0,0,0,0,0.96510446
+DC-0072058,DC,ginkgo biloba,0,0,0,0,0.723106
+DC-0022572,DC,ginkgo biloba,0,0,0,0,0.7579699
+DC-0061927,DC,ginkgo biloba,0,1,1,1,0.9614863
+DC-0007582,DC,ginkgo biloba,0,1,0,0,0.61743486
+DC-0003631,DC,ginkgo biloba,0,1,0,1,0.57482564
+DC-0048326,DC,ginkgo biloba,0,0,0,0,0.97660124
+DC-0009115,DC,ginkgo biloba,0,0,0,0,0.637015
+DC-0042060,DC,ginkgo biloba,0,0,0,0,0.65869474
+DC-0120976,DC,ginkgo biloba,0,0,0,1,0.92853993
+DC-0074421,DC,ginkgo biloba,0,1,0,0,0.97498715
+DC-0021554,DC,ginkgo biloba,0,0,0,0,0.37095535
+DC-0062960,DC,ginkgo biloba,0,0,0,0,0.2697801
+DC-0000489,DC,ginkgo biloba,0,0,0,0,0.9959234
+DC-0012919,DC,ginkgo biloba,1,0,0,0,0.26840883
+DC-0063372,DC,ginkgo biloba,1,0,0,0,0.999811
+DC-0014414,DC,ginkgo biloba,0,0,0,0,0.99246854
+DC-0077221,DC,ginkgo biloba,0,0,0,0,0.3773134
+DC-0027964,DC,ginkgo biloba,0,0,0,0,0.33916727
+DC-0078419,DC,ginkgo biloba,1,1,1,0,0.2416952
+DC-0035408,DC,ginkgo biloba,0,0,0,0,0.7420765
+DC-0000821,DC,ginkgo biloba,0,1,1,1,0.9829836
+DC-0198760,DC,ginkgo biloba,0,0,1,0,0.9161155
+DC-0081214,DC,ginkgo biloba,0,0,0,0,0.30855736
+DC-0144741,DC,ginkgo biloba,1,1,1,1,0.8443908
+DC-0181702,DC,ginkgo biloba,0,0,0,0,0.8364137
+DC-0048064,DC,ginkgo biloba,0,0,0,1,0.91661984
+DC-0055573,DC,ginkgo biloba,0,0,0,0,0.9973501
+DC-0179642,DC,ginkgo biloba,0,0,0,0,0.22060503
+DC-0167856,DC,ginkgo biloba,1,1,1,1,0.98773104
+DC-0032107,DC,ginkgo biloba,0,0,0,0,0.51619065
+DC-0122810,DC,ginkgo biloba,0,0,0,0,0.7673801
+DC-0062977,DC,ginkgo biloba,0,0,0,0,0.8584495
+DC-0068992,DC,ginkgo biloba,0,0,0,0,0.8155497
+DC-0030486,DC,ginkgo biloba,0,0,0,0,0.9778787
+DC-0039803,DC,ginkgo biloba,0,0,0,1,0.31872872
+DC-0129903,DC,ginkgo biloba,0,0,0,0,0.99483275
+DC-0081777,DC,ginkgo biloba,0,0,0,0,0.49593982
+DC-0016831,DC,ginkgo biloba,0,0,0,0,0.45127514
+DC-0132628,DC,ginkgo biloba,0,0,0,0,0.9606559
+DC-0135202,DC,ginkgo biloba,0,0,0,0,0.98428637
+DC-0081940,DC,ginkgo biloba,1,1,1,0,0.51413757
+DC-0095128,DC,ginkgo biloba,0,0,0,0,0.6470127
+DC-0032709,DC,ginkgo biloba,0,0,0,0,0.8586536
+DC-0127365,DC,ginkgo biloba,0,0,0,0,0.6287148
+DC-0083764,DC,ginkgo biloba,0,0,0,0,0.97691864
+DC-0039849,DC,ginkgo biloba,0,0,0,0,0.43903267
+DC-0061901,DC,ginkgo biloba,0,1,0,1,0.36005384
+DC-0109774,DC,ginkgo biloba,0,1,1,1,0.6931375
+DC-0008100,DC,ginkgo biloba,0,0,0,0,0.81476223
+DC-0043592,DC,ginkgo biloba,0,1,0,0,0.99871457
+DC-0054542,DC,ginkgo biloba,0,0,0,0,0.959555
+DC-0044884,DC,ginkgo biloba,0,0,0,0,0.5550632
+DC-0097553,DC,ginkgo biloba,0,1,0,0,0.9869048
+DC-0022619,DC,ginkgo biloba,0,0,0,0,0.9255387
+DC-0168987,DC,ginkgo biloba,0,0,0,0,0.99958664
+DC-0195297,DC,ginkgo biloba,0,0,0,0,0.98392594
+DC-0083827,DC,ginkgo biloba,0,0,0,0,0.99718636
+DC-0048864,DC,ginkgo biloba,0,0,0,0,0.9894148
+DC-0046978,DC,ginkgo biloba,1,0,0,0,0.31453606
+DC-0075580,DC,ginkgo biloba,0,0,0,0,0.974584
+DC-0137832,DC,ginkgo biloba,0,0,0,0,0.9986895
+DC-0072332,DC,ginkgo biloba,0,0,0,0,0.9281066
+DC-0124080,DC,ginkgo biloba,0,1,1,0,0.7558384
+DC-0094326,DC,ginkgo biloba,1,0,0,1,0.90864134
+DC-0049469,DC,ginkgo biloba,0,0,0,0,0.97548354
+DC-0089833,DC,ginkgo biloba,0,1,0,0,0.38658983
+DC-0127466,DC,ginkgo biloba,0,0,0,0,0.28222206
+DC-0100406,DC,ginkgo biloba,0,0,0,0,0.96266145
+DC-0096765,DC,ginkgo biloba,0,0,0,0,0.09248223
+DC-0164199,DC,ginkgo biloba,0,0,0,0,0.5882453
+DC-0162760,DC,ginkgo biloba,0,0,0,0,0.42108944
+DC-0198233,DC,ginkgo biloba,0,1,1,1,0.9926891
+DC-0129530,DC,ginkgo biloba,0,1,1,1,0.9638068
+DC-0020766,DC,ginkgo biloba,1,0,0,0,0.4723869
+DC-0048384,DC,ginkgo biloba,0,0,0,0,0.95597804
+DC-0127277,DC,ginkgo biloba,1,1,0,1,0.9773895
+DC-0041277,DC,ginkgo biloba,0,0,0,0,0.9084854
+DC-0007309,DC,ginkgo biloba,1,1,1,1,0.9993249
+DC-0095305,DC,ginkgo biloba,0,0,0,0,0.5071572
+DC-0031454,DC,ginkgo biloba,0,0,0,0,0.65687054
+DC-0018029,DC,ginkgo biloba,0,0,0,0,0.7554091
+DC-0108868,DC,ginkgo biloba,1,0,0,0,0.78129005
+DC-0089089,DC,ginkgo biloba,0,0,0,0,0.99782073
+DC-0119375,DC,ginkgo biloba,1,1,1,1,0.99954516
+DC-0090411,DC,ginkgo biloba,0,0,0,0,0.26686242
+DC-0092322,DC,ginkgo biloba,0,1,1,0,0.41398814
+DC-0198210,DC,ginkgo biloba,0,0,0,0,0.93821245
+DC-0062312,DC,ginkgo biloba,1,0,0,0,0.44937986
+DC-0089920,DC,ginkgo biloba,0,0,0,0,0.9448732
+DC-0035586,DC,ginkgo biloba,0,0,0,0,0.5580514
+DC-0095148,DC,ginkgo biloba,0,0,0,0,0.6585338
+DC-0146283,DC,gleditsia triacanthos,0,0,0,0,0.95378363
+DC-0195708,DC,gleditsia triacanthos,0,0,0,0,0.9753339
+DC-0172311,DC,gleditsia triacanthos,0,0,0,0,0.99699426
+DC-0115618,DC,gleditsia triacanthos,0,0,0,0,0.99843854
+DC-0051482,DC,gleditsia triacanthos,0,0,0,0,0.6683138
+DC-0088284,DC,gleditsia triacanthos,0,0,0,0,0.9386328
+DC-0106633,DC,gleditsia triacanthos,0,0,0,0,0.9604488
+DC-0152827,DC,gleditsia triacanthos,0,0,0,0,0.45391977
+DC-0033180,DC,gleditsia triacanthos,0,0,0,0,0.33177695
+DC-0075919,DC,gleditsia triacanthos,0,0,0,0,0.9985207
+DC-0180274,DC,gleditsia triacanthos,1,0,0,0,0.8870162
+DC-0037951,DC,gleditsia triacanthos,0,0,0,0,0.9305959
+DC-0081899,DC,gleditsia triacanthos,0,0,0,0,0.9730047
+DC-0035063,DC,gleditsia triacanthos,0,0,0,0,0.9983608
+DC-0136121,DC,gleditsia triacanthos,1,0,0,0,0.9990126
+DC-0021825,DC,gleditsia triacanthos,0,0,0,0,0.1772166
+DC-0172926,DC,gleditsia triacanthos,0,0,0,0,0.9976453
+DC-0163974,DC,gleditsia triacanthos,0,0,0,0,0.8267924
+DC-0067284,DC,gleditsia triacanthos,0,0,0,0,0.12919615
+DC-0145826,DC,gleditsia triacanthos,0,0,0,0,0.9069783
+DC-0019388,DC,gleditsia triacanthos,0,0,0,0,0.28479293
+DC-0024015,DC,gleditsia triacanthos,0,0,0,0,0.95098853
+DC-0161346,DC,gleditsia triacanthos,0,0,0,0,0.58208257
+DC-0127959,DC,gleditsia triacanthos,0,0,0,0,0.108321294
+DC-0154907,DC,gleditsia triacanthos,0,0,0,0,0.73247826
+DC-0064959,DC,gleditsia triacanthos,0,0,0,0,0.99968433
+DC-0141061,DC,gleditsia triacanthos,0,1,1,1,0.922893
+DC-0131049,DC,gleditsia triacanthos,0,0,0,0,0.4742146
+DC-0144058,DC,gleditsia triacanthos,0,0,0,0,0.6275812
+DC-0087098,DC,gleditsia triacanthos,0,0,0,1,0.99991643
+DC-0120607,DC,gleditsia triacanthos,0,0,0,0,0.40681347
+DC-0198024,DC,gleditsia triacanthos,0,0,0,0,0.39667445
+DC-0136480,DC,gleditsia triacanthos,0,0,1,0,0.5320115
+DC-0198639,DC,gleditsia triacanthos,0,0,0,0,0.99673885
+DC-0109576,DC,gleditsia triacanthos,0,0,0,0,0.39552084
+DC-0105678,DC,gleditsia triacanthos,1,0,0,0,0.3701081
+DC-0157832,DC,gleditsia triacanthos,0,0,0,0,0.4526992
+DC-0130585,DC,gleditsia triacanthos,0,0,0,0,0.70204586
+DC-0196680,DC,gleditsia triacanthos,0,0,0,0,0.99897313
+DC-0194834,DC,gleditsia triacanthos,0,0,0,0,0.99977404
+DC-0147552,DC,gleditsia triacanthos,0,0,0,0,0.9996693
+DC-0112242,DC,gleditsia triacanthos,0,0,0,0,0.9948066
+DC-0116991,DC,gleditsia triacanthos,0,0,0,0,0.78156626
+DC-0076096,DC,gleditsia triacanthos,0,0,0,0,0.8077171
+DC-0126298,DC,gleditsia triacanthos,0,0,0,0,0.6113733
+DC-0023933,DC,gleditsia triacanthos,0,0,0,0,0.3333021
+DC-0174776,DC,gleditsia triacanthos,0,1,1,1,0.7583504
+DC-0153554,DC,gleditsia triacanthos,0,0,0,0,0.87007517
+DC-0122025,DC,gleditsia triacanthos,1,1,1,1,0.19148213
+DC-0132535,DC,gleditsia triacanthos,0,0,0,0,0.99683493
+DC-0118236,DC,gleditsia triacanthos,0,0,0,1,0.9958007
+DC-0148550,DC,gleditsia triacanthos,0,0,0,0,0.11718701
+DC-0151662,DC,gleditsia triacanthos,0,0,0,0,0.9160402
+DC-0190910,DC,gleditsia triacanthos,0,0,0,0,0.63335
+DC-0198722,DC,gleditsia triacanthos,0,0,0,0,0.4551744
+DC-0203322,DC,gleditsia triacanthos,0,0,0,0,0.9706452
+DC-0146514,DC,gleditsia triacanthos,0,0,0,0,0.16040096
+DC-0152589,DC,gleditsia triacanthos,0,0,0,0,0.9585079
+DC-0062132,DC,gleditsia triacanthos,0,0,0,0,0.9847623
+DC-0021582,DC,gleditsia triacanthos,0,0,0,0,0.20707566
+DC-0188636,DC,gleditsia triacanthos,0,0,0,0,0.31922737
+DC-0007439,DC,gleditsia triacanthos,0,0,0,0,0.99635834
+DC-0148825,DC,gleditsia triacanthos,0,0,0,0,0.13046876
+DC-0092998,DC,gleditsia triacanthos,0,0,0,0,0.338242
+DC-0079511,DC,gleditsia triacanthos,0,0,0,0,0.9709355
+DC-0003076,DC,gleditsia triacanthos,0,0,0,0,0.2803165
+DC-0099498,DC,gleditsia triacanthos,0,0,0,0,0.7658148
+DC-0113184,DC,gleditsia triacanthos,0,0,0,0,0.7399556
+DC-0053258,DC,gleditsia triacanthos,0,0,0,0,0.69826585
+DC-0153295,DC,gleditsia triacanthos,0,0,0,0,0.9504723
+DC-0125655,DC,gleditsia triacanthos,0,0,0,0,0.99994814
+DC-0107807,DC,gleditsia triacanthos,0,0,0,0,0.99377763
+DC-0107849,DC,gleditsia triacanthos,0,0,0,0,0.92116666
+DC-0134787,DC,gleditsia triacanthos,0,0,0,0,0.42752713
+DC-0061211,DC,gleditsia triacanthos,0,0,0,0,0.413825
+DC-0099244,DC,gleditsia triacanthos,0,0,0,0,0.72603106
+DC-0074967,DC,gleditsia triacanthos,1,1,0,1,0.9970657
+DC-0011525,DC,gleditsia triacanthos,0,0,0,0,0.57847667
+DC-0025295,DC,gleditsia triacanthos,0,0,0,0,0.23141871
+DC-0062371,DC,gleditsia triacanthos,0,0,0,0,0.99517596
+DC-0158451,DC,gleditsia triacanthos,0,0,0,0,0.82638144
+DC-0190698,DC,gleditsia triacanthos,0,1,1,0,0.23892982
+DC-0162945,DC,gleditsia triacanthos,0,0,0,0,0.39214614
+DC-0001565,DC,gleditsia triacanthos,0,0,0,0,0.9875366
+DC-0104917,DC,gleditsia triacanthos,0,0,0,0,0.5430703
+DC-0032567,DC,gleditsia triacanthos,0,0,0,0,0.98307854
+DC-0052548,DC,gleditsia triacanthos,1,1,0,0,0.12541161
+DC-0186415,DC,gleditsia triacanthos,0,0,0,0,0.99310863
+DC-0152569,DC,gleditsia triacanthos,0,0,0,0,0.99850947
+DC-0156506,DC,gleditsia triacanthos,0,0,0,0,0.7973633
+DC-0081930,DC,gleditsia triacanthos,0,0,0,0,0.9895343
+DC-0156370,DC,gleditsia triacanthos,0,1,1,0,0.6723426
+DC-0164898,DC,gleditsia triacanthos,0,0,0,0,0.99322116
+DC-0012416,DC,gleditsia triacanthos,0,0,0,0,0.13531932
+DC-0066511,DC,gleditsia triacanthos,0,0,0,0,0.9997018
+DC-0112439,DC,gleditsia triacanthos,0,0,0,0,0.34301442
+DC-0063019,DC,gleditsia triacanthos,0,0,0,0,0.8472477
+DC-0186151,DC,gleditsia triacanthos,1,0,1,0,0.62880075
+DC-0097131,DC,gleditsia triacanthos,0,0,0,0,0.19753931
+DC-0129647,DC,gleditsia triacanthos,0,0,0,0,0.967476
+DC-0157552,DC,gleditsia triacanthos,0,0,0,0,0.5556568
+DC-0076110,DC,gleditsia triacanthos,0,0,0,0,0.7922627
+DC-0039026,DC,gleditsia triacanthos,1,1,1,0,0.10537012
+DC-0002216,DC,gleditsia triacanthos,1,0,1,0,0.8107547
+DC-0075830,DC,gleditsia triacanthos,0,0,0,0,0.98625076
+DC-0065161,DC,gleditsia triacanthos,0,0,0,0,0.23403019
+DC-0129509,DC,gleditsia triacanthos,0,0,0,0,0.8033526
+DC-0009725,DC,gleditsia triacanthos,0,0,0,0,0.6136518
+DC-0197987,DC,gleditsia triacanthos,0,0,0,0,0.13883628
+DC-0037745,DC,gleditsia triacanthos,0,0,0,0,0.99223727
+DC-0002514,DC,gleditsia triacanthos,0,0,0,0,0.2647015
+DC-0146904,DC,gleditsia triacanthos,0,0,0,0,0.43307042
+DC-0119836,DC,gleditsia triacanthos,0,0,0,0,0.99921274
+DC-0174761,DC,gleditsia triacanthos,0,0,0,0,0.2376205
+DC-0002834,DC,gleditsia triacanthos,1,0,0,0,0.1885614
+DC-0053936,DC,gleditsia triacanthos,0,0,0,0,0.900873
+DC-0008285,DC,gleditsia triacanthos,0,0,0,0,0.9995018
+DC-0050943,DC,gleditsia triacanthos,0,0,1,0,0.8109618
+DC-0183661,DC,gleditsia triacanthos,1,0,0,0,0.99842215
+DC-0137246,DC,gleditsia triacanthos,0,0,0,0,0.52687925
+DC-0189678,DC,gleditsia triacanthos,0,0,0,0,0.8209361
+DC-0014329,DC,gleditsia triacanthos,0,0,0,0,0.8505621
+DC-0061334,DC,gleditsia triacanthos,0,0,0,0,0.88576555
+DC-0039673,DC,gleditsia triacanthos,0,0,0,0,0.453569
+DC-0157902,DC,gleditsia triacanthos,0,0,0,0,0.37645388
+DC-0067555,DC,gleditsia triacanthos,0,0,0,0,0.9904867
+DC-0002675,DC,gleditsia triacanthos,0,0,0,0,0.8113694
+DC-0024342,DC,gleditsia triacanthos,0,1,0,0,0.9978763
+DC-0107945,DC,gleditsia triacanthos,0,0,0,0,0.9996798
+DC-0172927,DC,gleditsia triacanthos,0,0,0,0,0.97282517
+DC-0152088,DC,gleditsia triacanthos,0,0,0,0,0.57896924
+DC-0127110,DC,gleditsia triacanthos,0,0,0,0,0.44351935
+DC-0109284,DC,gleditsia triacanthos,0,0,0,0,0.5488289
+DC-0079429,DC,gleditsia triacanthos,0,0,0,0,0.65821874
+DC-0009513,DC,gleditsia triacanthos,0,0,0,0,0.9998336
+DC-0074238,DC,gleditsia triacanthos,0,0,0,0,0.8020411
+DC-0195207,DC,gleditsia triacanthos,0,0,0,0,0.5609138
+DC-0135459,DC,gleditsia triacanthos,0,1,0,0,0.50069773
+DC-0119223,DC,gleditsia triacanthos,0,0,0,0,0.99972314
+DC-0033622,DC,gleditsia triacanthos,0,0,0,0,0.37114292
+DC-0021755,DC,gleditsia triacanthos,0,0,0,0,0.9999782
+DC-0172925,DC,gleditsia triacanthos,0,0,0,0,0.9964187
+DC-0023464,DC,gleditsia triacanthos,0,0,0,0,0.6863787
+DC-0195804,DC,gleditsia triacanthos,0,0,0,0,0.9876044
+DC-0160759,DC,gleditsia triacanthos,0,0,0,0,0.88176733
+DC-0185083,DC,gleditsia triacanthos,0,0,0,0,0.9854872
+DC-0055406,DC,gleditsia triacanthos,0,0,0,0,0.9922511
+DC-0076038,DC,gleditsia triacanthos,0,0,0,0,0.99619496
+DC-0200090,DC,gleditsia triacanthos,0,0,0,0,0.36512956
+DC-0193903,DC,gleditsia triacanthos,0,0,0,0,0.39257056
+DC-0004602,DC,gleditsia triacanthos,0,0,0,0,0.6951031
+DC-0004361,DC,gleditsia triacanthos,0,0,0,0,0.30171898
+DC-0034960,DC,gleditsia triacanthos,0,0,0,0,0.9177002
+DC-0124916,DC,gleditsia triacanthos,0,1,0,0,0.98811007
+DC-0134609,DC,gleditsia triacanthos,0,0,0,0,0.9967237
+DC-0190191,DC,gleditsia triacanthos,0,0,0,0,0.9973603
+DC-0019931,DC,gleditsia triacanthos,0,1,0,0,0.900334
+DC-0058353,DC,gleditsia triacanthos,0,0,0,0,0.8471026
+DC-0011988,DC,gleditsia triacanthos,0,0,0,0,0.99418193
+DC-0005755,DC,gleditsia triacanthos,0,0,0,0,0.98334944
+DC-0111680,DC,gleditsia triacanthos,0,0,0,0,0.96244633
+DC-0087542,DC,gleditsia triacanthos,0,0,0,1,0.9981104
+DC-0061588,DC,gleditsia triacanthos,0,0,0,0,0.87167275
+DC-0061329,DC,gleditsia triacanthos,0,0,0,0,0.9958668
+DC-0028328,DC,gleditsia triacanthos,1,0,0,0,0.62908715
+DC-0082692,DC,lagerstroemia indica,0,0,0,0,0.5409296
+DC-0135335,DC,lagerstroemia indica,0,0,0,0,0.40146
+DC-0003796,DC,lagerstroemia indica,0,0,0,0,0.6769381
+DC-0036657,DC,lagerstroemia indica,0,0,0,0,0.99600816
+DC-0078677,DC,lagerstroemia indica,0,0,0,0,0.77948314
+DC-0160781,DC,lagerstroemia indica,0,0,0,0,0.923873
+DC-0097338,DC,lagerstroemia indica,0,0,0,0,0.9990357
+DC-0001564,DC,lagerstroemia indica,0,0,0,0,0.62824494
+DC-0157784,DC,lagerstroemia indica,0,0,0,0,0.5143953
+DC-0026479,DC,lagerstroemia indica,0,0,0,0,0.5382397
+DC-0111418,DC,lagerstroemia indica,0,0,0,0,0.79489803
+DC-0182276,DC,lagerstroemia indica,0,0,0,0,0.9978683
+DC-0051817,DC,lagerstroemia indica,0,0,0,0,0.9977289
+DC-0173034,DC,lagerstroemia indica,0,0,0,0,0.7638679
+DC-0156941,DC,lagerstroemia indica,0,0,0,0,0.9995969
+DC-0116370,DC,lagerstroemia indica,0,0,0,0,0.27306017
+DC-0171289,DC,lagerstroemia indica,0,0,0,0,0.95925397
+DC-0122243,DC,lagerstroemia indica,0,0,0,0,0.8126855
+DC-0181879,DC,lagerstroemia indica,0,0,0,0,0.86404866
+DC-0153164,DC,lagerstroemia indica,0,0,0,0,0.5937998
+DC-0203918,DC,lagerstroemia indica,0,0,0,0,0.9998259
+DC-0013213,DC,lagerstroemia indica,0,0,0,0,0.45328754
+DC-0127590,DC,lagerstroemia indica,0,0,0,0,0.42373216
+DC-0150567,DC,lagerstroemia indica,0,0,0,0,0.9733994
+DC-0048179,DC,lagerstroemia indica,0,0,0,0,0.29343888
+DC-0138415,DC,lagerstroemia indica,0,0,0,0,0.42503133
+DC-0117845,DC,lagerstroemia indica,0,0,0,0,0.75800526
+DC-0094591,DC,lagerstroemia indica,0,0,0,0,0.09497488
+DC-0101996,DC,lagerstroemia indica,0,0,0,0,0.69396996
+DC-0102597,DC,lagerstroemia indica,0,0,0,0,0.63258606
+DC-0134300,DC,lagerstroemia indica,0,0,0,0,0.43675503
+DC-0139392,DC,lagerstroemia indica,0,0,0,0,0.9683123
+DC-0168830,DC,lagerstroemia indica,0,0,0,0,0.90621114
+DC-0081351,DC,lagerstroemia indica,0,0,0,0,0.8505931
+DC-0130250,DC,lagerstroemia indica,0,0,0,0,0.7715763
+DC-0093426,DC,lagerstroemia indica,0,0,0,0,0.9269464
+DC-0012284,DC,lagerstroemia indica,0,0,0,0,0.52317506
+DC-0139101,DC,lagerstroemia indica,0,0,0,0,0.99983
+DC-0045151,DC,lagerstroemia indica,0,0,0,0,0.9999949
+DC-0179584,DC,lagerstroemia indica,0,0,0,0,0.99522156
+DC-0160237,DC,lagerstroemia indica,0,0,0,0,0.96850264
+DC-0169270,DC,lagerstroemia indica,0,0,0,0,0.9787627
+DC-0099305,DC,lagerstroemia indica,0,0,0,0,0.92568386
+DC-0074545,DC,lagerstroemia indica,0,0,0,0,0.9992291
+DC-0106964,DC,lagerstroemia indica,0,0,0,0,0.86018574
+DC-0070379,DC,lagerstroemia indica,0,0,0,0,0.186229
+DC-0073128,DC,lagerstroemia indica,0,0,0,0,0.5286519
+DC-0033615,DC,lagerstroemia indica,0,0,0,0,0.9838064
+DC-0160519,DC,lagerstroemia indica,0,0,0,0,0.17019837
+DC-0029368,DC,lagerstroemia indica,0,0,0,0,0.56365156
+DC-0131951,DC,lagerstroemia indica,0,0,0,0,0.3767439
+DC-0111131,DC,lagerstroemia indica,0,0,0,0,0.0924697
+DC-0123281,DC,lagerstroemia indica,0,0,0,0,0.9969759
+DC-0138765,DC,lagerstroemia indica,0,0,0,0,0.9841122
+DC-0088853,DC,lagerstroemia indica,0,0,0,0,0.057795536
+DC-0143630,DC,lagerstroemia indica,0,0,0,0,0.99157554
+DC-0103170,DC,lagerstroemia indica,0,0,0,0,0.5886862
+DC-0132289,DC,lagerstroemia indica,0,0,0,0,0.829089
+DC-0117092,DC,lagerstroemia indica,0,0,0,0,0.082453474
+DC-0018433,DC,lagerstroemia indica,0,0,0,0,0.5919879
+DC-0069757,DC,lagerstroemia indica,0,0,0,0,0.9119755
+DC-0181143,DC,lagerstroemia indica,0,0,0,0,0.57826686
+DC-0154281,DC,lagerstroemia indica,0,0,0,0,0.9995511
+DC-0080294,DC,lagerstroemia indica,0,0,0,0,0.91461307
+DC-0167187,DC,lagerstroemia indica,0,0,0,0,0.49922842
+DC-0135620,DC,lagerstroemia indica,0,0,0,0,0.92945063
+DC-0092794,DC,lagerstroemia indica,0,0,0,0,0.9549829
+DC-0068306,DC,lagerstroemia indica,0,0,0,0,0.9605347
+DC-0181087,DC,lagerstroemia indica,0,0,0,0,0.93269444
+DC-0058010,DC,lagerstroemia indica,0,0,0,0,0.9371655
+DC-0080028,DC,lagerstroemia indica,0,0,0,0,0.8988648
+DC-0180970,DC,lagerstroemia indica,0,0,0,0,0.9584259
+DC-0015569,DC,lagerstroemia indica,0,0,0,0,0.79026
+DC-0149182,DC,lagerstroemia indica,0,0,0,0,0.9847285
+DC-0010795,DC,lagerstroemia indica,0,0,0,0,0.83298385
+DC-0078290,DC,lagerstroemia indica,0,0,0,0,0.8128897
+DC-0006521,DC,lagerstroemia indica,0,0,0,0,0.905659
+DC-0070253,DC,lagerstroemia indica,0,0,0,0,0.9917489
+DC-0183166,DC,lagerstroemia indica,0,0,0,0,0.99541783
+DC-0139992,DC,lagerstroemia indica,0,0,0,0,0.8669279
+DC-0017703,DC,lagerstroemia indica,0,0,0,0,0.40185472
+DC-0106670,DC,lagerstroemia indica,0,0,0,0,0.34791505
+DC-0061726,DC,lagerstroemia indica,0,0,0,0,0.48773965
+DC-0201200,DC,lagerstroemia indica,0,0,0,0,0.9957106
+DC-0050330,DC,lagerstroemia indica,0,0,0,0,0.55287474
+DC-0156609,DC,lagerstroemia indica,0,0,0,0,0.1785245
+DC-0032593,DC,lagerstroemia indica,0,0,0,0,0.09363789
+DC-0037965,DC,lagerstroemia indica,0,0,0,0,0.70237255
+DC-0074247,DC,lagerstroemia indica,0,0,0,0,0.78317297
+DC-0005243,DC,lagerstroemia indica,0,0,0,0,0.3551769
+DC-0049827,DC,lagerstroemia indica,0,0,0,0,0.9660474
+DC-0125395,DC,lagerstroemia indica,0,0,0,0,0.6000292
+DC-0005869,DC,lagerstroemia indica,0,0,0,0,0.54821855
+DC-0136622,DC,lagerstroemia indica,0,0,0,0,0.7640068
+DC-0006523,DC,lagerstroemia indica,0,0,0,0,0.9940853
+DC-0145194,DC,lagerstroemia indica,0,0,0,0,0.4765294
+DC-0020393,DC,lagerstroemia indica,0,0,0,0,0.9598808
+DC-0128710,DC,lagerstroemia indica,0,0,0,0,0.86815137
+DC-0039838,DC,lagerstroemia indica,0,0,0,0,0.9999739
+DC-0122491,DC,lagerstroemia indica,0,0,0,0,0.9986796
+DC-0132709,DC,lagerstroemia indica,0,0,0,0,0.3754167
+DC-0017084,DC,lagerstroemia indica,0,0,0,0,0.34941003
+DC-0019015,DC,lagerstroemia indica,0,0,0,0,0.67926425
+DC-0149177,DC,lagerstroemia indica,0,0,0,0,0.39722332
+DC-0114991,DC,lagerstroemia indica,0,0,0,0,0.997459
+DC-0111718,DC,lagerstroemia indica,0,0,0,0,0.99940586
+DC-0101155,DC,lagerstroemia indica,0,0,0,0,0.27680185
+DC-0135857,DC,lagerstroemia indica,0,0,0,0,0.9952833
+DC-0177796,DC,lagerstroemia indica,0,0,0,0,0.9426099
+DC-0118420,DC,lagerstroemia indica,0,0,0,0,0.72743887
+DC-0038434,DC,lagerstroemia indica,0,0,0,0,0.4898742
+DC-0142117,DC,lagerstroemia indica,0,0,0,0,0.9961817
+DC-0141390,DC,lagerstroemia indica,0,0,0,0,0.060840555
+DC-0082055,DC,lagerstroemia indica,0,0,0,0,0.64381665
+DC-0101819,DC,lagerstroemia indica,0,0,0,0,0.56568563
+DC-0108051,DC,lagerstroemia indica,0,0,0,0,0.8088152
+DC-0121976,DC,lagerstroemia indica,0,0,0,0,0.9849472
+DC-0092751,DC,lagerstroemia indica,0,0,0,0,0.196116
+DC-0173166,DC,lagerstroemia indica,0,0,0,0,0.9766367
+DC-0026675,DC,lagerstroemia indica,0,0,0,0,0.6240204
+DC-0198715,DC,lagerstroemia indica,0,0,0,0,0.3873137
+DC-0024720,DC,lagerstroemia indica,0,0,0,0,0.5834398
+DC-0111163,DC,lagerstroemia indica,0,0,0,0,0.84579366
+DC-0000091,DC,lagerstroemia indica,0,0,0,0,0.9970932
+DC-0169965,DC,lagerstroemia indica,0,0,0,0,0.85403425
+DC-0006413,DC,lagerstroemia indica,0,0,0,0,0.38249695
+DC-0155156,DC,lagerstroemia indica,0,0,0,0,0.98443156
+DC-0141957,DC,lagerstroemia indica,0,0,0,0,0.97789145
+DC-0156612,DC,lagerstroemia indica,0,0,0,0,0.9997416
+DC-0050629,DC,lagerstroemia indica,0,0,0,0,0.4178615
+DC-0134049,DC,lagerstroemia indica,0,0,0,0,0.9931837
+DC-0174288,DC,lagerstroemia indica,0,0,0,0,0.9973794
+DC-0143152,DC,lagerstroemia indica,0,0,0,0,0.2058137
+DC-0138303,DC,lagerstroemia indica,0,0,0,0,0.17037068
+DC-0149727,DC,lagerstroemia indica,0,0,0,0,0.5311322
+DC-0178901,DC,lagerstroemia indica,0,0,0,0,0.95606697
+DC-0122244,DC,lagerstroemia indica,0,0,0,0,0.7011986
+DC-0076942,DC,lagerstroemia indica,0,0,0,0,0.19116455
+DC-0049383,DC,lagerstroemia indica,0,0,0,0,0.9809389
+DC-0125386,DC,lagerstroemia indica,0,0,0,0,0.88224727
+DC-0125393,DC,lagerstroemia indica,0,0,0,0,0.9976326
+DC-0037926,DC,lagerstroemia indica,0,0,0,0,0.63742185
+DC-0154376,DC,lagerstroemia indica,0,0,0,0,0.3211733
+DC-0077980,DC,lagerstroemia indica,0,0,0,0,0.93264186
+DC-0065495,DC,lagerstroemia indica,0,0,0,0,0.9835269
+DC-0196823,DC,lagerstroemia indica,0,0,0,0,0.69241655
+DC-0126843,DC,lagerstroemia indica,0,0,0,0,0.6710662
+DC-0118300,DC,lagerstroemia indica,0,0,0,0,0.98925436
+DC-0002015,DC,lagerstroemia indica,0,0,0,0,0.9969592
+DC-0129868,DC,lagerstroemia indica,0,0,0,0,0.9877945
+DC-0082246,DC,lagerstroemia indica,0,0,0,0,0.999619
+DC-0187985,DC,lagerstroemia indica,0,0,0,0,0.6538921
+DC-0143999,DC,lagerstroemia indica,0,0,0,0,0.96794575
+DC-0107627,DC,lagerstroemia indica,0,0,0,0,0.9634987
+DC-0143143,DC,lagerstroemia indica,0,0,0,0,0.22079496
+DC-0175249,DC,lagerstroemia indica,0,0,0,0,0.937402
+DC-0133327,DC,lagerstroemia indica,0,0,0,0,0.5081581
+DC-0059219,DC,lagerstroemia indica,0,0,0,0,0.6156609
+DC-0176627,DC,lagerstroemia indica,0,0,0,0,0.3638163
+DC-0137736,DC,lagerstroemia indica,0,0,0,0,0.99683845
+DC-0135985,DC,lagerstroemia indica,0,0,0,0,0.7167357
+DC-0129049,DC,lagerstroemia indica,0,0,0,0,0.1754279
+DC-0087311,DC,lagerstroemia indica,0,0,0,0,0.9677953
+DC-0010750,DC,lagerstroemia indica,0,0,0,0,0.99223
+DC-0176332,DC,lagerstroemia indica,0,0,0,0,0.9517672
+DC-0107977,DC,lagerstroemia indica,0,0,0,0,0.6835284
+DC-0179523,DC,lagerstroemia indica,0,0,0,0,0.9992473
+DC-0161907,DC,lagerstroemia indica,0,0,0,0,0.7971951
+DC-0118615,DC,lagerstroemia indica,0,0,0,0,0.72971016
+DC-0138305,DC,lagerstroemia indica,0,0,0,0,0.7739405
+DC-0136451,DC,lagerstroemia indica,0,0,0,0,0.8741322
+DC-0051974,DC,lagerstroemia indica,0,0,0,0,0.31817845
+DC-0117671,DC,lagerstroemia indica,0,0,0,0,0.6228445
+DC-0146265,DC,lagerstroemia indica,0,0,0,0,0.57303977
+DC-0159959,DC,lagerstroemia indica,0,0,0,0,0.4449627
+DC-0070796,DC,lagerstroemia indica,0,0,0,0,0.06272571
+DC-0182028,DC,lagerstroemia indica,0,0,0,0,0.9891962
+DC-0129295,DC,lagerstroemia indica,0,0,0,0,0.86899334
+DC-0083387,DC,lagerstroemia indica,0,0,0,0,0.67146885
+DC-0011956,DC,lagerstroemia indica,0,0,0,0,0.5054604
+DC-0193183,DC,lagerstroemia indica,0,0,0,0,0.39231122
+DC-0092755,DC,lagerstroemia indica,0,0,0,0,0.61046934
+DC-0198768,DC,lagerstroemia indica,0,0,0,0,0.9155934
+DC-0111561,DC,lagerstroemia indica,0,0,0,0,0.9943678
+DC-0145084,DC,lagerstroemia indica,0,0,0,0,0.9848446
+DC-0133352,DC,lagerstroemia indica,0,0,0,0,0.96755475
+DC-0023974,DC,lagerstroemia indica,0,0,0,0,0.18147355
+DC-0053776,DC,lagerstroemia indica,0,0,0,0,0.93301994
+DC-0134977,DC,lagerstroemia indica,0,0,0,0,0.94719833
+DC-0061425,DC,lagerstroemia indica,0,0,0,0,0.09479158
+DC-0161606,DC,lagerstroemia indica,0,0,0,0,0.70382756
+DC-0034852,DC,lagerstroemia indica,0,0,0,0,0.46364668
+DC-0120902,DC,lagerstroemia indica,0,0,0,0,0.9546047
+DC-0153110,DC,lagerstroemia indica,0,0,0,0,0.57122236
+DC-0078773,DC,lagerstroemia indica,0,0,0,0,0.73927057
+DC-0169936,DC,lagerstroemia indica,0,0,0,0,0.61057585
+DC-0130002,DC,lagerstroemia indica,0,0,0,0,0.11932543
+DC-0135765,DC,lagerstroemia indica,0,0,0,0,0.6426165
+DC-0133221,DC,lagerstroemia indica,0,0,0,0,0.92700434
+DC-0130366,DC,lagerstroemia indica,0,0,0,0,0.21847059
+DC-0122572,DC,lagerstroemia indica,0,0,0,0,0.5346883
+DC-0113912,DC,lagerstroemia indica,0,0,0,0,0.40034926
+DC-0139878,DC,lagerstroemia indica,0,0,0,0,0.9996667
+DC-0105786,DC,lagerstroemia indica,0,0,0,0,0.87680495
+DC-0078255,DC,lagerstroemia indica,0,0,0,0,0.5521897
+DC-0139127,DC,liquidambar styraciflua,0,0,0,0,0.97434515
+DC-0107428,DC,liquidambar styraciflua,0,0,0,0,0.97144485
+DC-0117174,DC,liquidambar styraciflua,0,0,0,0,0.2924435
+DC-0142388,DC,liquidambar styraciflua,0,0,0,0,0.5463728
+DC-0039184,DC,liquidambar styraciflua,0,0,0,0,0.6089385
+DC-0103434,DC,liquidambar styraciflua,0,0,0,1,0.5906311
+DC-0184697,DC,liquidambar styraciflua,0,0,0,0,0.66666484
+DC-0021347,DC,liquidambar styraciflua,0,0,0,0,0.20049813
+DC-0035200,DC,liquidambar styraciflua,0,0,0,0,0.63478994
+DC-0008291,DC,liquidambar styraciflua,1,0,0,0,0.65984696
+DC-0041888,DC,liquidambar styraciflua,0,0,0,0,0.38894302
+DC-0039859,DC,liquidambar styraciflua,0,0,0,0,0.8639968
+DC-0123054,DC,liquidambar styraciflua,0,0,0,0,0.85122484
+DC-0171686,DC,liquidambar styraciflua,0,0,0,0,0.24617541
+DC-0034414,DC,liquidambar styraciflua,1,0,1,0,0.9940158
+DC-0063308,DC,liquidambar styraciflua,0,0,0,0,0.8844574
+DC-0062162,DC,liquidambar styraciflua,0,0,0,0,0.711456
+DC-0001691,DC,liquidambar styraciflua,0,0,0,0,0.949021
+DC-0119327,DC,liquidambar styraciflua,0,0,0,0,0.9305619
+DC-0156012,DC,liquidambar styraciflua,1,1,0,1,0.9999515
+DC-0028730,DC,liquidambar styraciflua,1,0,0,0,0.8960581
+DC-0094939,DC,liquidambar styraciflua,0,0,0,0,0.98877627
+DC-0048117,DC,liquidambar styraciflua,1,0,0,0,0.79322743
+DC-0191387,DC,liquidambar styraciflua,0,0,0,0,0.5091659
+DC-0008619,DC,liquidambar styraciflua,0,0,0,0,0.39968374
+DC-0083169,DC,liquidambar styraciflua,0,0,0,0,0.22939445
+DC-0124707,DC,liquidambar styraciflua,0,0,0,0,0.9060772
+DC-0046872,DC,liquidambar styraciflua,0,0,0,0,0.6571996
+DC-0121753,DC,liquidambar styraciflua,0,0,0,0,0.974002
+DC-0187317,DC,liquidambar styraciflua,0,0,0,0,0.9968534
+DC-0123866,DC,liquidambar styraciflua,0,0,0,0,0.7056265
+DC-0077523,DC,liquidambar styraciflua,0,0,0,0,0.99176276
+DC-0132143,DC,liquidambar styraciflua,0,0,0,0,0.9837013
+DC-0162349,DC,liquidambar styraciflua,0,0,0,0,0.13651465
+DC-0127107,DC,liquidambar styraciflua,0,0,0,0,0.99923635
+DC-0073987,DC,liquidambar styraciflua,0,1,1,0,0.9967873
+DC-0090724,DC,liquidambar styraciflua,0,1,0,1,0.9735468
+DC-0162688,DC,liquidambar styraciflua,0,0,0,0,0.91295534
+DC-0184854,DC,liquidambar styraciflua,0,0,0,0,0.29744628
+DC-0116970,DC,liquidambar styraciflua,0,0,0,0,0.15568566
+DC-0145723,DC,liquidambar styraciflua,0,0,0,0,0.6032323
+DC-0041448,DC,liquidambar styraciflua,0,0,0,0,0.99736977
+DC-0034516,DC,liquidambar styraciflua,0,0,0,0,0.7191812
+DC-0022005,DC,liquidambar styraciflua,0,0,0,0,0.44812155
+DC-0071461,DC,liquidambar styraciflua,0,0,0,1,0.5231312
+DC-0126093,DC,liquidambar styraciflua,0,0,0,0,0.24804811
+DC-0137545,DC,liquidambar styraciflua,0,0,0,0,0.6303534
+DC-0070338,DC,liquidambar styraciflua,0,0,0,0,0.63194066
+DC-0011615,DC,liquidambar styraciflua,0,0,0,1,0.58422554
+DC-0049668,DC,liquidambar styraciflua,0,0,0,0,0.9718024
+DC-0119548,DC,liquidambar styraciflua,0,0,0,1,0.7620959
+DC-0010970,DC,liquidambar styraciflua,0,0,0,0,0.9903509
+DC-0106705,DC,liquidambar styraciflua,0,0,0,0,0.93574715
+DC-0085220,DC,liquidambar styraciflua,0,0,0,0,0.7865168
+DC-0008083,DC,liquidambar styraciflua,0,0,0,0,0.68739206
+DC-0094572,DC,liquidambar styraciflua,1,0,1,0,0.735064
+DC-0069824,DC,liquidambar styraciflua,0,0,0,0,0.728106
+DC-0089866,DC,liquidambar styraciflua,0,0,0,0,0.99093425
+DC-0002467,DC,liquidambar styraciflua,1,1,1,0,0.9480122
+DC-0134801,DC,liquidambar styraciflua,1,1,1,1,0.5367891
+DC-0116864,DC,liquidambar styraciflua,0,1,0,1,0.97837377
+DC-0164922,DC,liquidambar styraciflua,0,0,0,0,0.9736119
+DC-0048572,DC,liquidambar styraciflua,0,0,0,0,0.84066
+DC-0142021,DC,liquidambar styraciflua,0,0,0,0,0.95898354
+DC-0081669,DC,liquidambar styraciflua,0,0,0,0,0.9486725
+DC-0191407,DC,liquidambar styraciflua,0,0,0,0,0.99981195
+DC-0165586,DC,liquidambar styraciflua,0,0,0,0,0.89338374
+DC-0102876,DC,liquidambar styraciflua,1,0,1,0,0.19714873
+DC-0127147,DC,liquidambar styraciflua,0,1,1,1,0.82680994
+DC-0158372,DC,liquidambar styraciflua,0,0,0,0,0.9895426
+DC-0131057,DC,liquidambar styraciflua,0,0,0,0,0.9871586
+DC-0179539,DC,liquidambar styraciflua,0,0,0,0,0.8413784
+DC-0066308,DC,liquidambar styraciflua,0,0,0,0,0.96099764
+DC-0179092,DC,liquidambar styraciflua,1,1,1,0,0.99600756
+DC-0092302,DC,liquidambar styraciflua,0,0,0,0,0.7950559
+DC-0076430,DC,liquidambar styraciflua,0,0,0,0,0.9775299
+DC-0177491,DC,liquidambar styraciflua,0,0,0,0,0.14358613
+DC-0192744,DC,liquidambar styraciflua,1,1,0,1,0.57201505
+DC-0137197,DC,liquidambar styraciflua,0,1,0,1,0.9740757
+DC-0089156,DC,liquidambar styraciflua,1,0,1,0,0.42501777
+DC-0069432,DC,liquidambar styraciflua,0,0,0,0,0.5167142
+DC-0066573,DC,liquidambar styraciflua,0,1,0,0,0.7821069
+DC-0004853,DC,liquidambar styraciflua,0,0,0,0,0.12946671
+DC-0191389,DC,liquidambar styraciflua,0,0,0,0,0.99154294
+DC-0006626,DC,liquidambar styraciflua,0,1,1,1,0.68434787
+DC-0136176,DC,liquidambar styraciflua,0,0,0,0,0.7258167
+DC-0101157,DC,liquidambar styraciflua,0,0,0,0,0.99979085
+DC-0109596,DC,liquidambar styraciflua,0,0,0,0,0.78784376
+DC-0169622,DC,liquidambar styraciflua,1,1,1,1,0.99646986
+DC-0080211,DC,liquidambar styraciflua,0,0,0,0,0.91074705
+DC-0055464,DC,liquidambar styraciflua,0,1,0,1,0.8002914
+DC-0054857,DC,liquidambar styraciflua,0,0,0,0,0.5228086
+DC-0117925,DC,liquidambar styraciflua,1,0,1,1,0.12439695
+DC-0030159,DC,liquidambar styraciflua,0,0,0,0,0.966519
+DC-0124389,DC,liquidambar styraciflua,0,0,0,0,0.8198621
+DC-0142570,DC,liquidambar styraciflua,0,0,0,0,0.9388229
+DC-0129688,DC,liquidambar styraciflua,0,0,0,0,0.9997576
+DC-0014795,DC,liquidambar styraciflua,1,1,0,0,0.86076087
+DC-0057678,DC,liquidambar styraciflua,0,0,0,0,0.7613684
+DC-0139438,DC,liquidambar styraciflua,0,0,0,0,0.9999851
+DC-0128936,DC,liquidambar styraciflua,0,0,0,0,0.41470057
+DC-0089450,DC,liquidambar styraciflua,0,0,0,0,0.9668422
+DC-0107118,DC,liquidambar styraciflua,1,0,1,0,0.9967469
+DC-0068289,DC,liquidambar styraciflua,0,0,0,0,0.87697357
+DC-0005932,DC,liquidambar styraciflua,0,0,0,1,0.09754875
+DC-0076486,DC,liquidambar styraciflua,1,0,0,0,0.8054241
+DC-0095448,DC,liquidambar styraciflua,0,0,0,0,0.7503318
+DC-0101955,DC,liquidambar styraciflua,0,0,0,0,0.8017426
+DC-0078655,DC,liquidambar styraciflua,0,0,0,0,0.6797417
+DC-0000880,DC,liquidambar styraciflua,0,0,0,0,0.99956053
+DC-0134112,DC,liquidambar styraciflua,0,0,0,1,0.34162766
+DC-0084497,DC,liquidambar styraciflua,1,0,1,0,0.882048
+DC-0021885,DC,liquidambar styraciflua,0,0,0,0,0.31246787
+DC-0048488,DC,liquidambar styraciflua,1,0,1,0,0.6031101
+DC-0174094,DC,liquidambar styraciflua,0,0,0,0,0.8726145
+DC-0176690,DC,liquidambar styraciflua,0,0,0,0,0.48421717
+DC-0199851,DC,liquidambar styraciflua,0,0,0,0,0.25079504
+DC-0164715,DC,liquidambar styraciflua,0,0,0,1,0.1856666
+DC-0068726,DC,liquidambar styraciflua,0,0,0,0,0.36374313
+DC-0169588,DC,liquidambar styraciflua,0,0,0,0,0.27863693
+DC-0021193,DC,liquidambar styraciflua,0,0,0,0,0.7496289
+DC-0185292,DC,liquidambar styraciflua,1,0,0,0,0.9600906
+DC-0108703,DC,liquidambar styraciflua,1,1,1,0,0.9916819
+DC-0187121,DC,liquidambar styraciflua,0,0,0,1,0.98733413
+DC-0071532,DC,liquidambar styraciflua,0,0,0,0,0.73243487
+DC-0146404,DC,liquidambar styraciflua,0,0,0,0,0.4215825
+DC-0021996,DC,liquidambar styraciflua,0,0,0,0,0.22399722
+DC-0157159,DC,liquidambar styraciflua,0,0,0,0,0.6038313
+DC-0161678,DC,liquidambar styraciflua,0,0,0,0,0.16642417
+DC-0028261,DC,liquidambar styraciflua,0,0,0,0,0.7762005
+DC-0022423,DC,liquidambar styraciflua,0,0,0,0,0.83951956
+DC-0178611,DC,liquidambar styraciflua,0,0,0,0,0.52790606
+DC-0026099,DC,liquidambar styraciflua,0,0,0,0,0.6753105
+DC-0169084,DC,liquidambar styraciflua,0,0,0,0,0.40149415
+DC-0124260,DC,liquidambar styraciflua,0,0,0,0,0.96901
+DC-0001738,DC,liquidambar styraciflua,0,0,0,0,0.966646
+DC-0079954,DC,liquidambar styraciflua,0,0,0,0,0.9998555
+DC-0081564,DC,liquidambar styraciflua,0,0,0,0,0.9613754
+DC-0186252,DC,liquidambar styraciflua,0,0,0,0,0.9934331
+DC-0008274,DC,liquidambar styraciflua,0,0,0,0,0.98054105
+DC-0050030,DC,liquidambar styraciflua,0,0,0,0,0.53121287
+DC-0148073,DC,liquidambar styraciflua,0,0,0,0,0.2645689
+DC-0054375,DC,liquidambar styraciflua,0,1,0,0,0.99844056
+DC-0075083,DC,liquidambar styraciflua,0,0,0,0,0.2406712
+DC-0013184,DC,liquidambar styraciflua,0,0,0,0,0.67234015
+DC-0201658,DC,liquidambar styraciflua,0,0,0,0,0.7972369
+DC-0184583,DC,liquidambar styraciflua,0,0,0,0,0.33743292
+DC-0178808,DC,liquidambar styraciflua,0,0,0,0,0.73450494
+DC-0148609,DC,liquidambar styraciflua,0,0,0,0,0.9135669
+DC-0191398,DC,liquidambar styraciflua,0,0,0,0,0.46008226
+DC-0034868,DC,liquidambar styraciflua,0,0,0,0,0.98137164
+DC-0059738,DC,liquidambar styraciflua,0,0,1,0,0.86513823
+DC-0133828,DC,liquidambar styraciflua,0,0,0,0,0.75648767
+DC-0193416,DC,liquidambar styraciflua,0,0,0,0,0.70600516
+DC-0153306,DC,liquidambar styraciflua,0,0,0,0,0.6060787
+DC-0049551,DC,magnolia grandiflora,0,0,0,0,0.89274883
+DC-0003563,DC,magnolia grandiflora,0,0,0,0,0.9999771
+DC-0037999,DC,magnolia grandiflora,0,0,0,0,0.9738632
+DC-0197244,DC,magnolia grandiflora,0,0,0,0,0.61281484
+DC-0099744,DC,magnolia grandiflora,0,0,0,0,0.7707742
+DC-0005294,DC,magnolia grandiflora,0,0,0,0,0.9737114
+DC-0156148,DC,magnolia grandiflora,0,0,0,0,0.13815129
+DC-0190667,DC,magnolia grandiflora,0,0,0,0,0.99974245
+DC-0000611,DC,magnolia grandiflora,0,0,0,0,0.9157303
+DC-0168058,DC,magnolia grandiflora,0,0,0,0,0.8717184
+DC-0107258,DC,magnolia grandiflora,0,0,0,0,0.9885902
+DC-0197583,DC,magnolia grandiflora,0,0,0,0,0.882546
+DC-0137195,DC,magnolia grandiflora,0,0,0,0,0.4832139
+DC-0187615,DC,magnolia grandiflora,0,0,0,0,0.36688027
+DC-0156044,DC,magnolia grandiflora,0,0,0,0,0.94684947
+DC-0159728,DC,magnolia grandiflora,0,0,0,0,0.99891627
+DC-0072819,DC,magnolia grandiflora,0,1,0,0,0.98080736
+DC-0197227,DC,magnolia grandiflora,0,0,0,0,0.8957169
+DC-0104745,DC,magnolia grandiflora,0,0,0,0,0.9879503
+DC-0201709,DC,magnolia grandiflora,0,0,0,0,0.99932015
+DC-0200253,DC,magnolia grandiflora,0,0,0,0,0.6603718
+DC-0110490,DC,magnolia grandiflora,0,0,0,0,0.8823931
+DC-0010371,DC,magnolia grandiflora,0,0,0,0,0.6777755
+DC-0163008,DC,magnolia grandiflora,0,0,0,0,0.6228994
+DC-0005554,DC,magnolia grandiflora,0,0,0,0,0.97070944
+DC-0055912,DC,magnolia grandiflora,0,0,0,0,0.99269426
+DC-0182356,DC,magnolia grandiflora,0,0,0,0,0.77966577
+DC-0190147,DC,magnolia grandiflora,0,0,0,0,0.59118605
+DC-0165732,DC,magnolia grandiflora,0,0,0,0,0.15288714
+DC-0162680,DC,magnolia grandiflora,0,0,0,0,0.39660844
+DC-0198645,DC,magnolia grandiflora,0,0,0,0,0.78446007
+DC-0190795,DC,magnolia grandiflora,0,0,0,0,0.99514294
+DC-0135065,DC,magnolia grandiflora,0,0,0,0,0.52977663
+DC-0124621,DC,magnolia grandiflora,0,0,0,0,0.99897075
+DC-0126196,DC,magnolia grandiflora,0,0,0,0,0.5242066
+DC-0149065,DC,magnolia grandiflora,0,0,0,0,0.56125265
+DC-0129861,DC,magnolia grandiflora,0,0,0,0,0.085235246
+DC-0105834,DC,magnolia grandiflora,0,0,0,0,0.9957113
+DC-0106316,DC,magnolia grandiflora,0,0,0,0,0.64625496
+DC-0057386,DC,magnolia grandiflora,0,0,0,0,0.33439988
+DC-0127132,DC,magnolia grandiflora,0,0,0,0,0.99785525
+DC-0020317,DC,magnolia grandiflora,0,0,0,0,0.9444598
+DC-0057511,DC,magnolia grandiflora,0,0,0,0,0.15473817
+DC-0185014,DC,magnolia grandiflora,1,0,1,0,0.32008126
+DC-0197252,DC,magnolia grandiflora,0,0,0,0,0.55242103
+DC-0161908,DC,magnolia grandiflora,0,0,0,0,0.9291849
+DC-0140535,DC,magnolia grandiflora,0,0,0,0,0.99755126
+DC-0053775,DC,magnolia grandiflora,0,0,0,0,0.4304399
+DC-0162165,DC,magnolia grandiflora,0,0,0,0,0.95091844
+DC-0019504,DC,magnolia grandiflora,0,0,0,0,0.58339214
+DC-0197198,DC,magnolia grandiflora,0,0,0,0,0.83840203
+DC-0037744,DC,magnolia grandiflora,0,0,0,0,0.87398696
+DC-0055759,DC,magnolia grandiflora,0,0,0,0,0.9912879
+DC-0191879,DC,magnolia grandiflora,0,0,0,0,0.8867503
+DC-0013815,DC,magnolia grandiflora,0,0,0,0,0.9893449
+DC-0197189,DC,magnolia grandiflora,0,0,0,0,0.9741789
+DC-0199175,DC,magnolia grandiflora,0,0,0,0,0.6277172
+DC-0161104,DC,magnolia grandiflora,0,0,0,0,0.2159217
+DC-0100455,DC,magnolia grandiflora,0,0,0,0,0.6399071
+DC-0161921,DC,magnolia grandiflora,0,0,0,0,0.47498396
+DC-0106702,DC,magnolia grandiflora,0,0,0,0,0.07560892
+DC-0017365,DC,magnolia grandiflora,0,0,0,0,0.99004817
+DC-0014248,DC,magnolia grandiflora,0,0,0,0,0.3952859
+DC-0183872,DC,magnolia grandiflora,0,0,0,0,0.9933733
+DC-0197235,DC,magnolia grandiflora,0,0,0,0,0.6416396
+DC-0196972,DC,magnolia grandiflora,0,0,0,0,0.30790216
+DC-0162518,DC,magnolia grandiflora,0,0,0,0,0.7184574
+DC-0039971,DC,magnolia grandiflora,0,0,0,0,0.32192174
+DC-0068925,DC,magnolia grandiflora,0,0,0,0,0.534775
+DC-0072064,DC,magnolia grandiflora,0,0,0,0,0.9972874
+DC-0148634,DC,magnolia grandiflora,0,0,0,0,0.9832866
+DC-0180728,DC,magnolia grandiflora,0,0,0,0,0.31796733
+DC-0192392,DC,magnolia grandiflora,0,0,0,0,0.8128167
+DC-0187321,DC,magnolia grandiflora,0,0,0,0,0.8869677
+DC-0129728,DC,magnolia grandiflora,1,0,0,0,0.79824764
+DC-0197248,DC,magnolia grandiflora,0,0,0,0,0.97589463
+DC-0019041,DC,magnolia grandiflora,0,0,0,0,0.31513223
+DC-0023205,DC,magnolia grandiflora,0,0,0,0,0.98505646
+DC-0177663,DC,magnolia grandiflora,0,0,0,0,0.9921476
+DC-0092806,DC,magnolia grandiflora,0,0,0,0,0.29772916
+DC-0085901,DC,magnolia grandiflora,0,0,0,0,0.9810776
+DC-0194572,DC,magnolia grandiflora,0,0,0,0,0.90145737
+DC-0192390,DC,magnolia grandiflora,0,0,0,0,0.9910046
+DC-0067273,DC,magnolia grandiflora,0,0,0,0,0.8604363
+DC-0113910,DC,magnolia grandiflora,1,0,0,0,0.16995567
+DC-0155174,DC,magnolia grandiflora,0,0,0,0,0.9701597
+DC-0182584,DC,magnolia grandiflora,0,0,0,0,0.8310078
+DC-0192091,DC,magnolia grandiflora,0,0,0,0,0.9338387
+DC-0125055,DC,magnolia grandiflora,0,0,0,0,0.81411195
+DC-0201180,DC,magnolia grandiflora,0,0,0,0,0.43977553
+DC-0166749,DC,magnolia grandiflora,0,0,0,0,0.99942636
+DC-0177916,DC,magnolia grandiflora,0,0,0,0,0.40934432
+DC-0144153,DC,magnolia grandiflora,0,0,0,0,0.99797565
+DC-0189478,DC,magnolia grandiflora,0,0,0,0,0.9996481
+DC-0041868,DC,magnolia grandiflora,0,0,0,0,0.9962513
+DC-0197238,DC,magnolia grandiflora,0,0,0,0,0.989778
+DC-0138911,DC,magnolia grandiflora,0,0,0,0,0.28958032
+DC-0061982,DC,magnolia grandiflora,0,0,0,0,0.19818443
+DC-0103711,DC,magnolia grandiflora,0,0,0,0,0.6577626
+DC-0015762,DC,magnolia grandiflora,0,0,0,0,0.9992899
+DC-0199178,DC,magnolia grandiflora,0,0,0,0,0.9943613
+DC-0017387,DC,magnolia grandiflora,0,0,0,0,0.9284345
+DC-0150132,DC,magnolia grandiflora,0,0,0,0,0.979353
+DC-0185013,DC,magnolia grandiflora,0,0,0,0,0.9975153
+DC-0194742,DC,magnolia grandiflora,0,0,0,0,0.48331514
+DC-0178439,DC,magnolia grandiflora,0,0,0,0,0.36981893
+DC-0147696,DC,magnolia grandiflora,0,0,0,0,0.794249
+DC-0021895,DC,magnolia grandiflora,0,0,0,0,0.9699508
+DC-0199184,DC,magnolia grandiflora,0,0,0,0,0.98263127
+DC-0148160,DC,magnolia grandiflora,0,0,0,0,0.30033055
+DC-0050769,DC,magnolia grandiflora,0,0,0,0,0.3002534
+DC-0042099,DC,magnolia grandiflora,0,0,0,0,0.5998376
+DC-0166572,DC,magnolia grandiflora,0,0,0,0,0.53412944
+DC-0087886,DC,magnolia grandiflora,0,0,0,0,0.92307687
+DC-0169892,DC,magnolia grandiflora,0,0,0,0,0.9963188
+DC-0115587,DC,magnolia grandiflora,0,0,0,0,0.5147227
+DC-0182351,DC,magnolia grandiflora,0,0,0,0,0.87993085
+DC-0116304,DC,magnolia grandiflora,0,0,0,0,0.13188781
+DC-0060783,DC,platanus x acerifolia,1,0,0,0,0.4146942
+DC-0114406,DC,platanus x acerifolia,0,0,0,0,0.9908338
+DC-0102037,DC,platanus x acerifolia,0,0,0,0,0.9999248
+DC-0143981,DC,platanus x acerifolia,0,0,0,0,0.67363095
+DC-0080380,DC,platanus x acerifolia,0,0,0,1,0.61535656
+DC-0123022,DC,platanus x acerifolia,0,0,0,0,0.99044365
+DC-0176496,DC,platanus x acerifolia,0,0,0,0,0.95527107
+DC-0123564,DC,platanus x acerifolia,0,0,0,0,0.21545492
+DC-0114988,DC,platanus x acerifolia,1,1,1,1,0.9394786
+DC-0108108,DC,platanus x acerifolia,0,0,0,1,0.16365355
+DC-0080925,DC,platanus x acerifolia,1,1,1,0,0.85644823
+DC-0048692,DC,platanus x acerifolia,0,0,1,0,0.8748208
+DC-0122450,DC,platanus x acerifolia,0,0,0,1,0.99302566
+DC-0002348,DC,platanus x acerifolia,0,0,0,0,0.9968849
+DC-0125374,DC,platanus x acerifolia,0,0,0,0,0.25177532
+DC-0139043,DC,platanus x acerifolia,0,0,0,0,0.7731302
+DC-0119937,DC,platanus x acerifolia,0,0,0,0,0.42661172
+DC-0094834,DC,platanus x acerifolia,1,1,1,1,0.65740997
+DC-0138022,DC,platanus x acerifolia,1,0,0,0,0.99955195
+DC-0074418,DC,platanus x acerifolia,1,0,0,0,0.4234117
+DC-0147665,DC,platanus x acerifolia,0,0,0,0,0.9998497
+DC-0054170,DC,platanus x acerifolia,1,1,1,1,0.5720956
+DC-0088504,DC,platanus x acerifolia,0,0,0,0,0.34005794
+DC-0010246,DC,platanus x acerifolia,0,1,0,1,0.41571838
+DC-0201881,DC,platanus x acerifolia,0,0,0,0,0.9934336
+DC-0149012,DC,platanus x acerifolia,0,1,0,1,0.9997565
+DC-0094028,DC,platanus x acerifolia,0,0,0,0,0.2664256
+DC-0187294,DC,platanus x acerifolia,0,1,0,0,0.9990889
+DC-0055513,DC,platanus x acerifolia,0,0,0,0,0.14159931
+DC-0127373,DC,platanus x acerifolia,1,1,1,1,0.9805951
+DC-0027676,DC,platanus x acerifolia,0,1,1,0,0.99670655
+DC-0012042,DC,platanus x acerifolia,0,0,0,0,0.81583947
+DC-0124099,DC,platanus x acerifolia,0,0,0,0,0.32609227
+DC-0047954,DC,platanus x acerifolia,1,1,1,0,0.73029906
+DC-0080396,DC,platanus x acerifolia,0,0,0,0,0.557434
+DC-0074004,DC,platanus x acerifolia,0,0,1,1,0.6542343
+DC-0126322,DC,platanus x acerifolia,0,0,0,1,0.9472693
+DC-0133348,DC,platanus x acerifolia,0,0,0,0,0.34037986
+DC-0096211,DC,platanus x acerifolia,1,1,1,1,0.65572137
+DC-0046802,DC,platanus x acerifolia,0,0,0,0,0.9997136
+DC-0194626,DC,platanus x acerifolia,1,1,1,1,0.99302
+DC-0053413,DC,platanus x acerifolia,0,1,0,0,0.18860959
+DC-0048694,DC,platanus x acerifolia,1,0,1,1,0.5837864
+DC-0007943,DC,platanus x acerifolia,0,0,1,1,0.18043217
+DC-0090153,DC,platanus x acerifolia,0,0,0,0,0.91039926
+DC-0014400,DC,platanus x acerifolia,1,0,1,1,0.56543386
+DC-0075131,DC,platanus x acerifolia,0,0,0,0,0.9917544
+DC-0131976,DC,platanus x acerifolia,0,0,0,0,0.5619507
+DC-0090372,DC,platanus x acerifolia,0,0,0,0,0.9983132
+DC-0012469,DC,platanus x acerifolia,0,0,0,0,0.70268667
+DC-0005659,DC,platanus x acerifolia,0,0,0,0,0.9996779
+DC-0104721,DC,platanus x acerifolia,0,0,0,0,0.99880207
+DC-0184932,DC,platanus x acerifolia,0,1,1,0,0.77800024
+DC-0080548,DC,platanus x acerifolia,0,0,0,1,0.5070943
+DC-0050423,DC,platanus x acerifolia,0,0,1,0,0.96895254
+DC-0061326,DC,platanus x acerifolia,0,0,0,0,0.39602068
+DC-0136832,DC,platanus x acerifolia,0,0,0,0,0.06860017
+DC-0001220,DC,platanus x acerifolia,0,1,1,1,0.9957081
+DC-0000379,DC,platanus x acerifolia,0,0,0,0,0.9979779
+DC-0024010,DC,platanus x acerifolia,0,0,0,0,0.9779954
+DC-0134360,DC,platanus x acerifolia,0,0,0,0,0.8816579
+DC-0176350,DC,platanus x acerifolia,0,0,0,0,0.99987984
+DC-0087102,DC,platanus x acerifolia,0,0,0,0,0.93520087
+DC-0018812,DC,platanus x acerifolia,0,0,0,0,0.99745005
+DC-0122385,DC,platanus x acerifolia,0,0,0,0,0.864172
+DC-0084765,DC,platanus x acerifolia,0,0,0,1,0.25334942
+DC-0102764,DC,platanus x acerifolia,0,0,0,0,0.7977273
+DC-0103498,DC,platanus x acerifolia,0,1,0,1,0.9544694
+DC-0008357,DC,platanus x acerifolia,0,1,0,0,0.6974305
+DC-0062820,DC,platanus x acerifolia,0,0,0,0,0.743363
+DC-0139993,DC,platanus x acerifolia,0,0,0,0,0.9990514
+DC-0042493,DC,platanus x acerifolia,1,1,0,1,0.11819015
+DC-0001056,DC,platanus x acerifolia,1,1,1,1,0.998865
+DC-0054585,DC,platanus x acerifolia,1,1,1,1,0.5368916
+DC-0049291,DC,platanus x acerifolia,1,0,1,1,0.34167895
+DC-0056332,DC,platanus x acerifolia,0,0,0,0,0.99264115
+DC-0131215,DC,platanus x acerifolia,1,0,1,0,0.78593576
+DC-0029382,DC,platanus x acerifolia,0,1,1,1,0.9570358
+DC-0145995,DC,platanus x acerifolia,0,0,0,0,0.7017476
+DC-0152674,DC,platanus x acerifolia,0,0,0,0,0.99994683
+DC-0021683,DC,platanus x acerifolia,0,1,1,1,0.9999888
+DC-0047053,DC,platanus x acerifolia,0,0,0,0,0.9998388
+DC-0109604,DC,platanus x acerifolia,0,0,0,0,0.59769046
+DC-0016626,DC,platanus x acerifolia,0,0,0,0,0.99450123
+DC-0137479,DC,platanus x acerifolia,1,1,1,1,0.32364425
+DC-0002361,DC,platanus x acerifolia,1,1,1,1,0.9551607
+DC-0108774,DC,platanus x acerifolia,0,0,0,0,0.695094
+DC-0016429,DC,platanus x acerifolia,0,0,0,1,0.5308725
+DC-0000327,DC,platanus x acerifolia,0,0,0,0,0.9234466
+DC-0055748,DC,platanus x acerifolia,0,0,0,0,0.63377446
+DC-0062910,DC,platanus x acerifolia,1,0,1,0,0.8581646
+DC-0122530,DC,platanus x acerifolia,0,0,0,0,0.94120455
+DC-0126466,DC,platanus x acerifolia,1,1,1,1,0.8766335
+DC-0007367,DC,platanus x acerifolia,0,1,1,0,0.37400436
+DC-0134361,DC,platanus x acerifolia,0,0,0,0,0.9990202
+DC-0119717,DC,platanus x acerifolia,0,0,0,0,0.14572175
+DC-0104274,DC,platanus x acerifolia,0,0,0,0,0.9542354
+DC-0107273,DC,platanus x acerifolia,0,0,0,0,0.67612326
+DC-0199717,DC,platanus x acerifolia,0,0,0,0,0.79379
+DC-0157276,DC,platanus x acerifolia,0,0,0,0,0.15255167
+DC-0034959,DC,platanus x acerifolia,0,0,0,0,0.97863525
+DC-0066430,DC,platanus x acerifolia,1,1,1,1,0.9418494
+DC-0100249,DC,platanus x acerifolia,0,0,0,0,0.16385387
+DC-0017290,DC,platanus x acerifolia,0,1,1,0,0.6375921
+DC-0096875,DC,platanus x acerifolia,0,0,0,1,0.18109551
+DC-0097283,DC,platanus x acerifolia,0,0,0,0,0.99302214
+DC-0060881,DC,platanus x acerifolia,0,0,0,1,0.76515126
+DC-0101631,DC,platanus x acerifolia,0,0,0,0,0.9413884
+DC-0138386,DC,platanus x acerifolia,0,0,1,1,0.70060074
+DC-0119215,DC,platanus x acerifolia,0,0,0,0,0.9646056
+DC-0044977,DC,platanus x acerifolia,0,0,0,0,0.89217144
+DC-0062583,DC,platanus x acerifolia,1,1,1,0,0.38266402
+DC-0055307,DC,platanus x acerifolia,0,1,1,1,0.9998667
+DC-0144719,DC,platanus x acerifolia,0,0,0,0,0.997051
+DC-0080566,DC,platanus x acerifolia,1,0,1,1,0.428328
+DC-0119338,DC,platanus x acerifolia,0,0,0,0,0.9718061
+DC-0173580,DC,platanus x acerifolia,1,1,1,1,0.63148427
+DC-0090170,DC,platanus x acerifolia,1,1,1,1,0.99482477
+DC-0048518,DC,platanus x acerifolia,0,0,0,0,0.99744993
+DC-0128979,DC,platanus x acerifolia,0,0,0,0,0.93642527
+DC-0077702,DC,platanus x acerifolia,0,0,0,0,0.55114925
+DC-0104107,DC,platanus x acerifolia,1,1,1,1,0.8829681
+DC-0137481,DC,platanus x acerifolia,0,0,0,0,0.97074485
+DC-0008016,DC,platanus x acerifolia,1,1,1,0,0.9982002
+DC-0138539,DC,platanus x acerifolia,0,0,0,0,0.32293546
+DC-0129660,DC,platanus x acerifolia,1,1,1,1,0.6147832
+DC-0094183,DC,platanus x acerifolia,0,0,0,0,0.95222986
+DC-0197620,DC,platanus x acerifolia,0,0,0,0,0.42091605
+DC-0069460,DC,platanus x acerifolia,0,1,1,1,0.9959188
+DC-0020412,DC,platanus x acerifolia,0,0,0,0,0.37213945
+DC-0086444,DC,platanus x acerifolia,0,0,0,0,0.9295386
+DC-0039199,DC,platanus x acerifolia,0,0,0,0,0.9200294
+DC-0007907,DC,platanus x acerifolia,0,1,1,0,0.7906776
+DC-0134389,DC,platanus x acerifolia,1,0,0,0,0.93883234
+DC-0124853,DC,platanus x acerifolia,0,1,1,1,0.6464236
+DC-0121410,DC,platanus x acerifolia,0,0,0,0,0.93203056
+DC-0072143,DC,platanus x acerifolia,0,0,0,0,0.84560937
+DC-0179030,DC,platanus x acerifolia,1,0,1,1,0.9602217
+DC-0062580,DC,platanus x acerifolia,0,1,1,1,0.6165619
+DC-0047499,DC,platanus x acerifolia,0,0,0,0,0.93423426
+DC-0199846,DC,platanus x acerifolia,0,0,0,0,0.9836031
+DC-0000966,DC,platanus x acerifolia,0,0,0,0,0.5026761
+DC-0131974,DC,platanus x acerifolia,0,0,1,0,0.07777344
+DC-0008643,DC,platanus x acerifolia,0,0,0,1,0.72629344
+DC-0068612,DC,platanus x acerifolia,0,0,1,1,0.67310214
+DC-0092095,DC,platanus x acerifolia,0,0,0,0,0.18972033
+DC-0101705,DC,platanus x acerifolia,0,1,1,1,0.72243917
+DC-0041281,DC,platanus x acerifolia,1,0,1,0,0.9957628
+DC-0008126,DC,platanus x acerifolia,1,0,1,1,0.124354154
+DC-0018557,DC,platanus x acerifolia,1,1,1,1,0.9849806
+DC-0009105,DC,platanus x acerifolia,0,0,0,0,0.9901064
+DC-0080441,DC,platanus x acerifolia,1,0,0,1,0.49510765
+DC-0052257,DC,platanus x acerifolia,0,0,0,0,0.9562034
+DC-0062700,DC,platanus x acerifolia,0,1,1,1,0.9170996
+DC-0099508,DC,platanus x acerifolia,0,0,0,0,0.3513443
+DC-0041343,DC,platanus x acerifolia,1,1,1,1,0.96903384
+DC-0054588,DC,platanus x acerifolia,1,0,1,1,0.16618648
+DC-0143185,DC,platanus x acerifolia,0,0,0,0,0.8947482
+DC-0053166,DC,platanus x acerifolia,0,0,0,0,0.4366125
+DC-0104358,DC,platanus x acerifolia,0,0,0,0,0.91270554
+DC-0076654,DC,platanus x acerifolia,0,0,0,0,0.86647296
+DC-0027887,DC,platanus x acerifolia,0,1,1,1,0.9985185
+DC-0114229,DC,platanus x acerifolia,0,0,1,0,0.23632592
+DC-0125449,DC,platanus x acerifolia,1,1,0,0,0.92245924
+DC-0006283,DC,platanus x acerifolia,0,0,0,0,0.9754936
+DC-0080683,DC,platanus x acerifolia,0,0,0,0,0.41270468
+DC-0021970,DC,platanus x acerifolia,0,0,1,0,0.7469357
+DC-0007243,DC,platanus x acerifolia,1,0,1,0,0.96456194
+DC-0072590,DC,platanus x acerifolia,0,0,0,0,0.5145039
+DC-0107819,DC,platanus x acerifolia,0,0,0,0,0.87008667
+DC-0020802,DC,platanus x acerifolia,0,0,1,0,0.80878305
+DC-0063221,DC,platanus x acerifolia,0,1,1,0,0.13358633
+DC-0112251,DC,platanus x acerifolia,0,0,0,0,0.7730309
+DC-0060650,DC,platanus x acerifolia,0,0,0,0,0.066441126
+DC-0123898,DC,platanus x acerifolia,0,0,0,0,0.41173887
+DC-0195607,DC,platanus x acerifolia,0,0,0,0,0.9818315
+DC-0048649,DC,platanus x acerifolia,0,0,0,0,0.8060908
+DC-0078339,DC,platanus x acerifolia,0,0,0,0,0.29724658
+DC-0076888,DC,platanus x acerifolia,0,0,1,0,0.54114
+DC-0062510,DC,platanus x acerifolia,0,0,0,0,0.95924926
+DC-0142866,DC,platanus x acerifolia,0,0,0,0,0.95332026
+DC-0124244,DC,platanus x acerifolia,0,0,0,0,0.24986555
+DC-0014798,DC,platanus x acerifolia,0,0,1,1,0.5025235
+DC-0119889,DC,platanus x acerifolia,0,0,0,0,0.98631734
+DC-0141969,DC,platanus x acerifolia,0,0,0,0,0.9460877
+DC-0060328,DC,platanus x acerifolia,0,0,0,0,0.99297416
+DC-0152724,DC,platanus x acerifolia,0,0,0,0,0.76097643
+DC-0077333,DC,platanus x acerifolia,0,0,0,0,0.958664
+DC-0161296,DC,platanus x acerifolia,0,0,0,0,0.49053788
+DC-0120098,DC,platanus x acerifolia,0,0,0,0,0.7225177
+DC-0079920,DC,platanus x acerifolia,0,0,0,0,0.9999765
+DC-0056824,DC,platanus x acerifolia,0,1,1,0,0.9118072
+DC-0153367,DC,platanus x acerifolia,0,0,0,0,0.99925894
+DC-0064052,DC,platanus x acerifolia,1,1,0,1,0.9050807
+DC-0199838,DC,platanus x acerifolia,1,0,1,0,0.93831307
+DC-0103188,DC,pyrus calleryana,0,0,0,0,0.8212768
+DC-0086806,DC,pyrus calleryana,0,0,0,0,0.6533186
+DC-0148573,DC,pyrus calleryana,0,0,0,0,0.4985955
+DC-0048413,DC,pyrus calleryana,0,0,0,0,0.1789607
+DC-0136726,DC,pyrus calleryana,0,0,0,0,0.2350808
+DC-0203739,DC,pyrus calleryana,0,0,0,0,0.72384787
+DC-0002475,DC,pyrus calleryana,0,0,0,0,0.8042764
+DC-0106455,DC,pyrus calleryana,0,0,0,0,0.38399735
+DC-0150755,DC,pyrus calleryana,0,1,1,1,0.5134956
+DC-0032595,DC,pyrus calleryana,0,0,0,0,0.43084803
+DC-0102108,DC,pyrus calleryana,0,0,0,0,0.66914195
+DC-0013340,DC,pyrus calleryana,0,0,0,0,0.6317017
+DC-0186393,DC,pyrus calleryana,1,0,1,0,0.9310701
+DC-0097327,DC,pyrus calleryana,1,0,0,1,0.99887866
+DC-0091135,DC,pyrus calleryana,0,0,0,0,0.54197294
+DC-0146156,DC,pyrus calleryana,0,0,0,0,0.9997079
+DC-0159575,DC,pyrus calleryana,0,0,0,0,0.5443734
+DC-0100556,DC,pyrus calleryana,0,1,0,0,0.9918
+DC-0126247,DC,pyrus calleryana,1,1,1,0,0.7364229
+DC-0124700,DC,pyrus calleryana,0,0,0,0,0.5682935
+DC-0034444,DC,pyrus calleryana,0,0,0,0,0.9904152
+DC-0035917,DC,pyrus calleryana,1,0,0,0,0.26469383
+DC-0005061,DC,pyrus calleryana,0,0,0,0,0.9705037
+DC-0002895,DC,pyrus calleryana,0,0,1,0,0.95161736
+DC-0063731,DC,pyrus calleryana,1,1,0,0,0.7345824
+DC-0135987,DC,pyrus calleryana,0,0,0,0,0.22677
+DC-0147681,DC,pyrus calleryana,0,0,0,0,0.95547676
+DC-0147312,DC,pyrus calleryana,0,1,0,1,0.9894136
+DC-0070820,DC,pyrus calleryana,0,0,0,0,0.7189441
+DC-0124597,DC,pyrus calleryana,0,0,0,1,0.25736326
+DC-0029702,DC,pyrus calleryana,0,0,0,0,0.39815816
+DC-0034786,DC,pyrus calleryana,0,1,1,0,0.12315627
+DC-0017985,DC,pyrus calleryana,0,0,0,0,0.9990878
+DC-0084212,DC,pyrus calleryana,0,0,0,0,0.9960234
+DC-0025662,DC,pyrus calleryana,0,0,0,0,0.20268582
+DC-0077148,DC,pyrus calleryana,0,0,0,0,0.14002778
+DC-0002229,DC,pyrus calleryana,0,0,0,0,0.6939929
+DC-0130261,DC,pyrus calleryana,0,0,0,0,0.2695573
+DC-0077348,DC,pyrus calleryana,0,0,0,0,0.51971585
+DC-0050190,DC,pyrus calleryana,0,0,0,0,0.6561147
+DC-0138290,DC,pyrus calleryana,0,0,0,0,0.9020675
+DC-0176644,DC,pyrus calleryana,0,0,0,0,0.99945146
+DC-0182258,DC,pyrus calleryana,0,0,0,1,0.25318646
+DC-0079856,DC,pyrus calleryana,0,0,0,0,0.4010281
+DC-0032084,DC,pyrus calleryana,0,0,0,0,0.31040564
+DC-0007000,DC,pyrus calleryana,0,0,0,0,0.69977665
+DC-0048704,DC,pyrus calleryana,1,0,0,0,0.34199092
+DC-0126461,DC,pyrus calleryana,0,0,0,0,0.8384674
+DC-0012961,DC,pyrus calleryana,0,0,0,0,0.13137667
+DC-0092498,DC,pyrus calleryana,0,0,0,0,0.8424774
+DC-0092305,DC,pyrus calleryana,0,0,0,1,0.3681875
+DC-0086136,DC,pyrus calleryana,0,0,0,0,0.98333806
+DC-0175773,DC,pyrus calleryana,0,0,0,1,0.5089783
+DC-0104445,DC,pyrus calleryana,0,0,0,0,0.9491712
+DC-0194438,DC,pyrus calleryana,0,0,0,0,0.9399666
+DC-0004153,DC,pyrus calleryana,0,0,0,0,0.9954053
+DC-0181535,DC,pyrus calleryana,0,0,0,0,0.9950413
+DC-0072154,DC,pyrus calleryana,0,0,0,0,0.826161
+DC-0034222,DC,pyrus calleryana,0,0,0,0,0.9984326
+DC-0045687,DC,pyrus calleryana,0,0,0,0,0.977656
+DC-0176838,DC,pyrus calleryana,1,0,0,0,0.98331857
+DC-0034451,DC,pyrus calleryana,0,0,0,0,0.6788812
+DC-0022244,DC,pyrus calleryana,0,0,0,0,0.2787476
+DC-0012912,DC,pyrus calleryana,0,0,0,0,0.9568324
+DC-0093095,DC,pyrus calleryana,0,0,0,0,0.9029996
+DC-0031517,DC,pyrus calleryana,0,0,0,0,0.51521915
+DC-0100489,DC,pyrus calleryana,0,0,0,0,0.6683861
+DC-0096284,DC,pyrus calleryana,1,1,1,1,0.9716044
+DC-0138437,DC,pyrus calleryana,1,0,0,0,0.93343794
+DC-0124831,DC,pyrus calleryana,0,0,0,0,0.9682464
+DC-0094655,DC,pyrus calleryana,0,0,0,0,0.999814
+DC-0077304,DC,pyrus calleryana,0,1,0,0,0.8896245
+DC-0004680,DC,pyrus calleryana,0,0,0,0,0.99866736
+DC-0058187,DC,pyrus calleryana,0,1,0,1,0.8826593
+DC-0188393,DC,pyrus calleryana,0,0,0,0,0.9988348
+DC-0010112,DC,pyrus calleryana,0,0,0,1,0.3603806
+DC-0062024,DC,pyrus calleryana,0,0,0,0,0.45155314
+DC-0042027,DC,pyrus calleryana,1,0,0,0,0.99764
+DC-0106266,DC,pyrus calleryana,0,0,0,0,0.99886453
+DC-0073338,DC,pyrus calleryana,0,0,0,0,0.21366836
+DC-0204452,DC,pyrus calleryana,0,0,0,0,0.9956228
+DC-0094813,DC,pyrus calleryana,0,0,0,0,0.8607379
+DC-0041226,DC,pyrus calleryana,0,1,1,0,0.98262376
+DC-0061421,DC,pyrus calleryana,0,0,0,1,0.37013462
+DC-0138288,DC,pyrus calleryana,0,0,0,0,0.9892889
+DC-0084588,DC,pyrus calleryana,0,0,0,0,0.69281095
+DC-0047854,DC,pyrus calleryana,0,0,0,0,0.9858688
+DC-0154674,DC,pyrus calleryana,1,1,1,0,0.9451671
+DC-0008627,DC,pyrus calleryana,0,0,0,0,0.95725256
+DC-0106597,DC,pyrus calleryana,0,0,0,0,0.9997826
+DC-0091056,DC,pyrus calleryana,0,0,0,0,0.98766994
+DC-0039872,DC,pyrus calleryana,0,1,1,1,0.95971733
+DC-0026723,DC,pyrus calleryana,0,0,0,0,0.92717075
+DC-0026498,DC,pyrus calleryana,0,0,0,1,0.29823768
+DC-0090727,DC,pyrus calleryana,0,0,0,0,0.47917238
+DC-0038669,DC,pyrus calleryana,1,0,0,1,0.9632283
+DC-0015882,DC,pyrus calleryana,1,1,0,0,0.9896624
+DC-0029831,DC,pyrus calleryana,0,0,0,0,0.14960416
+DC-0093596,DC,pyrus calleryana,0,0,0,0,0.44303924
+DC-0116411,DC,pyrus calleryana,0,0,0,0,0.97587526
+DC-0000310,DC,pyrus calleryana,0,0,0,0,0.27364424
+DC-0067250,DC,pyrus calleryana,0,0,0,1,0.1032205
+DC-0088972,DC,pyrus calleryana,0,1,1,1,0.8163739
+DC-0182260,DC,pyrus calleryana,0,0,0,0,0.8733141
+DC-0161879,DC,pyrus calleryana,0,0,0,0,0.9847171
+DC-0079803,DC,pyrus calleryana,0,0,0,0,0.9997677
+DC-0069359,DC,pyrus calleryana,0,0,1,0,0.6684531
+DC-0135638,DC,pyrus calleryana,0,0,1,0,0.9955383
+DC-0015621,DC,pyrus calleryana,0,0,0,0,0.94928014
+DC-0127202,DC,pyrus calleryana,0,0,0,0,0.99602413
+DC-0090700,DC,pyrus calleryana,1,0,0,0,0.9760149
+DC-0042069,DC,pyrus calleryana,0,0,0,0,0.56801814
+DC-0035583,DC,pyrus calleryana,0,0,0,0,0.61405843
+DC-0035981,DC,pyrus calleryana,0,0,0,0,0.6032959
+DC-0025010,DC,pyrus calleryana,0,0,0,0,0.9978727
+DC-0199146,DC,pyrus calleryana,0,0,0,0,0.31567872
+DC-0177186,DC,pyrus calleryana,0,0,0,0,0.93662673
+DC-0200241,DC,pyrus calleryana,0,0,0,0,0.7705768
+DC-0191910,DC,pyrus calleryana,0,0,0,0,0.96018434
+DC-0113874,DC,pyrus calleryana,0,0,0,1,0.28950003
+DC-0065996,DC,pyrus calleryana,0,0,0,0,0.82647115
+DC-0079848,DC,pyrus calleryana,1,0,0,0,0.33834153
+DC-0184799,DC,pyrus calleryana,0,0,0,0,0.6858259
+DC-0040958,DC,pyrus calleryana,0,1,0,0,0.10446862
+DC-0050181,DC,pyrus calleryana,1,0,0,0,0.4975896
+DC-0068235,DC,pyrus calleryana,0,0,0,0,0.2709388
+DC-0204716,DC,pyrus calleryana,0,0,0,0,0.38895214
+DC-0123450,DC,pyrus calleryana,0,0,0,0,0.8650216
+DC-0010574,DC,pyrus calleryana,0,1,0,1,0.9917549
+DC-0109480,DC,pyrus calleryana,0,0,1,0,0.3025828
+DC-0037536,DC,pyrus calleryana,0,0,0,0,0.9981128
+DC-0080012,DC,pyrus calleryana,1,0,0,0,0.9999727
+DC-0077578,DC,pyrus calleryana,1,0,0,0,0.9955687
+DC-0121305,DC,pyrus calleryana,0,0,0,0,0.36812076
+DC-0121308,DC,pyrus calleryana,0,0,0,0,0.25841445
+DC-0011990,DC,pyrus calleryana,0,0,0,0,0.20681527
+DC-0146153,DC,pyrus calleryana,0,0,0,0,0.9824378
+DC-0077320,DC,pyrus calleryana,1,1,1,1,0.8950348
+DC-0077306,DC,pyrus calleryana,0,0,0,0,0.7689761
+DC-0094862,DC,pyrus calleryana,0,0,0,0,0.42324427
+DC-0104723,DC,pyrus calleryana,0,0,0,0,0.64658564
+DC-0036341,DC,pyrus calleryana,0,0,0,0,0.9729549
+DC-0067733,DC,pyrus calleryana,0,0,0,0,0.99987483
+DC-0047347,DC,pyrus calleryana,1,0,0,1,0.9918646
+DC-0020859,DC,pyrus calleryana,0,0,0,0,0.99146104
+DC-0035540,DC,pyrus calleryana,0,0,1,0,0.99991643
+DC-0041153,DC,pyrus calleryana,0,0,0,0,0.9995437
+DC-0163445,DC,pyrus calleryana,0,0,0,0,0.5753219
+DC-0095415,DC,pyrus calleryana,0,0,0,0,0.9741708
+DC-0123954,DC,pyrus calleryana,0,0,0,0,0.97179025
+DC-0111842,DC,pyrus calleryana,0,0,0,0,0.9278673
+DC-0068425,DC,pyrus calleryana,0,0,0,0,0.66958225
+DC-0026758,DC,pyrus calleryana,0,0,0,0,0.9999844
+DC-0057351,DC,pyrus calleryana,0,0,0,0,0.24908306
+DC-0050961,DC,pyrus calleryana,0,0,0,0,0.25595555
+DC-0028465,DC,pyrus calleryana,0,0,0,0,0.63933814
+DC-0016122,DC,pyrus calleryana,1,0,1,0,0.8661
+DC-0038776,DC,pyrus calleryana,1,1,1,0,0.9863803
+DC-0022678,DC,pyrus calleryana,0,0,0,0,0.7877377
+DC-0129865,DC,pyrus calleryana,0,0,0,0,0.9988147
+DC-0037850,DC,pyrus calleryana,0,0,0,0,0.9475453
+DC-0006936,DC,pyrus calleryana,0,1,0,0,0.9931293
+DC-0135947,DC,pyrus calleryana,0,0,0,0,0.9048375
+DC-0051954,DC,pyrus calleryana,0,0,0,0,0.8519588
+DC-0128378,DC,pyrus calleryana,0,0,0,0,0.94113857
+DC-0100594,DC,pyrus calleryana,0,0,0,0,0.9282935
+DC-0057414,DC,pyrus calleryana,0,0,0,0,0.9858212
+DC-0104698,DC,pyrus calleryana,0,0,0,0,0.9655217
+DC-0112154,DC,pyrus calleryana,1,0,0,0,0.6312197
+DC-0104518,DC,pyrus calleryana,1,0,0,1,0.95515484
+DC-0093725,DC,pyrus calleryana,0,0,0,1,0.6693903
+DC-0046064,DC,pyrus calleryana,0,0,0,0,0.33410302
+DC-0178952,DC,pyrus calleryana,0,0,0,0,0.6433127
+DC-0121847,DC,pyrus calleryana,0,0,0,0,0.98117816
+DC-0174557,DC,pyrus calleryana,0,0,0,0,0.2352369
+DC-0034599,DC,ulmus parvifolia,0,0,0,0,0.95631665
+DC-0009533,DC,ulmus parvifolia,0,0,0,0,0.9995832
+DC-0141935,DC,ulmus parvifolia,0,0,0,0,0.12126177
+DC-0065979,DC,ulmus parvifolia,0,0,0,0,0.69664633
+DC-0081402,DC,ulmus parvifolia,0,0,0,0,0.8657034
+DC-0044127,DC,ulmus parvifolia,0,0,0,0,0.59961426
+DC-0124966,DC,ulmus parvifolia,0,0,0,0,0.13422097
+DC-0154292,DC,ulmus parvifolia,0,0,0,0,0.06708401
+DC-0092645,DC,ulmus parvifolia,0,0,0,0,0.3014022
+DC-0090309,DC,ulmus parvifolia,0,1,1,0,0.8898048
+DC-0105255,DC,ulmus parvifolia,0,0,0,0,0.99331564
+DC-0017811,DC,ulmus parvifolia,0,1,1,0,0.7745366
+DC-0174173,DC,ulmus parvifolia,0,0,0,0,0.76531035
+DC-0113145,DC,ulmus parvifolia,0,0,0,0,0.8822595
+DC-0136920,DC,ulmus parvifolia,0,0,1,1,0.37209454
+DC-0035862,DC,ulmus parvifolia,1,1,1,1,0.9006456
+DC-0201008,DC,ulmus parvifolia,0,0,0,0,0.99638283
+DC-0051315,DC,ulmus parvifolia,0,0,0,0,0.87765765
+DC-0105144,DC,ulmus parvifolia,0,0,0,0,0.9560075
+DC-0003867,DC,ulmus parvifolia,0,1,1,0,0.2253954
+DC-0089054,DC,ulmus parvifolia,1,1,1,1,0.99989593
+DC-0160105,DC,ulmus parvifolia,0,0,0,0,0.99060106
+DC-0002900,DC,ulmus parvifolia,0,0,0,0,0.9999254
+DC-0127322,DC,ulmus parvifolia,1,0,0,0,0.9742314
+DC-0116590,DC,ulmus parvifolia,0,0,0,0,0.5960361
+DC-0009493,DC,ulmus parvifolia,1,0,1,0,0.9969373
+DC-0157754,DC,ulmus parvifolia,0,0,0,0,0.37871915
+DC-0039807,DC,ulmus parvifolia,0,0,0,0,0.9977659
+DC-0136475,DC,ulmus parvifolia,0,0,0,0,0.97677284
+DC-0035133,DC,ulmus parvifolia,0,0,0,0,0.9976514
+DC-0134803,DC,ulmus parvifolia,0,0,0,0,0.8507811
+DC-0091789,DC,ulmus parvifolia,0,0,0,0,0.9852068
+DC-0197969,DC,ulmus parvifolia,0,1,0,1,0.43798387
+DC-0200644,DC,ulmus parvifolia,0,0,0,0,0.4826387
+DC-0040081,DC,ulmus parvifolia,0,0,0,0,0.8713073
+DC-0128326,DC,ulmus parvifolia,0,0,0,0,0.9993766
+DC-0107839,DC,ulmus parvifolia,0,0,0,0,0.92960554
+DC-0127671,DC,ulmus parvifolia,0,0,0,0,0.9280724
+DC-0096238,DC,ulmus parvifolia,0,0,1,0,0.37012565
+DC-0116375,DC,ulmus parvifolia,0,0,0,0,0.80345047
+DC-0021809,DC,ulmus parvifolia,0,0,0,0,0.99938774
+DC-0085725,DC,ulmus parvifolia,0,0,0,0,0.82162285
+DC-0053296,DC,ulmus parvifolia,0,0,0,0,0.8437947
+DC-0050533,DC,ulmus parvifolia,0,1,1,1,0.17293367
+DC-0191150,DC,ulmus parvifolia,0,0,0,0,0.9812197
+DC-0163464,DC,ulmus parvifolia,0,0,0,0,0.28566173
+DC-0023523,DC,ulmus parvifolia,0,0,0,0,0.7721589
+DC-0014203,DC,ulmus parvifolia,1,0,0,0,0.84556514
+DC-0145774,DC,ulmus parvifolia,0,0,0,0,0.29585457
+DC-0007330,DC,ulmus parvifolia,0,0,1,0,0.97603184
+DC-0086335,DC,ulmus parvifolia,0,0,0,0,0.9038747
+DC-0091887,DC,ulmus parvifolia,0,0,0,0,0.98105294
+DC-0124007,DC,ulmus parvifolia,0,1,1,0,0.9999951
+DC-0091298,DC,ulmus parvifolia,0,0,1,0,0.38654557
+DC-0077075,DC,ulmus parvifolia,0,0,0,0,0.98687786
+DC-0076412,DC,ulmus parvifolia,0,0,0,0,0.18451981
+DC-0145078,DC,ulmus parvifolia,0,0,0,0,0.99855846
+DC-0161162,DC,ulmus parvifolia,0,0,0,0,0.92531186
+DC-0113712,DC,ulmus parvifolia,0,0,0,0,0.45790523
+DC-0134808,DC,ulmus parvifolia,0,0,0,0,0.58144736
+DC-0107987,DC,ulmus parvifolia,0,0,0,0,0.3395242
+DC-0081199,DC,ulmus parvifolia,0,0,0,0,0.9241827
+DC-0086695,DC,ulmus parvifolia,0,0,0,0,0.9238189
+DC-0084506,DC,ulmus parvifolia,0,0,0,0,0.6288406
+DC-0050320,DC,ulmus parvifolia,1,0,0,0,0.9621009
+DC-0049515,DC,ulmus parvifolia,0,0,1,0,0.73638254
+DC-0139475,DC,ulmus parvifolia,0,0,0,0,0.9112321
+DC-0138543,DC,ulmus parvifolia,0,0,0,1,0.9846165
+DC-0012101,DC,ulmus parvifolia,0,0,0,0,0.99038225
+DC-0001898,DC,ulmus parvifolia,0,0,0,0,0.9809847
+DC-0131856,DC,ulmus parvifolia,1,0,1,0,0.87529355
+DC-0105172,DC,ulmus parvifolia,1,1,1,1,0.5321121
+DC-0003187,DC,ulmus parvifolia,0,0,1,0,0.979055
+DC-0063200,DC,ulmus parvifolia,0,0,0,0,0.9972958
+DC-0058300,DC,ulmus parvifolia,0,0,0,0,0.82927114
+DC-0026212,DC,ulmus parvifolia,0,0,0,0,0.9411619
+DC-0032892,DC,ulmus parvifolia,0,0,0,0,0.9758531
+DC-0040044,DC,ulmus parvifolia,0,0,0,0,0.4108456
+DC-0031934,DC,ulmus parvifolia,0,1,1,0,0.0845818
+DC-0055172,DC,ulmus parvifolia,0,0,0,0,0.85939395
+DC-0131667,DC,ulmus parvifolia,0,0,0,0,0.9621817
+DC-0122554,DC,ulmus parvifolia,0,0,0,0,0.8916839
+DC-0055411,DC,ulmus parvifolia,0,0,1,0,0.7556743
+DC-0060953,DC,ulmus parvifolia,0,0,0,0,0.23919907
+DC-0047732,DC,ulmus parvifolia,0,0,0,0,0.8975246
+DC-0050872,DC,ulmus parvifolia,0,0,0,0,0.5715127
+DC-0006128,DC,ulmus parvifolia,0,0,0,0,0.13883321
+DC-0167158,DC,ulmus parvifolia,0,0,1,1,0.28815722
+DC-0021827,DC,ulmus parvifolia,0,0,0,0,0.998665
+DC-0036949,DC,ulmus parvifolia,0,0,0,0,0.78609705
+DC-0050515,DC,ulmus parvifolia,0,0,1,0,0.36474633
+DC-0060989,DC,ulmus parvifolia,0,0,0,0,0.574456
+DC-0102265,DC,ulmus parvifolia,1,1,0,1,0.99875176
+DC-0061066,DC,ulmus parvifolia,0,0,0,0,0.9233749
+DC-0154595,DC,ulmus parvifolia,0,0,0,0,0.9997166
+DC-0103417,DC,ulmus parvifolia,0,0,1,0,0.999979
+DC-0022984,DC,ulmus parvifolia,0,0,0,0,0.99513406
+DC-0075256,DC,ulmus parvifolia,0,0,0,0,0.5879535
+DC-0005083,DC,ulmus parvifolia,0,0,0,0,0.07830848
+DC-0197797,DC,ulmus parvifolia,0,0,0,0,0.40601286
+DC-0190882,DC,ulmus parvifolia,0,0,0,0,0.98352456
+DC-0040793,DC,ulmus parvifolia,0,0,0,0,0.99118114
+DC-0036455,DC,ulmus parvifolia,0,1,1,1,0.9829402
+DC-0103777,DC,ulmus parvifolia,1,0,0,0,0.8973507
+DC-0000136,DC,ulmus parvifolia,0,0,0,0,0.5413672
+DC-0059899,DC,ulmus parvifolia,0,0,0,0,0.08618957
+DC-0062420,DC,ulmus parvifolia,0,0,1,0,0.3705883
+DC-0055234,DC,ulmus parvifolia,0,0,0,0,0.3449814
+DC-0067423,DC,ulmus parvifolia,0,0,0,0,0.11064409
+DC-0106728,DC,ulmus parvifolia,0,0,0,0,0.9999752
+DC-0104796,DC,ulmus parvifolia,0,0,0,0,0.9770707
+DC-0021105,DC,ulmus parvifolia,0,0,0,0,0.9985574
+DC-0122877,DC,ulmus parvifolia,1,0,0,0,0.9973665
+DC-0071985,DC,ulmus parvifolia,0,0,0,0,0.9856045
+DC-0160192,DC,ulmus parvifolia,0,0,0,0,0.9885352
+DC-0200536,DC,ulmus parvifolia,0,0,0,0,0.36874008
+DC-0018698,DC,ulmus parvifolia,0,0,0,0,0.99657094
+DC-0013495,DC,ulmus parvifolia,1,0,1,0,0.7795476
+DC-0012401,DC,ulmus parvifolia,0,0,0,0,0.14435916
+DC-0146287,DC,ulmus parvifolia,0,0,0,0,0.4748076
+DC-0036743,DC,ulmus parvifolia,0,0,0,0,0.99802005
+DC-0063413,DC,ulmus parvifolia,0,0,0,0,0.9975465
+DC-0103543,DC,ulmus parvifolia,0,0,1,1,0.9965252
+DC-0136921,DC,ulmus parvifolia,1,0,0,0,0.24100752
+DC-0156800,DC,ulmus parvifolia,0,0,0,0,0.46005663
+DC-0073272,DC,ulmus parvifolia,0,0,0,0,0.45889902
+DC-0114431,DC,ulmus parvifolia,0,0,0,0,0.16002917
+DC-0017340,DC,ulmus parvifolia,0,0,1,0,0.4427313
+DC-0128683,DC,ulmus parvifolia,0,0,0,0,0.9980427
+DC-0082594,DC,ulmus parvifolia,0,0,0,1,0.45628312
+DC-0028844,DC,ulmus parvifolia,0,0,0,0,0.975958
+DC-0121735,DC,ulmus parvifolia,0,0,0,0,0.9998827
+DC-0130710,DC,ulmus parvifolia,0,0,0,0,0.973658
+DC-0113883,DC,ulmus parvifolia,0,0,0,0,0.9985617
+DC-0052071,DC,ulmus parvifolia,0,0,0,0,0.9958781
+DC-0082194,DC,ulmus parvifolia,0,0,0,0,0.4403706
+DC-0003891,DC,ulmus parvifolia,0,0,0,0,0.99996006
+DC-0026807,DC,ulmus parvifolia,0,0,1,0,0.19268286
+DC-0160195,DC,ulmus parvifolia,0,0,0,0,0.8566281
+DC-0144839,DC,ulmus parvifolia,1,0,1,0,0.19317895
+DC-0058266,DC,ulmus parvifolia,0,0,0,0,0.09311722
+DC-0059328,DC,ulmus parvifolia,1,1,0,0,0.4664783
+DC-0074687,DC,ulmus parvifolia,0,0,0,0,0.9658263
+DC-0127710,DC,ulmus parvifolia,0,0,0,0,0.3235134
+DC-0126284,DC,ulmus parvifolia,0,0,0,0,0.99327224
+DC-0091617,DC,ulmus parvifolia,0,0,0,0,0.38766676
+DC-0136923,DC,ulmus parvifolia,0,0,0,0,0.47587213
+DC-0125731,DC,ulmus parvifolia,1,0,0,0,0.99839467
+DC-0129418,DC,ulmus parvifolia,0,0,1,0,0.8791691
+DC-0028032,DC,ulmus parvifolia,0,0,0,0,0.14720646
+DC-0012606,DC,ulmus parvifolia,1,0,0,0,0.99134153
+DC-0015078,DC,ulmus parvifolia,0,1,1,0,0.8293708
+DC-0108330,DC,ulmus parvifolia,0,0,0,0,0.43980917
+DC-0199736,DC,ulmus parvifolia,0,0,0,0,0.70911217
+DC-0078589,DC,ulmus parvifolia,0,0,0,0,0.92743945
+DC-0000540,DC,ulmus parvifolia,0,0,0,0,0.9982582
+DC-0021081,DC,ulmus parvifolia,0,0,0,0,0.5534555
+DC-0125369,DC,ulmus parvifolia,0,0,0,0,0.8096335
+DC-0098627,DC,ulmus parvifolia,0,0,1,0,0.9466399
+DC-0079089,DC,ulmus parvifolia,0,1,1,0,0.97159505
+DC-0000804,DC,ulmus parvifolia,0,0,0,0,0.9998567
+DC-0138951,DC,ulmus parvifolia,0,0,0,0,0.7288744
+DC-0019746,DC,ulmus parvifolia,0,0,0,0,0.8932241
+DC-0082564,DC,ulmus parvifolia,0,0,0,0,0.872327
+DC-0040274,DC,ulmus parvifolia,1,1,1,1,0.50482476
+DC-0041238,DC,ulmus parvifolia,0,0,0,0,0.9955909
+DC-0159256,DC,ulmus parvifolia,0,0,0,0,0.99583626
+DC-0107050,DC,ulmus parvifolia,0,0,0,0,0.14372177
+DC-0073069,DC,ulmus parvifolia,0,0,0,0,0.886182
+DC-0107166,DC,ulmus parvifolia,0,0,0,0,0.99611783
+DC-0075173,DC,ulmus parvifolia,0,0,0,0,0.068910696
+DC-0094935,DC,ulmus parvifolia,0,0,0,0,0.24184303
+DC-0013758,DC,ulmus parvifolia,0,0,0,0,0.9597013
+DC-0128903,DC,ulmus parvifolia,0,0,0,0,0.61941403
+DC-0001287,DC,ulmus parvifolia,0,0,0,0,0.94518113
+DC-0142688,DC,ulmus parvifolia,0,0,0,0,0.7496125
+DC-0091390,DC,ulmus parvifolia,0,0,0,0,0.3205433
+DC-0087070,DC,ulmus parvifolia,0,0,0,0,0.98738134
+DC-0137084,DC,ulmus parvifolia,0,0,0,0,0.9695757
+DC-0100585,DC,ulmus parvifolia,1,1,1,1,0.9825173
+DC-0052640,DC,ulmus parvifolia,0,0,0,0,0.9869019
+DC-0172082,DC,ulmus parvifolia,0,0,1,0,0.87266266
+DC-0078917,DC,ulmus parvifolia,0,0,0,0,0.6686205
+DC-0131653,DC,ulmus parvifolia,1,0,1,1,0.23520228
+DC-0093408,DC,ulmus parvifolia,0,0,0,0,0.73737705
+DC-0025751,DC,ulmus parvifolia,0,0,0,0,0.86782944
+DC-0007719,DC,ulmus parvifolia,0,0,0,0,0.9946213
+DC-0013425,DC,ulmus parvifolia,0,0,0,0,0.9982494
+DC-0045080,DC,ulmus parvifolia,0,0,0,0,0.5468497
+DC-0028975,DC,ulmus parvifolia,0,0,0,0,0.68580896
+DC-0185533,DC,ulmus parvifolia,0,0,0,0,0.94186527
+DC-0137648,DC,ulmus parvifolia,0,0,0,0,0.8918468
+DC-0061946,DC,ulmus parvifolia,1,1,1,1,0.95567703
+DC-0125330,DC,ulmus parvifolia,0,0,0,0,0.9918419
+DC-0089555,DC,ulmus parvifolia,0,0,0,0,0.36923087
+DC-0125447,DC,ulmus parvifolia,0,0,1,1,0.8261454
+DC-0122457,DC,ulmus parvifolia,0,0,0,0,0.95228004
+DC-0110079,DC,ulmus parvifolia,0,0,0,0,0.17316991
+DC-0012962,DC,ulmus parvifolia,0,1,1,1,0.9999771
+DC-0199240,DC,ulmus parvifolia,0,0,0,0,0.3508913
+DC-0122521,DC,ulmus parvifolia,0,0,0,0,0.98670536
+DC-0041272,DC,ulmus parvifolia,0,0,0,0,0.07928405
+DC-0023254,DC,ulmus parvifolia,0,0,0,0,0.99613345
+DC-0078951,DC,ulmus parvifolia,0,0,0,0,0.98327786
+DC-0086963,DC,ulmus parvifolia,1,0,1,0,0.089378625
+DC-0044522,DC,ulmus parvifolia,0,0,0,0,0.92534757
+DC-0125740,DC,ulmus parvifolia,0,0,0,0,0.9889631
+DC-0133007,DC,ulmus parvifolia,0,0,0,0,0.99952567
+DC-0186235,DC,ulmus parvifolia,0,0,0,0,0.9396595
+DC-0110168,DC,ulmus parvifolia,1,1,1,1,0.9455198
+DC-0138607,DC,ulmus parvifolia,0,0,0,0,0.88514346
+DC-0162124,DC,ulmus parvifolia,1,0,1,0,0.93791544
+DC-0062173,DC,ulmus parvifolia,1,1,0,0,0.9965804
+DC-0076474,DC,ulmus parvifolia,0,0,0,0,0.78137076
+DC-0118166,DC,ulmus parvifolia,0,0,0,0,0.25178367
+DC-0062954,DC,ulmus parvifolia,0,0,0,0,0.33985803
+DC-0063165,DC,ulmus parvifolia,0,0,0,0,0.30229178
+DC-0113269,DC,zelkova serrata,0,0,0,0,0.957079
+DC-0034323,DC,zelkova serrata,0,0,0,0,0.07461877
+DC-0104843,DC,zelkova serrata,0,0,0,0,0.99895453
+DC-0096177,DC,zelkova serrata,1,0,1,0,0.5894298
+DC-0090767,DC,zelkova serrata,0,0,0,0,0.97730756
+DC-0055562,DC,zelkova serrata,0,0,0,0,0.95611733
+DC-0142959,DC,zelkova serrata,0,0,0,0,0.9538576
+DC-0074197,DC,zelkova serrata,0,0,0,0,0.9770651
+DC-0095883,DC,zelkova serrata,0,0,1,1,0.4477556
+DC-0044533,DC,zelkova serrata,0,0,0,0,0.3593018
+DC-0035922,DC,zelkova serrata,0,0,0,0,0.54226834
+DC-0147966,DC,zelkova serrata,0,0,0,0,0.5779637
+DC-0138779,DC,zelkova serrata,0,0,0,0,0.9991596
+DC-0110222,DC,zelkova serrata,0,0,0,0,0.4874377
+DC-0091865,DC,zelkova serrata,0,0,0,0,0.6700735
+DC-0120205,DC,zelkova serrata,0,0,0,0,0.9976277
+DC-0167233,DC,zelkova serrata,1,1,1,0,0.43218148
+DC-0076666,DC,zelkova serrata,0,1,1,1,0.94200426
+DC-0129691,DC,zelkova serrata,0,0,0,0,0.9527938
+DC-0076815,DC,zelkova serrata,0,0,0,0,0.56575125
+DC-0081315,DC,zelkova serrata,0,0,0,0,0.39910445
+DC-0174527,DC,zelkova serrata,0,0,0,0,0.9498654
+DC-0040940,DC,zelkova serrata,0,0,0,0,0.7317529
+DC-0106157,DC,zelkova serrata,0,0,0,0,0.25834212
+DC-0100724,DC,zelkova serrata,0,0,1,1,0.98319453
+DC-0087754,DC,zelkova serrata,0,0,0,0,0.9561067
+DC-0197272,DC,zelkova serrata,0,0,0,0,0.9994942
+DC-0138757,DC,zelkova serrata,0,0,0,0,0.99645066
+DC-0130174,DC,zelkova serrata,0,0,0,0,0.8224683
+DC-0036496,DC,zelkova serrata,0,0,0,0,0.98746765
+DC-0077016,DC,zelkova serrata,0,0,0,0,0.8955174
+DC-0018386,DC,zelkova serrata,0,0,0,0,0.76511765
+DC-0169058,DC,zelkova serrata,0,0,0,0,0.9963421
+DC-0104444,DC,zelkova serrata,0,0,0,0,0.32764408
+DC-0036970,DC,zelkova serrata,0,0,0,0,0.3051773
+DC-0030110,DC,zelkova serrata,0,1,1,1,0.8238969
+DC-0053855,DC,zelkova serrata,0,0,0,0,0.9971391
+DC-0043410,DC,zelkova serrata,0,0,0,0,0.82678753
+DC-0077120,DC,zelkova serrata,0,0,0,0,0.82654476
+DC-0124434,DC,zelkova serrata,0,0,0,0,0.9816775
+DC-0111975,DC,zelkova serrata,0,0,0,0,0.66236234
+DC-0018373,DC,zelkova serrata,0,0,0,0,0.35670492
+DC-0073407,DC,zelkova serrata,0,0,0,0,0.9987191
+DC-0031308,DC,zelkova serrata,0,0,0,0,0.136354
+DC-0098917,DC,zelkova serrata,0,0,0,0,0.9963081
+DC-0003504,DC,zelkova serrata,0,0,0,0,0.8445308
+DC-0161756,DC,zelkova serrata,0,0,0,0,0.38451073
+DC-0086483,DC,zelkova serrata,0,0,0,0,0.8832554
+DC-0045258,DC,zelkova serrata,0,0,0,0,0.99867225
+DC-0096574,DC,zelkova serrata,0,1,0,0,0.9474098
+DC-0026144,DC,zelkova serrata,1,0,0,0,0.9220836
+DC-0092801,DC,zelkova serrata,1,1,1,0,0.643596
+DC-0152313,DC,zelkova serrata,0,0,0,0,0.90413266
+DC-0008904,DC,zelkova serrata,0,0,0,0,0.9850755
+DC-0115821,DC,zelkova serrata,0,0,0,0,0.48449883
+DC-0029509,DC,zelkova serrata,0,1,1,1,0.8796209
+DC-0016326,DC,zelkova serrata,1,1,0,0,0.9989819
+DC-0161762,DC,zelkova serrata,0,0,0,0,0.84700054
+DC-0151179,DC,zelkova serrata,0,0,0,0,0.99998415
+DC-0077175,DC,zelkova serrata,0,0,0,0,0.7929195
+DC-0066169,DC,zelkova serrata,0,0,0,0,0.67082906
+DC-0058631,DC,zelkova serrata,0,0,0,0,0.9200209
+DC-0040930,DC,zelkova serrata,0,0,0,0,0.9461004
+DC-0044865,DC,zelkova serrata,0,0,0,0,0.9804099
+DC-0189663,DC,zelkova serrata,0,0,0,0,0.99851316
+DC-0063255,DC,zelkova serrata,1,0,1,0,0.49244294
+DC-0138748,DC,zelkova serrata,1,1,1,1,0.9110421
+DC-0017284,DC,zelkova serrata,1,0,0,0,0.96224505
+DC-0094177,DC,zelkova serrata,0,0,0,0,0.9506051
+DC-0144919,DC,zelkova serrata,0,0,1,0,0.23405725
+DC-0097375,DC,zelkova serrata,0,0,0,0,0.80473
+DC-0157358,DC,zelkova serrata,0,0,0,0,0.99859565
+DC-0078600,DC,zelkova serrata,0,0,0,0,0.81959265
+DC-0000555,DC,zelkova serrata,0,0,0,0,0.98959386
+DC-0042190,DC,zelkova serrata,0,0,0,0,0.7054184
+DC-0045794,DC,zelkova serrata,0,0,0,0,0.27899224
+DC-0099122,DC,zelkova serrata,0,1,0,1,0.9994541
+DC-0180552,DC,zelkova serrata,1,0,0,0,0.9083734
+DC-0101458,DC,zelkova serrata,0,0,0,0,0.9417573
+DC-0110839,DC,zelkova serrata,1,1,1,1,0.9946293
+DC-0111427,DC,zelkova serrata,0,1,1,1,0.57815206
+DC-0161211,DC,zelkova serrata,0,0,0,0,0.9949721
+DC-0100349,DC,zelkova serrata,0,0,0,0,0.38904455
+DC-0100420,DC,zelkova serrata,0,0,0,0,0.99824095
+DC-0080408,DC,zelkova serrata,0,0,0,0,0.27077568
+DC-0131924,DC,zelkova serrata,0,0,0,0,0.20102562
+DC-0047760,DC,zelkova serrata,0,0,0,0,0.93908566
+DC-0048415,DC,zelkova serrata,0,0,0,0,0.1776564
+DC-0109854,DC,zelkova serrata,0,0,0,1,0.87097055
+DC-0071391,DC,zelkova serrata,0,0,0,0,0.8065378
+DC-0034389,DC,zelkova serrata,0,0,0,0,0.98144275
+DC-0054819,DC,zelkova serrata,0,0,0,0,0.5863588
+DC-0102420,DC,zelkova serrata,0,0,0,0,0.8554632
+DC-0133705,DC,zelkova serrata,0,0,0,0,0.9888497
+DC-0095788,DC,zelkova serrata,0,0,0,0,0.8561081
+DC-0045941,DC,zelkova serrata,0,0,0,0,0.98773277
+DC-0120215,DC,zelkova serrata,0,1,0,1,0.79342425
+DC-0004649,DC,zelkova serrata,0,0,0,0,0.99619883
+DC-0033462,DC,zelkova serrata,0,0,0,0,0.7429115
+DC-0100656,DC,zelkova serrata,1,0,1,0,0.39529964
+DC-0011805,DC,zelkova serrata,0,0,0,0,0.8506798
+DC-0081850,DC,zelkova serrata,0,0,0,0,0.07485929
+DC-0092824,DC,zelkova serrata,0,0,0,0,0.69425523
+DC-0034564,DC,zelkova serrata,0,0,0,0,0.5111816
+DC-0044721,DC,zelkova serrata,0,0,0,1,0.99889153
+DC-0042717,DC,zelkova serrata,0,0,0,1,0.11409846
+DC-0005637,DC,zelkova serrata,0,0,0,0,0.5309968
+DC-0109260,DC,zelkova serrata,0,0,0,0,0.8260276
+DC-0045891,DC,zelkova serrata,0,0,0,0,0.999938
+DC-0089406,DC,zelkova serrata,1,0,0,0,0.9997813
+DC-0153850,DC,zelkova serrata,0,0,0,0,0.9423093
+DC-0190248,DC,zelkova serrata,1,0,0,0,0.9907782
+DC-0065700,DC,zelkova serrata,0,0,1,0,0.2863746
+DC-0066986,DC,zelkova serrata,0,0,0,0,0.96585643
+DC-0109654,DC,zelkova serrata,0,0,0,0,0.9855912
+DC-0091494,DC,zelkova serrata,0,0,0,0,0.30052933
+DC-0147890,DC,zelkova serrata,0,0,0,0,0.9996698
+DC-0017139,DC,zelkova serrata,0,0,0,0,0.11240647
+DC-0077155,DC,zelkova serrata,0,0,0,0,0.13829814
+DC-0051940,DC,zelkova serrata,1,0,0,0,0.5066733
+DC-0045460,DC,zelkova serrata,0,0,0,0,0.9951277
+DC-0057257,DC,zelkova serrata,0,0,0,0,0.9516063
+DC-0000890,DC,zelkova serrata,0,0,0,0,0.27441287
+DC-0064453,DC,zelkova serrata,0,1,1,1,0.9997265
+DC-0108084,DC,zelkova serrata,0,0,0,0,0.50131655
+DC-0109605,DC,zelkova serrata,0,0,0,0,0.82168317
+DC-0000672,DC,zelkova serrata,0,0,1,1,0.9987639
+DC-0000881,DC,zelkova serrata,0,0,0,0,0.54731804
+DC-0076302,DC,zelkova serrata,0,0,0,0,0.93454975
+DC-0090034,DC,zelkova serrata,0,0,0,0,0.6570628
+DC-0192607,DC,zelkova serrata,1,1,0,1,0.98348594
+DC-0115817,DC,zelkova serrata,0,0,0,0,0.9596357
+DC-0097554,DC,zelkova serrata,0,0,1,0,0.27004665
+DC-0122363,DC,zelkova serrata,0,0,0,0,0.16834033
+DC-0066944,DC,zelkova serrata,0,0,0,0,0.82973707
+DC-0106529,DC,zelkova serrata,0,0,0,1,0.9715901
+DC-0079277,DC,zelkova serrata,0,0,0,0,0.9983045
+DC-0079890,DC,zelkova serrata,0,0,0,0,0.59695727
+DC-0082461,DC,zelkova serrata,0,0,1,1,0.45855203
+DC-0196768,DC,zelkova serrata,0,0,0,0,0.4574637
+DC-0051964,DC,zelkova serrata,0,0,0,0,0.9999368
+DC-0041325,DC,zelkova serrata,0,1,0,0,0.7234189
+DC-0030274,DC,zelkova serrata,0,0,0,0,0.26407942
+DC-0072016,DC,zelkova serrata,0,0,0,0,0.9921451
+DC-0006895,DC,zelkova serrata,0,0,0,0,0.53732497
+DC-0045864,DC,zelkova serrata,0,0,0,0,0.478744
+DC-0023292,DC,zelkova serrata,0,1,0,1,0.9931653
+DC-0030600,DC,zelkova serrata,0,0,0,0,0.96054965
+DC-0159306,DC,zelkova serrata,0,0,0,0,0.98666686
+DC-0057677,DC,zelkova serrata,0,0,0,0,0.99095714
+DC-0096068,DC,zelkova serrata,1,0,0,0,0.997191
+DC-0143318,DC,zelkova serrata,0,0,0,0,0.79146874
+DC-0076859,DC,zelkova serrata,0,0,0,0,0.73642975
+DC-0060817,DC,zelkova serrata,0,0,0,0,0.54056966
+DC-0031827,DC,zelkova serrata,0,0,0,0,0.9728652
+DC-0072144,DC,zelkova serrata,0,0,0,0,0.3375259
+DC-0007248,DC,zelkova serrata,0,0,0,0,0.7040085
+DC-0041592,DC,zelkova serrata,0,0,0,0,0.99996364
+DC-0037051,DC,zelkova serrata,0,0,0,0,0.98833114
+DC-0023862,DC,zelkova serrata,0,0,0,0,0.99996054
+DC-0007584,DC,zelkova serrata,0,0,0,0,0.733927
+DC-0167393,DC,zelkova serrata,0,0,0,0,0.986408
+DC-0195291,DC,zelkova serrata,0,0,0,0,0.26524064
+DC-0030768,DC,zelkova serrata,0,0,0,0,0.093125924
+DC-0049898,DC,zelkova serrata,0,0,0,0,0.65878105
+DC-0146821,DC,zelkova serrata,0,0,0,0,0.92532736
+DC-0118597,DC,zelkova serrata,0,0,0,0,0.98712003
+DC-0096033,DC,zelkova serrata,1,1,0,0,0.85398495
+DC-0142877,DC,zelkova serrata,0,0,0,0,0.99980015
+DC-0024075,DC,zelkova serrata,0,0,0,0,0.48527056
+DC-0043477,DC,zelkova serrata,0,0,0,0,0.9822776
+DC-0062471,DC,zelkova serrata,0,0,0,0,0.31604612
+DC-0014829,DC,zelkova serrata,0,0,0,0,0.97885704
+DC-0066861,DC,zelkova serrata,0,0,0,0,0.9999633
+DC-0096409,DC,zelkova serrata,0,0,0,0,0.99168384
+DC-0075957,DC,zelkova serrata,0,0,0,0,0.96825767
+DC-0114725,DC,zelkova serrata,0,0,0,0,0.68183804
+DC-0064687,DC,zelkova serrata,0,0,0,0,0.67465407
+DC-0130832,DC,zelkova serrata,0,0,0,0,0.2710329
+DC-0091058,DC,zelkova serrata,0,0,0,0,0.9910484
+DC-0196552,DC,zelkova serrata,1,1,0,0,0.9789884
+DC-0030664,DC,zelkova serrata,0,0,0,0,0.42724526
+DC-0151579,DC,zelkova serrata,0,0,0,0,0.99311125
+DC-0058548,DC,zelkova serrata,0,1,0,1,0.97967225
+DC-0069203,DC,zelkova serrata,0,0,0,0,0.9999968
+DC-0018826,DC,zelkova serrata,0,0,0,0,0.9880696
+DC-0115935,DC,zelkova serrata,1,0,0,0,0.3809543
+DC-0085368,DC,zelkova serrata,0,0,0,1,0.9997564
+DC-0108203,DC,zelkova serrata,0,0,0,0,0.27560705
+DC-0176247,DC,zelkova serrata,0,0,0,1,0.9741604
+DC-0055017,DC,zelkova serrata,0,0,0,0,0.8982245
+DC-0110920,DC,zelkova serrata,0,0,0,0,0.8877669
+DC-0085441,DC,zelkova serrata,0,0,0,0,0.48898512
+DC-0084768,DC,zelkova serrata,0,0,0,0,0.9501692
+DC-0005706,DC,zelkova serrata,0,0,0,0,0.98564446
+DC-0030561,DC,zelkova serrata,1,1,1,1,0.98208666
+DC-0136995,DC,zelkova serrata,0,0,0,0,0.9978816

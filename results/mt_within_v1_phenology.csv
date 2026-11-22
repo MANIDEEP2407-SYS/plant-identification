@@ -1,0 +1,81 @@
+species,season,model,correct
+acer rubrum,unknown,B_attn,0.0
+acer rubrum,unknown,B_mean,0.16666666666666666
+acer rubrum,unknown,B_txf,0.0
+acer rubrum,unknown,C0_aerial_single,0.16666666666666666
+acer rubrum,unknown,C0_street_single,0.0
+acer rubrum,unknown,C1_fusion_dropout,0.16666666666666666
+acer rubrum,unknown,C2_naip_temporal,0.16666666666666666
+acer rubrum,unknown,C2_street_temporal,0.0
+ginkgo biloba,unknown,B_attn,0.125
+ginkgo biloba,unknown,B_mean,0.125
+ginkgo biloba,unknown,B_txf,0.125
+ginkgo biloba,unknown,C0_aerial_single,0.25
+ginkgo biloba,unknown,C0_street_single,0.0
+ginkgo biloba,unknown,C1_fusion_dropout,0.0
+ginkgo biloba,unknown,C2_naip_temporal,0.125
+ginkgo biloba,unknown,C2_street_temporal,0.125
+gleditsia triacanthos,unknown,B_attn,0.09090909090909091
+gleditsia triacanthos,unknown,B_mean,0.18181818181818182
+gleditsia triacanthos,unknown,B_txf,0.0
+gleditsia triacanthos,unknown,C0_aerial_single,0.0
+gleditsia triacanthos,unknown,C0_street_single,0.0
+gleditsia triacanthos,unknown,C1_fusion_dropout,0.0
+gleditsia triacanthos,unknown,C2_naip_temporal,0.0
+gleditsia triacanthos,unknown,C2_street_temporal,0.0
+lagerstroemia indica,unknown,B_attn,0.2
+lagerstroemia indica,unknown,B_mean,0.4
+lagerstroemia indica,unknown,B_txf,0.5
+lagerstroemia indica,unknown,C0_aerial_single,0.2
+lagerstroemia indica,unknown,C0_street_single,0.3
+lagerstroemia indica,unknown,C1_fusion_dropout,0.2
+lagerstroemia indica,unknown,C2_naip_temporal,0.2
+lagerstroemia indica,unknown,C2_street_temporal,0.4
+liquidambar styraciflua,unknown,B_attn,0.0
+liquidambar styraciflua,unknown,B_mean,0.0
+liquidambar styraciflua,unknown,B_txf,0.0
+liquidambar styraciflua,unknown,C0_aerial_single,0.25
+liquidambar styraciflua,unknown,C0_street_single,0.25
+liquidambar styraciflua,unknown,C1_fusion_dropout,0.25
+liquidambar styraciflua,unknown,C2_naip_temporal,0.25
+liquidambar styraciflua,unknown,C2_street_temporal,0.0
+magnolia grandiflora,unknown,B_attn,0.2
+magnolia grandiflora,unknown,B_mean,0.1
+magnolia grandiflora,unknown,B_txf,0.2
+magnolia grandiflora,unknown,C0_aerial_single,0.2
+magnolia grandiflora,unknown,C0_street_single,0.0
+magnolia grandiflora,unknown,C1_fusion_dropout,0.1
+magnolia grandiflora,unknown,C2_naip_temporal,0.2
+magnolia grandiflora,unknown,C2_street_temporal,0.1
+platanus x acerifolia,unknown,B_attn,0.2
+platanus x acerifolia,unknown,B_mean,0.2
+platanus x acerifolia,unknown,B_txf,0.4
+platanus x acerifolia,unknown,C0_aerial_single,0.4
+platanus x acerifolia,unknown,C0_street_single,0.0
+platanus x acerifolia,unknown,C1_fusion_dropout,0.0
+platanus x acerifolia,unknown,C2_naip_temporal,0.4
+platanus x acerifolia,unknown,C2_street_temporal,0.0
+pyrus calleryana,unknown,B_attn,0.0
+pyrus calleryana,unknown,B_mean,0.16666666666666666
+pyrus calleryana,unknown,B_txf,0.0
+pyrus calleryana,unknown,C0_aerial_single,0.3333333333333333
+pyrus calleryana,unknown,C0_street_single,0.16666666666666666
+pyrus calleryana,unknown,C1_fusion_dropout,0.0
+pyrus calleryana,unknown,C2_naip_temporal,0.0
+pyrus calleryana,unknown,C2_street_temporal,0.0
+ulmus parvifolia,unknown,B_attn,0.3333333333333333
+ulmus parvifolia,unknown,B_mean,0.0
+ulmus parvifolia,unknown,B_txf,0.0
+ulmus parvifolia,unknown,C0_aerial_single,0.0
+ulmus parvifolia,unknown,C0_street_single,0.0
+ulmus parvifolia,unknown,C1_fusion_dropout,0.0
+ulmus parvifolia,unknown,C2_naip_temporal,0.0
+ulmus parvifolia,unknown,C2_street_temporal,0.3333333333333333
+zelkova serrata,unknown,B_attn,0.16666666666666666
+zelkova serrata,unknown,B_mean,0.0
+zelkova serrata,unknown,B_txf,0.0
+zelkova serrata,unknown,C0_aerial_single,0.16666666666666666
+zelkova serrata,unknown,C0_street_single,0.0
+zelkova serrata,unknown,C1_fusion_dropout,0.0
+zelkova serrata,unknown,C2_naip_temporal,0.16666666666666666
+zelkova serrata,unknown,C2_street_temporal,0.0
